@@ -212,6 +212,7 @@ static func _tipo_base(s: Dictionary, g: int, a: Dictionary, m: Dictionary) -> f
 
 static func _vantaggio(s: Dictionary, g: int, a: Dictionary, m: Dictionary) -> float:
 	if not m.si: return 1.0
+	if s.get("solo", false): return 2.0
 	var p: Dictionary = s.giocatori[g]
 	match Dati.carte[a.carta].vantaggio:
 		"intercettazione": return 2.0 if p.mano.size() >= 4 else 0.0

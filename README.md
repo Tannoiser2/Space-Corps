@@ -22,9 +22,15 @@ Si gioca qui: https://tannoiser2.github.io/Space-Corps/
   il Passo 6 di ogni HQ, l'ottavo contratto scelto a ogni era, la scelta del profitto finale standard o alternativo
   al secondo contratto dei Viaggiatori. Dal menu: Espansione, Ventures; l'HQ si sceglie o si estrae a caso.
 
+- **Solitario ufficiale** contro la Competizione: mazzo della Competizione con l'era successiva (Marinai e carte Tempo
+  nei Viaggiatori), Azioni Sito, Scoperta e Contratto, Offerte con le icone e la legenda di ogni tabellone, Progresso,
+  tazza delle basi con gli Eventi Corrispondenza, colonie della Competizione, i Vantaggi con gli effetti del solitario,
+  1º Oltre, fine dell'era e giudizio finale. Le azioni stampate su ogni carta sono in `tools/competizione.txt`.
+
 ## Non ancora fatto
 
-- **Solitario ufficiale** contro la Competizione.
+- Solitario: le **5 colonie del solitario** che non sono nel modulo TTS (ce ne sono 6 su 11) e le carte opzionali
+  Situazioni delle Ere.
 - Ventures, D.P. Roberts: la Missione furtiva (Pista Stellare Furtiva) non c'è.
 - Testi inglesi stampati sui tabelloni e sulla scheda dei contratti (i nomi compaiono in italiano nell'interfaccia).
 - Scelte rese automatiche: piazzamento con i segnalini Oltre a inizio era, Focus sensoriale (sceglie la tessera migliore),
@@ -49,6 +55,7 @@ godot --headless --path . -s tests/regole.gd
 godot --headless --path . -s tests/sim.gd -- 30 ia
 godot --headless --path . -s tests/sim.gd -- 30 ia v      # con Ventures e HQ a caso
 godot --headless --path . -s tests/ventures.gd           # ogni HQ con 2, 3 e 4 giocatori
+godot --headless --path . -s tests/solo.gd -- 10          # solitario contro la Competizione
 python3 tools/controlla_glifi.py
 tools/costruisci_web.sh godot
 python3 tests/web.py

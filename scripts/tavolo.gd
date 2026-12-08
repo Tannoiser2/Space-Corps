@@ -369,7 +369,8 @@ func aggiorna(S: Dictionary) -> void:
 			var k: int = int(ss.t[i])
 			var p := pos_casella(sid, i, 0.055)
 			if k >= 0:
-				var tess := _carta_piana(UI.img("res://assets/img/tessere/%d.webp" % k), Vector2(0.98, 0.98), p, 0.04)
+				# nelle prime due ere le caselle del tabellone sono rombi: la tessera segue la scritta "e1/e2/e3", girata di 45 gradi
+				var tess := _carta_piana(UI.img("res://assets/img/tessere/%d.webp" % k), Vector2(0.98, 0.98), p, 0.04, -PI / 4.0 if era < 3 else 0.0)
 				if ss.sf[i]: tess.get_child(0).material_override = _sbiadito(k)
 			var lista: Array = ss.b[i]
 			for j in lista.size():

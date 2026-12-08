@@ -1,0 +1,1413 @@
+{
+"P01": {
+"tipo": "sito",
+"siti": [
+"slp2",
+"marte_s"
+]
+},
+"P02": {
+"tipo": "scoperta",
+"n": 1,
+"contratto": 6
+},
+"P03": {
+"tipo": "offerte",
+"caselle": [
+2,
+3
+],
+"icone": [
+"era"
+]
+},
+"P04": {
+"tipo": "sito",
+"siti": [
+"luna"
+]
+},
+"P05": {
+"tipo": "sito",
+"siti": [
+"slp2",
+"marte_n"
+]
+},
+"P06": {
+"tipo": "sito",
+"siti": [
+"slp5"
+]
+},
+"P07": {
+"tipo": "offerte",
+"caselle": [
+2,
+4
+],
+"icone": [
+"era"
+]
+},
+"P08": {
+"tipo": "offerte",
+"caselle": [
+1,
+3
+],
+"icone": [
+"era"
+]
+},
+"P09": {
+"tipo": "sito",
+"siti": [
+"luna"
+]
+},
+"P10": {
+"tipo": "sito",
+"siti": [
+"llp4"
+]
+},
+"P11": {
+"tipo": "sito",
+"siti": [
+"llp5"
+]
+},
+"P12": {
+"tipo": "sito",
+"siti": [
+"slp4"
+]
+},
+"P13": {
+"tipo": "scoperta",
+"n": 1,
+"contratto": 1
+},
+"P14": {
+"tipo": "scoperta",
+"n": 1,
+"contratto": 1
+},
+"P15": {
+"tipo": "scoperta",
+"n": 1,
+"contratto": 6
+},
+"P16": {
+"tipo": "scoperta",
+"n": 1,
+"contratto": 6
+},
+"P17": {
+"tipo": "offerte",
+"caselle": [
+1,
+2,
+3
+],
+"icone": [
+"produzione"
+]
+},
+"P18": {
+"tipo": "sito",
+"siti": [
+"slp2",
+"marte_n"
+]
+},
+"P19": {
+"tipo": "offerte",
+"caselle": [
+1,
+2,
+4
+],
+"icone": [
+"movimento"
+]
+},
+"P20": {
+"tipo": "offerte",
+"caselle": [
+1,
+3,
+4
+],
+"icone": [
+"costruzione"
+]
+},
+"P21": {
+"tipo": "scoperta",
+"n": 1,
+"contratto": 5
+},
+"P22": {
+"tipo": "offerte",
+"caselle": [
+1,
+3,
+4
+],
+"icone": [
+"esplorazione"
+]
+},
+"P23": {
+"tipo": "offerte",
+"caselle": [
+1,
+2,
+4
+],
+"icone": [
+"ricerca"
+]
+},
+"P24": {
+"tipo": "offerte",
+"caselle": [
+1,
+2,
+3
+],
+"icone": [
+"ricerca"
+]
+},
+"P25": {
+"tipo": "offerte",
+"caselle": [
+2,
+3
+],
+"icone": [
+"era"
+]
+},
+"P26": {
+"tipo": "scoperta",
+"n": 1,
+"contratto": 1
+},
+"P27": {
+"tipo": "offerte",
+"caselle": [
+1,
+2,
+4
+],
+"icone": [
+"produzione"
+]
+},
+"P28": {
+"tipo": "offerte",
+"caselle": [
+3,
+4
+],
+"icone": [
+"era"
+]
+},
+"P29": {
+"tipo": "offerte",
+"caselle": [
+2,
+3,
+4
+],
+"icone": [
+"produzione"
+]
+},
+"P30": {
+"tipo": "scoperta",
+"n": 1,
+"contratto": 5
+},
+"P31": {
+"tipo": "sito",
+"siti": [
+"slp1"
+]
+},
+"P32": {
+"tipo": "offerte",
+"caselle": [
+3,
+4
+],
+"icone": [
+"era"
+]
+},
+"P33": {
+"tipo": "sito",
+"siti": [
+"slp5",
+"slp4"
+]
+},
+"P34": {
+"tipo": "sito",
+"siti": [
+"llp4",
+"llp5"
+]
+},
+"P35": {
+"tipo": "sito",
+"siti": [
+"slp1"
+]
+},
+"P36": {
+"tipo": "sito",
+"siti": [
+"llp5",
+"llp4"
+]
+},
+"P37": {
+"tipo": "sito",
+"siti": [
+"slp4",
+"slp5"
+]
+},
+"P38": {
+"tipo": "sito",
+"siti": [
+"slp2",
+"marte_s"
+]
+},
+"P39": {
+"tipo": "sito",
+"siti": [
+"llp4"
+]
+},
+"P40": {
+"tipo": "sito",
+"siti": [
+"llp5"
+]
+},
+"P41": {
+"tipo": "sito",
+"siti": [
+"luna",
+"slp2"
+]
+},
+"P42": {
+"tipo": "offerte",
+"caselle": [
+1,
+4
+],
+"icone": [
+"era"
+]
+},
+"P43": {
+"tipo": "sito",
+"siti": [
+"sisifo",
+"halley"
+]
+},
+"P44": {
+"tipo": "sito",
+"siti": [
+"sisifo"
+]
+},
+"P45": {
+"tipo": "sito",
+"siti": [
+"halley"
+]
+},
+"P46": {
+"tipo": "sito",
+"siti": [
+"halley",
+"sisifo"
+]
+},
+"P47": {
+"tipo": "sito",
+"siti": [
+"marte_n"
+]
+},
+"P48": {
+"tipo": "sito",
+"siti": [
+"marte_n"
+]
+},
+"P49": {
+"tipo": "sito",
+"siti": [
+"marte_n",
+"marte_s"
+]
+},
+"P50": {
+"tipo": "sito",
+"siti": [
+"marte_s",
+"marte_n"
+]
+},
+"P51": {
+"tipo": "sito",
+"siti": [
+"marte_s"
+]
+},
+"P52": {
+"tipo": "sito",
+"siti": [
+"marte_s"
+]
+},
+"P53": {
+"tipo": "sito",
+"siti": [
+"marte_s"
+]
+},
+"P54": {
+"tipo": "sito",
+"siti": [
+"phobos"
+]
+},
+"P55": {
+"tipo": "sito",
+"siti": [
+"phobos",
+"deimos"
+]
+},
+"P56": {
+"tipo": "sito",
+"siti": [
+"deimos"
+]
+},
+"P57": {
+"tipo": "sito",
+"siti": [
+"deimos",
+"phobos"
+]
+},
+"P58": {
+"tipo": "sito",
+"siti": [
+"marte_n"
+]
+},
+"P59": {
+"tipo": "sito",
+"siti": [
+"halley",
+"sisifo"
+]
+},
+"S01": {
+"tipo": "offerte",
+"caselle": [
+2,
+3
+],
+"icone": [
+"era"
+]
+},
+"S02": {
+"tipo": "sito",
+"siti": [
+"ganimede"
+]
+},
+"S03": {
+"tipo": "offerte",
+"caselle": [
+3,
+4
+],
+"icone": [
+"era"
+]
+},
+"S04": {
+"tipo": "offerte",
+"caselle": [
+1,
+2
+],
+"icone": [
+"era"
+]
+},
+"S05": {
+"tipo": "offerte",
+"caselle": [
+1,
+4
+],
+"icone": [
+"era"
+]
+},
+"S06": {
+"tipo": "sito",
+"siti": [
+"europa"
+]
+},
+"S07": {
+"tipo": "scoperta",
+"n": 2,
+"contratto": 6
+},
+"S08": {
+"tipo": "sito",
+"siti": [
+"hygiea"
+]
+},
+"S09": {
+"tipo": "sito",
+"siti": [
+"vesta"
+]
+},
+"S10": {
+"tipo": "sito",
+"siti": [
+"interamnia"
+]
+},
+"S11": {
+"tipo": "sito",
+"siti": [
+"ceres"
+]
+},
+"S12": {
+"tipo": "sito",
+"siti": [
+"pallas"
+]
+},
+"S13": {
+"tipo": "offerte",
+"caselle": [
+1,
+2,
+3
+],
+"icone": [
+"era"
+]
+},
+"S14": {
+"tipo": "offerte",
+"caselle": [
+2,
+3,
+4
+],
+"icone": [
+"era"
+]
+},
+"S15": {
+"tipo": "offerte",
+"caselle": [
+1,
+2,
+4
+],
+"icone": [
+"era"
+]
+},
+"S16": {
+"tipo": "offerte",
+"caselle": [
+1,
+3,
+4
+],
+"icone": [
+"era"
+]
+},
+"S17": {
+"tipo": "offerte",
+"progresso": "efficienza",
+"prereq": false,
+"caselle": [
+2,
+4
+],
+"icone": [
+"produzione"
+]
+},
+"S18": {
+"tipo": "offerte",
+"caselle": [
+1,
+2
+],
+"icone": [
+"produzione"
+]
+},
+"S19": {
+"tipo": "offerte",
+"caselle": [
+1,
+3
+],
+"icone": [
+"produzione"
+]
+},
+"S20": {
+"tipo": "offerte",
+"progresso": "focus",
+"prereq": false,
+"caselle": [
+2,
+3
+],
+"icone": [
+"produzione"
+]
+},
+"S21": {
+"tipo": "offerte",
+"progresso": "rete",
+"prereq": false,
+"caselle": [
+3,
+4
+],
+"icone": [
+"ricerca"
+]
+},
+"S22": {
+"tipo": "offerte",
+"progresso": "massa",
+"prereq": false,
+"caselle": [
+1,
+4
+],
+"icone": [
+"ricerca"
+]
+},
+"S23": {
+"tipo": "offerte",
+"progresso": "radiazioni",
+"prereq": true,
+"caselle": [
+3,
+4
+],
+"icone": [
+"ricerca"
+]
+},
+"S24": {
+"tipo": "offerte",
+"progresso": "radiazioni",
+"prereq": true,
+"caselle": [
+2,
+3
+],
+"icone": [
+"ricerca"
+]
+},
+"S25": {
+"tipo": "offerte",
+"progresso": "quantistica",
+"prereq": false,
+"caselle": [
+1,
+3
+],
+"icone": [
+"rivelazione",
+"vantaggio"
+]
+},
+"S26": {
+"tipo": "offerte",
+"progresso": "massa",
+"prereq": false,
+"caselle": [
+1,
+4
+],
+"icone": [
+"rivelazione",
+"vantaggio"
+]
+},
+"S27": {
+"tipo": "offerte",
+"progresso": "campi",
+"prereq": false,
+"caselle": [
+1,
+2
+],
+"icone": [
+"rivelazione",
+"vantaggio"
+]
+},
+"S28": {
+"tipo": "offerte",
+"progresso": "efficienza",
+"prereq": false,
+"caselle": [
+2,
+4
+],
+"icone": [
+"rivelazione",
+"vantaggio"
+]
+},
+"S29": {
+"tipo": "sito",
+"siti": [
+"encelado"
+]
+},
+"S30": {
+"tipo": "sito",
+"siti": [
+"ganimede"
+]
+},
+"S31": {
+"tipo": "scoperta",
+"n": 2,
+"contratto": 6
+},
+"S32": {
+"tipo": "scoperta",
+"n": 2,
+"contratto": 6
+},
+"S33": {
+"tipo": "sito",
+"siti": [
+"pallas",
+"hygiea"
+]
+},
+"S34": {
+"tipo": "sito",
+"siti": [
+"pallas",
+"interamnia"
+]
+},
+"S35": {
+"tipo": "sito",
+"siti": [
+"ceres",
+"pallas"
+]
+},
+"S36": {
+"tipo": "sito",
+"siti": [
+"ceres",
+"vesta"
+]
+},
+"S37": {
+"tipo": "sito",
+"siti": [
+"hygiea",
+"vesta"
+]
+},
+"S38": {
+"tipo": "sito",
+"siti": [
+"hygiea",
+"encelado"
+]
+},
+"S39": {
+"tipo": "sito",
+"siti": [
+"interamnia",
+"ceres"
+]
+},
+"S40": {
+"tipo": "sito_id",
+"quale": "minore",
+"parita": "dispari"
+},
+"S41": {
+"tipo": "sito_id",
+"quale": "minore",
+"parita": "pari"
+},
+"S42": {
+"tipo": "sito",
+"siti": [
+"vesta",
+"interamnia"
+]
+},
+"S43": {
+"tipo": "sito",
+"siti": [
+"tritone"
+]
+},
+"S44": {
+"tipo": "sito",
+"siti": [
+"tritone"
+]
+},
+"S45": {
+"tipo": "sito",
+"siti": [
+"caronte"
+]
+},
+"S46": {
+"tipo": "sito",
+"siti": [
+"caronte"
+]
+},
+"S47": {
+"tipo": "sito",
+"siti": [
+"plutone"
+]
+},
+"S48": {
+"tipo": "sito",
+"siti": [
+"plutone"
+]
+},
+"S49": {
+"tipo": "sito",
+"siti": [
+"titano"
+]
+},
+"S50": {
+"tipo": "sito",
+"siti": [
+"callisto"
+]
+},
+"S51": {
+"tipo": "offerte",
+"caselle": [
+1,
+3,
+4
+],
+"icone": [
+"era"
+]
+},
+"S52": {
+"tipo": "sito",
+"siti": [
+"europa"
+]
+},
+"S53": {
+"tipo": "sito_id",
+"quale": "maggiore",
+"parita": "pari"
+},
+"S54": {
+"tipo": "sito",
+"siti": [
+"callisto"
+]
+},
+"S55": {
+"tipo": "offerte",
+"caselle": [
+2,
+3,
+4
+],
+"icone": [
+"era"
+]
+},
+"S56": {
+"tipo": "sito",
+"siti": [
+"io"
+]
+},
+"S57": {
+"tipo": "sito",
+"siti": [
+"io"
+]
+},
+"S58": {
+"tipo": "sito",
+"siti": [
+"dione"
+]
+},
+"S59": {
+"tipo": "sito",
+"siti": [
+"dione"
+]
+},
+"S60": {
+"tipo": "sito",
+"siti": [
+"dione"
+]
+},
+"S61": {
+"tipo": "sito",
+"siti": [
+"giapeto"
+]
+},
+"S62": {
+"tipo": "sito",
+"siti": [
+"giapeto"
+]
+},
+"S63": {
+"tipo": "sito",
+"siti": [
+"encelado"
+]
+},
+"S64": {
+"tipo": "sito_id",
+"quale": "maggiore",
+"parita": "dispari"
+},
+"S65": {
+"tipo": "sito",
+"siti": [
+"rhea"
+]
+},
+"S66": {
+"tipo": "sito",
+"siti": [
+"rhea"
+]
+},
+"S67": {
+"tipo": "sito_id",
+"quale": "maggiore",
+"parita": "pari"
+},
+"S68": {
+"tipo": "sito",
+"siti": [
+"titano"
+]
+},
+"S69": {
+"tipo": "sito",
+"siti": [
+"titania",
+"umbriel"
+]
+},
+"S70": {
+"tipo": "sito",
+"siti": [
+"titania",
+"ariel"
+]
+},
+"S71": {
+"tipo": "sito",
+"siti": [
+"ariel",
+"titania"
+]
+},
+"S72": {
+"tipo": "sito",
+"siti": [
+"ariel",
+"oberon"
+]
+},
+"S73": {
+"tipo": "sito",
+"siti": [
+"oberon",
+"titania"
+]
+},
+"S74": {
+"tipo": "sito",
+"siti": [
+"oberon",
+"umbriel"
+]
+},
+"S75": {
+"tipo": "sito",
+"siti": [
+"umbriel",
+"oberon"
+]
+},
+"S76": {
+"tipo": "sito",
+"siti": [
+"umbriel",
+"ariel"
+]
+},
+"S77": {
+"tipo": "sito",
+"siti": [
+"callisto",
+"titano"
+]
+},
+"M01": {
+"tipo": "offerte",
+"caselle": [
+1,
+2,
+3,
+4
+],
+"icone": [
+"produzione"
+]
+},
+"M02": {
+"tipo": "offerte",
+"caselle": [
+1,
+2,
+3,
+4
+],
+"icone": [
+"ricerca"
+]
+},
+"M03": {
+"tipo": "offerte",
+"caselle": [
+1,
+2,
+3,
+4
+],
+"icone": [
+"era"
+]
+},
+"M04": {
+"tipo": "scoperta",
+"n": 0,
+"contratto": 6
+},
+"M05": {
+"tipo": "stella",
+"sito": "indi",
+"colonia": 4
+},
+"M06": {
+"tipo": "stella",
+"sito": "lac8760",
+"colonia": 3
+},
+"M07": {
+"tipo": "stella",
+"sito": "lac9352",
+"colonia": 1
+},
+"M08": {
+"tipo": "stella",
+"sito": "cygni",
+"colonia": 0
+},
+"M09": {
+"tipo": "stella",
+"sito": "groom34",
+"colonia": 0
+},
+"M10": {
+"tipo": "stella",
+"sito": "wolf",
+"colonia": 1
+},
+"M11": {
+"tipo": "stella",
+"sito": "eridani",
+"colonia": 4
+},
+"M12": {
+"tipo": "stella",
+"sito": "ceti",
+"colonia": 1
+},
+"M13": {
+"tipo": "offerte",
+"progresso": "trasmettitore",
+"prereq": false,
+"caselle": [
+1,
+2,
+3,
+4
+],
+"icone": [
+"produzione"
+]
+},
+"M14": {
+"tipo": "offerte",
+"caselle": [
+1,
+2,
+3,
+4
+],
+"icone": [
+"produzione"
+]
+},
+"M15": {
+"tipo": "offerte",
+"progresso": "trasferimento",
+"prereq": false,
+"caselle": [
+1,
+2,
+3,
+4
+],
+"icone": [
+"ricerca"
+]
+},
+"M16": {
+"tipo": "offerte",
+"progresso": "figli",
+"prereq": true,
+"caselle": [
+1,
+2,
+3,
+4
+],
+"icone": [
+"era"
+]
+},
+"M17": {
+"tipo": "offerte",
+"progresso": "tolleranza",
+"prereq": false,
+"caselle": [
+1,
+2,
+3,
+4
+],
+"icone": [
+"era"
+]
+},
+"M18": {
+"tipo": "offerte",
+"progresso": "salto",
+"prereq": true,
+"caselle": [
+1,
+2,
+3,
+4
+],
+"icone": [
+"rivelazione",
+"vantaggio"
+]
+},
+"M19": {
+"tipo": "offerte",
+"progresso": "ibridi",
+"prereq": false,
+"caselle": [
+1,
+2,
+3,
+4
+],
+"icone": [
+"rivelazione",
+"vantaggio"
+]
+},
+"M20": {
+"tipo": "offerte",
+"progresso": "trasmettitore",
+"prereq": false,
+"caselle": [
+1,
+2,
+3,
+4
+],
+"icone": [
+"era"
+]
+},
+"M21": {
+"tipo": "offerte",
+"progresso": "salto",
+"prereq": true,
+"caselle": [
+1,
+2,
+3,
+4
+],
+"icone": [
+"era"
+]
+},
+"M22": {
+"tipo": "offerte",
+"progresso": "tolleranza",
+"prereq": false,
+"caselle": [
+1,
+2,
+3,
+4
+],
+"icone": [
+"era"
+]
+},
+"M23": {
+"tipo": "offerte",
+"progresso": "figli",
+"prereq": true,
+"caselle": [
+1,
+2,
+3,
+4
+],
+"icone": [
+"era"
+]
+},
+"M24": {
+"tipo": "scoperta",
+"n": 0,
+"contratto": 6
+},
+"M25": {
+"tipo": "sito_id",
+"quale": "maggiore",
+"parita": "pari",
+"colonia": 8
+},
+"M26": {
+"tipo": "sito_id",
+"quale": "maggiore",
+"parita": "dispari",
+"colonia": 6
+},
+"M27": {
+"tipo": "stella",
+"sito": "ross",
+"colonia": 4
+},
+"M28": {
+"tipo": "stella",
+"sito": "ross",
+"colonia": 1
+},
+"M29": {
+"tipo": "stella",
+"sito": "kapteyn",
+"colonia": 2
+},
+"M30": {
+"tipo": "stella",
+"sito": "kapteyn",
+"colonia": 5
+},
+"M31": {
+"tipo": "stella",
+"sito": "kapteyn",
+"colonia": 8
+},
+"M32": {
+"tipo": "stella",
+"sito": "cygni",
+"colonia": 6
+},
+"M33": {
+"tipo": "stella",
+"sito": "cygni",
+"colonia": 3
+},
+"M34": {
+"tipo": "stella",
+"sito": "indi",
+"colonia": 6
+},
+"M35": {
+"tipo": "stella",
+"sito": "indi",
+"colonia": 8
+},
+"M36": {
+"tipo": "stella",
+"sito": "indi",
+"colonia": 8
+},
+"M37": {
+"tipo": "stella",
+"sito": "wolf",
+"colonia": 6
+},
+"M38": {
+"tipo": "stella",
+"sito": "wolf",
+"colonia": 4
+},
+"M39": {
+"tipo": "stella",
+"sito": "centauri",
+"colonia": 0
+},
+"M40": {
+"tipo": "stella",
+"sito": "luhman",
+"colonia": 0
+},
+"M41": {
+"tipo": "stella",
+"sito": "groom1618",
+"colonia": 2
+},
+"M42": {
+"tipo": "stella",
+"sito": "groom1618",
+"colonia": 5
+},
+"M43": {
+"tipo": "stella",
+"sito": "groom1618",
+"colonia": 7
+},
+"M44": {
+"tipo": "stella",
+"sito": "eridani",
+"colonia": 7
+},
+"M45": {
+"tipo": "stella",
+"sito": "eridani",
+"colonia": 5
+},
+"M46": {
+"tipo": "stella",
+"sito": "eridani",
+"colonia": 9
+},
+"T1": {
+"tipo": "stella",
+"sito": "ceti",
+"colonia": 7
+},
+"T2": {
+"tipo": "stella",
+"sito": "ceti",
+"colonia": 4
+},
+"T3": {
+"tipo": "stella",
+"sito": "lac8760",
+"colonia": 8
+},
+"T4": {
+"tipo": "stella",
+"sito": "lac8760",
+"colonia": 6
+},
+"T5": {
+"tipo": "stella",
+"sito": "lac9352",
+"colonia": 3
+},
+"T6": {
+"tipo": "stella",
+"sito": "groom34",
+"colonia": 2
+},
+"T7": {
+"tipo": "stella",
+"sito": "gliese",
+"colonia": 2
+},
+"T8": {
+"tipo": "stella",
+"sito": "gliese",
+"colonia": 0
+}
+}

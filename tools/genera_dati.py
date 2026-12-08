@@ -294,12 +294,16 @@ EFFETTI_COLONIE = {
  "avv_produce_1": "Ogni volta che il tuo avversario Produce, ottieni 1Ŧ.",
  "sicurezza": "Ottieni 1Ŧ per ogni sito in cui hai una base Sicurezza.",
 }
+# colonie del solitario: cifra 1 a sinistra e numero di scelta cerchiato (dalle tessere)
+SOLO_COLONIE = {"Butterfield": 0, "Jensen": 0, "Smith": 2, "Cohen": 3, "Zhang": 6, "Li": 8}
 def colonie():
     out = []
     for r in COLONIE.strip().splitlines():
         n, v, e, g, img = r.split("|")
-        out.append({"nome": n, "valore": int(v), "effetto": e, "giocatori": [int(c) for c in g], "img": img,
-                    "testo": EFFETTI_COLONIE[e]})
+        gioc = [int(c) for c in g]
+        if n in SOLO_COLONIE: gioc = [1] + gioc
+        out.append({"nome": n, "valore": int(v), "effetto": e, "giocatori": gioc, "img": img,
+                    "testo": EFFETTI_COLONIE[e], "solo": SOLO_COLONIE.get(n, -1)})
     return out
 
 # ---------------------------------------------------------------- tabelloni

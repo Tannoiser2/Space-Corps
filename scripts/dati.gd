@@ -11,6 +11,7 @@ static var tabelloni: Dictionary = {}    # "1".."3"
 static var contratti: Dictionary = {}
 static var hq: Dictionary = {}           # id -> plancia Ventures
 static var contratti8: Dictionary = {}
+static var competizione: Dictionary = {}  # id carta -> azione della Competizione (solitario)
 static var _pronto := false
 
 const BASI := ["attrazione", "biolab", "sfruttamento", "industriale", "raffineria", "ricerca", "sicurezza", "scudi", "spazioporto"]
@@ -87,6 +88,7 @@ static func carica() -> void:
 	for h in v["hq"]:
 		hq[int(h["id"])] = h
 	contratti8 = v["contratti8"]
+	competizione = _leggi("competizione")
 
 static func tab(era: int) -> Dictionary:
 	return tabelloni[str(era)]

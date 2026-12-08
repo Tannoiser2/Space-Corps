@@ -128,8 +128,8 @@ func _menu() -> void:
 	pan.add_child(v)
 	var r1 := UI.riga(10)
 	r1.add_child(_etichetta("Giocatori", 200))
-	for n in [2, 3, 4]:
-		var b := UI.bottone(str(n), func(): opz.n = n; _menu(), 80, 24, UI.ORO if opz.n == n else UI.BORDO)
+	for n in [1, 2, 3, 4]:
+		var b := UI.bottone("1: solitario" if n == 1 else str(n), func(): opz.n = n; _menu(), 170 if n == 1 else 80, 24, UI.ORO if opz.n == n else UI.BORDO)
 		r1.add_child(b)
 	v.add_child(r1)
 	for i in int(opz.n):
@@ -148,8 +148,9 @@ func _menu() -> void:
 	rv.add_child(_etichetta("Espansione", 200))
 	rv.add_child(UI.bottone("Gioco base", func(): opz.ventures = false; _menu(), 250, 20, UI.ORO if not opz.ventures else UI.BORDO))
 	rv.add_child(UI.bottone("Ventures: quartier generali", func(): opz.ventures = true; _menu(), 340, 20, UI.ORO if opz.ventures else UI.BORDO))
-	v.add_child(rv)
-	if opz.ventures:
+	if int(opz.n) > 1: v.add_child(rv)
+	else: v.add_child(UI.paragrafo("Solitario ufficiale: giochi contro la Competizione, guidata dal mazzo dell'era successiva.", 900, 18, UI.GRIGIO))
+	if opz.ventures and int(opz.n) > 1:
 		var rh := HFlowContainer.new()
 		rh.add_theme_constant_override("h_separation", 10); rh.add_theme_constant_override("v_separation", 8)
 		rh.custom_minimum_size.x = 960
@@ -197,8 +198,10 @@ func _nuova() -> void:
 		var nome_g: String = opz.nomi[i] if opz.nomi[i] != "" else (("IA " + Dati.COLORI_NOME[i]) if ia else Dati.COLORI_NOME[i])
 		gioc.append({"nome": nome_g, "ia": ia, "livello": opz.livelli[i], "colore": i})
 		posti.append(opz.tipi[i])
-	_assegna_hq(gioc)
-	S = Motore.nuova({"giocatori": gioc, "era_finale": opz.era_finale, "seme": randi() % 1000000000, "ventures": opz.ventures})
+	var solo: bool = int(opz.n) == 1
+	if solo: posti.append("ia")
+	else: _assegna_hq(gioc)
+	S = Motore.nuova({"giocatori": gioc, "era_finale": opz.era_finale, "seme": randi() % 1000000000, "ventures": opz.ventures and not solo, "solo": solo})
 	ospito = true; ospite = false
 	_avvia_gioco()
 
@@ -459,6 +462,21 @@ func _pannello_giocatori() -> void:
 		r1.add_child(nm)
 		r1.add_child(UI.grassetto("%dŦ" % int(p.profitto), 27, UI.ORO))
 		v.add_child(r1)
+		if p.get("comp", false):
+			var rc := UI.riga(8); rc.mouse_filter = Control.MOUSE_FILTER_IGNORE
+			if String(S.comp_carta) != "": rc.add_child(_mini_carta(S.comp_carta, w_mini + 8))
+			var tazza := 0
+			for b in Dati.BASI: tazza += int(p.basi[b])
+			var cc := UI.colonna(2); cc.mouse_filter = Control.MOUSE_FILTER_IGNORE
+			cc.add_child(UI.testo("Team nella scatola %d" % int(p.team_ris), 15, UI.GRIGIO))
+			cc.add_child(UI.testo("Basi nella tazza %d" % tazza, 15, UI.GRIGIO))
+			cc.add_child(UI.testo("Mazzo %d carte" % S.comp_mazzo.size(), 15, UI.GRIGIO))
+			var nc2 := Motore.colonie_di(S, i).size()
+			if nc2 > 0: cc.add_child(UI.testo("Colonie %d" % nc2, 15, UI.GHIACCIO))
+			if 1 in p.oltre: cc.add_child(UI.testo("1º Oltre", 15, UI.GHIACCIO))
+			rc.add_child(cc)
+			v.add_child(rc)
+			continue
 		var info := "Carte %d   Team liberi %d" % [p.mano.size(), int(p.team_ris)]
 		if int(p.hq) > 0: info = "%s   Carte %d   Team %d" % [Dati.hq[int(p.hq)].nome, p.mano.size(), int(p.team_ris)]
 		if p.passato: info += "   PASSATO"
@@ -504,6 +522,7 @@ func _pannello_destro() -> void:
 		cerchio.add_child(num)
 		riga.add_child(cerchio)
 		var testo_c: String = String(cc.nome) if not cc.is_empty() else "Ottavo contratto: da scegliere"
+		if S.get("solo", false) and r in S.comp_contr: testo_c += "  [team della Competizione]"
 		var l := UI.testo(testo_c, 15, UI.GRIGIO.darkened(0.25) if fatto else UI.CHIARO)
 		l.custom_minimum_size.x = W - 90
 		l.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -974,7 +993,8 @@ func _punteggi() -> void:
 	_finestra("Fine della partita", func(v: VBoxContainer):
 		var nomi: Array = []
 		for g in S.vincitori: nomi.append(S.giocatori[int(g)].nome)
-		v.add_child(UI.testo("Vince %s" % " e ".join(nomi), 34, UI.ORO, true))
+		if S.get("solo", false): v.add_child(UI.testo(String(S.esito), 30, UI.ORO, true))
+		else: v.add_child(UI.testo("Vince %s" % " e ".join(nomi), 34, UI.ORO, true))
 		var ordine: Array = S.punteggi.duplicate()
 		ordine.sort_custom(func(a, b): return int(a.totale) > int(b.totale))
 		for riga in ordine:
@@ -1080,8 +1100,10 @@ func _comincia_stanza() -> void:
 			gioc.append({"nome": Dati.COLORI_NOME[i], "ia": false, "colore": i}); posti.append("locale")
 		else:
 			gioc.append({"nome": "IA " + Dati.COLORI_NOME[i], "ia": true, "livello": 2, "colore": i}); posti.append("ia")
-	_assegna_hq(gioc)
-	S = Motore.nuova({"giocatori": gioc, "era_finale": opz.era_finale, "seme": randi() % 1000000000, "ventures": opz.ventures})
+	var solo: bool = n == 1
+	if solo: posti.append("ia")
+	else: _assegna_hq(gioc)
+	S = Motore.nuova({"giocatori": gioc, "era_finale": opz.era_finale, "seme": randi() % 1000000000, "ventures": opz.ventures and not solo, "solo": solo})
 	_chiudi_finestra()
 	_avvia_gioco()
 

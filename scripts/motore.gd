@@ -106,6 +106,7 @@ static func ha_cubo(s: Dictionary, g: int, quale: String) -> bool:
 ## Il giocatore g puo' usare Infra e basi del giocatore k?
 static func puo_usare(s: Dictionary, g: int, k: int, azione: String = "") -> bool:
 	if k == g or k < 0: return true
+	if k == Solo.comp(s): return false
 	if not s.get("ventures", false): return true
 	if vr(s, g, "no_altri") or vr(s, g, "isolati") or vr(s, k, "isolati"): return false
 	if azione == "movimento" and vr(s, g, "grav_mov"): return false
@@ -153,6 +154,9 @@ static func nuova(opz: Dictionary) -> Dictionary:
 	if s.ventures:
 		for p in s.giocatori:
 			if int(p.hq) <= 0: s.ventures = false
+	if bool(opz.get("solo", false)) and n == 1:
+		s.ventures = false
+		Solo.prepara_partita(s, int(s.giocatori[0].colore))
 	_prepara_era(s)
 	avanza(s)
 	return s
@@ -194,7 +198,9 @@ static func _prepara_era(s: Dictionary) -> void:
 		if c.iniziale: iniziali.append(id)
 		else: altre.append(id)
 	iniziali.sort(); altre.sort()
-	if s.ventures:
+	if s.get("solo", false):
+		Solo.mani(s, iniziali, altre)
+	elif s.ventures:
 		_mani_ventures(s, iniziali, altre)
 	else:
 		var tempo: Array = []
@@ -247,6 +253,7 @@ static func _prepara_era(s: Dictionary) -> void:
 	# team
 	var casa := Dati.casa(era)
 	for g in n:
+		if g == Solo.comp(s): continue
 		var p: Dictionary = s.giocatori[g]
 		var quanti: int = _team_iniziali(s, g)
 		if era == 1 or s.ventures: p.team_ris = maxi(4, quanti)
@@ -308,6 +315,7 @@ static func _prepara_era(s: Dictionary) -> void:
 				s.coda.append({"op": "progresso", "g": g, "tipo": "adattamento"})
 	if s.ventures: _inizio_era_ventures(s)
 	s.coda.append({"op": "turno_inizio"})
+	if s.get("solo", false): Solo.dopo_prepara(s)
 
 # ------------------------------------------------------------------ tabellone
 static func basi_sito(s: Dictionary, sid: String) -> Array:
@@ -458,6 +466,8 @@ static func _scopri(s: Dictionary, g: int, sid: String, i: int, pila: String, te
 		if t.speciale == "ritardo":
 			guadagna(s, g, -2, "Ritardo critico della missione")
 			continue
+		if g == Solo.comp(s) and t.speciale in ["fobi", "introversi"]:
+			continue
 		s.siti[sid].t[i] = k
 		s.eventi.append({"e": "tessera", "sito": sid, "i": i, "k": k, "g": g})
 		diario(s, "%s scopre %s su %s." % [nome(s, g), t.nome, Dati.sito(s.era, sid).nome], g)
@@ -485,7 +495,7 @@ static func _premi_tessera(s: Dictionary, g: int, t: Dictionary) -> void:
 ## Avanza il cubo Genetica o Rivelazione; a ogni giro completo assegna una carta Progresso.
 static func avanza_cubo(s: Dictionary, g: int, quale: String, n: int) -> void:
 	var p: Dictionary = s.giocatori[g]
-	if not ha_cubo(s, g, quale): return
+	if not ha_cubo(s, g, quale) or g == Solo.comp(s): return
 	var prima: int = p[quale]
 	p[quale] = prima + n
 	s.eventi.append({"e": "cubo", "g": g, "quale": quale, "v": p[quale]})
@@ -1214,7 +1224,7 @@ static func _mosse_azione(s: Dictionary, g: int, filtro: Dictionary) -> Array:
 					break
 	if era == 3 and not bloccata(s, "colonizza") and not filtro.has("carte"):
 		out.append_array(_mosse_colonizza(s, g))
-	if s.mazzo_vuoto or out.is_empty():
+	if (s.mazzo_vuoto and not s.get("solo", false)) or out.is_empty():
 		out.append({"t": "passa", "carte": [], "hq": g, "premi": [], "testo": "Passa" if s.mazzo_vuoto else "Nessuna azione possibile"})
 	return out
 
@@ -1339,6 +1349,7 @@ static func _colonizza(s: Dictionary, g: int, m: Dictionary) -> void:
 			guadagna(s, g, best, "colonia " + c.nome)
 	for r in s.colonie:
 		var col: Dictionary = s.colonie[r]
+		if int(col.g) == Solo.comp(s): continue
 		var eff: String = Dati.colonie[col.nome].effetto
 		if col.g == g:
 			if eff == "tu_colonizzi_1": guadagna(s, g, 1, "colonia " + col.nome)
@@ -1353,6 +1364,10 @@ static func _mosse_vantaggio(s: Dictionary, a: Dictionary) -> Array:
 	var c: Dictionary = Dati.carte[a.carta]
 	var k: String = c.vantaggio
 	var base := "Gioca %s: " % c.titolo
+	if s.get("solo", false):
+		out.append({"t": "vantaggio", "si": true, "testo": base + String(Solo.VANT_SOLO.get(k, c.testo))})
+		out.append({"t": "vantaggio", "si": false, "testo": "Non giocare %s" % c.titolo})
+		return out
 	if k == "sabotaggio":
 		for az in NOMINABILI:
 			if az == "rivelazione" and s.era == 1: continue
@@ -1570,6 +1585,7 @@ static func _reclama(s: Dictionary, g: int, r: int) -> void:
 		s.t["extra_v"] = true
 	p["contr_era"] = int(s.era)
 	_paga_speculazioni(s, "contratto", str(r), g)
+	if s.get("solo", false): Solo.contratto_preso(s, r)
 	s.eventi.append({"e": "contratto", "g": g, "r": r})
 	guadagna(s, g, premio, "contratto %d" % (r + 1))
 	s.t["contratti_turno"] = int(s.t.get("contratti_turno", 0)) + 1
@@ -1889,6 +1905,9 @@ static func _applica(s: Dictionary, m: Dictionary) -> void:
 			var c3: Dictionary = Dati.carte[carta]
 			diario(s, "%s gioca il Vantaggio %s." % [p.nome, c3.titolo], g)
 			s.eventi.append({"e": "vantaggio", "g": g, "carta": carta})
+			if s.get("solo", false):
+				Solo.vantaggio_tuo(s, carta, a.dati)
+				return
 			match c3.vantaggio:
 				"intercettazione": s.t["extra"] = true
 				"competitori": s.t["competitori"] = true
@@ -1970,11 +1989,20 @@ static func _esegui(s: Dictionary, op: Dictionary) -> void:
 					t.pista -= 1
 					if t.pista == 0: s.eventi.append({"e": "arrivo", "sito": t.sito, "g": g})
 			s.eventi.append({"e": "turno", "g": g})
+			if g == Solo.comp(s):
+				s.coda = [{"op": "comp_turno"}, {"op": "contratti"}, {"op": "turno_fine"}] + s.coda
+				return
 			s.coda = [{"op": "finestra", "ev": "inizio_turno", "dati": {}}, {"op": "azione"}, {"op": "contratti"}, {"op": "ricompense"},
 				{"op": "trasporto"}, {"op": "scarta"}, {"op": "pesca_fine"}, {"op": "turno_fine"}] + s.coda
 			if s.ventures: _inizio_turno_ventures(s, g)
 		"finestra":
 			var lista: Array = []
+			if s.get("solo", false):
+				for id in s.giocatori[0].mano:
+					if Dati.carte[id].vantaggio != "" and Solo.vantaggio_possibile(s, id, op.ev, op.dati):
+						lista.append({"op": "vantaggio", "g": 0, "carta": id, "ev": op.ev, "dati": op.dati})
+				s.coda = lista + s.coda
+				return
 			for d in n:
 				var k: int = (s.turno + d) % n
 				if vr(s, k, "no_vantaggi"): continue
@@ -1983,7 +2011,10 @@ static func _esegui(s: Dictionary, op: Dictionary) -> void:
 						lista.append({"op": "vantaggio", "g": k, "carta": id, "ev": op.ev, "dati": op.dati})
 			s.coda = lista + s.coda
 		"vantaggio":
-			if _vantaggio_possibile(s, int(op.g), op.carta, op.ev, op.dati):
+			if s.get("solo", false):
+				if Solo.vantaggio_possibile(s, op.carta, op.ev, op.dati):
+					_attendi(s, 0, "vantaggio", {"carta": op.carta, "ev": op.ev, "dati": op.dati})
+			elif _vantaggio_possibile(s, int(op.g), op.carta, op.ev, op.dati):
 				_attendi(s, int(op.g), "vantaggio", {"carta": op.carta, "ev": op.ev, "dati": op.dati})
 		"azione":
 			if s.giocatori[s.turno].passato: return
@@ -2006,6 +2037,9 @@ static func _esegui(s: Dictionary, op: Dictionary) -> void:
 		"sito": _attendi(s, int(op.g), "sito", op)
 		"team": _attendi(s, int(op.g), "team", op)
 		"scelta": _attendi(s, int(op.g), "scelta", op)
+		"comp_turno": Solo.turno(s)
+		"comp_esegui": Solo.esegui(s, String(op.carta))
+		"solo_scarto": Solo.chiedi_scarto(s)
 		"scarta_infra": _attendi(s, int(op.g), "scarta_infra", op)
 		"contratti":
 			var g2: int = s.turno
@@ -2074,6 +2108,8 @@ static func _turno_fine(s: Dictionary) -> void:
 	var pg: Dictionary = s.giocatori[g]
 	pg["ripeti"] = (int(pg.get("ripeti", 0)) + 1) if (az == pg.get("ult", "") and az == "progresso") else 0
 	pg["ult"] = az
+	if s.get("solo", false):
+		Solo.turno_fine(s, g); return
 	if s.ventures and int(s.era) == 3 and not s.dichiarato and int(s.fatti_era) >= 2:
 		s.dichiarato = true
 		s.coda = _scelte_punteggio(s, g) + [{"op": "turno_fine"}] + s.coda
@@ -2133,8 +2169,10 @@ static func _era_fine(s: Dictionary) -> void:
 		return
 	if s.era >= s.era_finale:
 		_fine_partita(s); return
+	if s.get("solo", false): Solo.bonus_fine_era(s)
 	var ops: Array = []
-	for g in n: ops.append({"op": "eredita", "g": g})
+	for g in n:
+		if g != Solo.comp(s): ops.append({"op": "eredita", "g": g})
 	ops.append({"op": "era_nuova"})
 	s.coda = ops
 
@@ -2144,6 +2182,10 @@ static func _fine_partita(s: Dictionary) -> void:
 	for g in n:
 		var p: Dictionary = s.giocatori[g]
 		var riga := {"g": g, "prima": p.profitto, "voci": []}
+		if g == Solo.comp(s):
+			riga["totale"] = p.profitto; riga["spareggio"] = [0, 0]
+			s.punteggi.append(riga)
+			continue
 		if s.era == 3:
 			for r in colonie_di(s, g):
 				if Dati.colonie[s.colonie[r].nome].effetto == "contratto_fine_era":
@@ -2207,6 +2249,7 @@ static func _fine_partita(s: Dictionary) -> void:
 		if r.totale == ordine[0].totale and r.spareggio == ordine[0].spareggio: s.vincitori.append(r.g)
 	s.finita = true
 	s.attesa = null
+	if s.get("solo", false): s.esito = Solo.esito(s)
 	var nomi: Array = []
 	for v in s.vincitori: nomi.append(nome(s, v))
 	diario(s, "Partita finita. Vince %s." % " e ".join(nomi))
@@ -2654,6 +2697,8 @@ static func _scelta_fatta(s: Dictionary, g: int, a: Dictionary, o: Dictionary) -
 		"punteggio":
 			p.alt = int(o.alt); p.alt_avv = int(o.get("avv", -1))
 			diario(s, "%s sceglie il profitto finale %s." % [p.nome, "alternativo del suo HQ" if int(o.alt) > 0 else "standard (colonie)"], g)
+		_:
+			if s.get("solo", false): Solo.scelta(s, a, o)
 
 static func _dopo_costruzione(s: Dictionary, g: int, op: Dictionary) -> void:
 	var p: Dictionary = s.giocatori[g]
