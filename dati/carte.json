@@ -1,0 +1,4350 @@
+[
+ {
+  "id": "M01",
+  "era": 1,
+  "titolo": "Motore chimico",
+  "titolo_orig": "Chemical Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M02",
+  "era": 1,
+  "titolo": "Motore chimico",
+  "titolo_orig": "Chemical Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M03",
+  "era": 1,
+  "titolo": "Motore chimico",
+  "titolo_orig": "Chemical Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M04",
+  "era": 1,
+  "titolo": "Motore chimico",
+  "titolo_orig": "Chemical Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M05",
+  "era": 1,
+  "titolo": "Modulo cargo",
+  "titolo_orig": "Cargo Pod",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M06",
+  "era": 1,
+  "titolo": "Modulo cargo",
+  "titolo_orig": "Cargo Pod",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M07",
+  "era": 1,
+  "titolo": "Modulo cargo",
+  "titolo_orig": "Cargo Pod",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M08",
+  "era": 1,
+  "titolo": "Modulo cargo",
+  "titolo_orig": "Cargo Pod",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M09",
+  "era": 1,
+  "titolo": "Modulo scientifico",
+  "titolo_orig": "Science Module",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M10",
+  "era": 1,
+  "titolo": "Modulo scientifico",
+  "titolo_orig": "Science Module",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M11",
+  "era": 1,
+  "titolo": "Modulo scientifico",
+  "titolo_orig": "Science Module",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M12",
+  "era": 1,
+  "titolo": "Modulo scientifico",
+  "titolo_orig": "Science Module",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M13",
+  "era": 1,
+  "titolo": "Motore nucleare a nocciolo solido",
+  "titolo_orig": "Solid Nuclear Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M14",
+  "era": 1,
+  "titolo": "Motore nucleare a nocciolo solido",
+  "titolo_orig": "Solid Nuclear Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M15",
+  "era": 1,
+  "titolo": "Motore nucleare a nocciolo solido",
+  "titolo_orig": "Solid Nuclear Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M16",
+  "era": 1,
+  "titolo": "Motore nucleare solido riutilizzabile",
+  "titolo_orig": "Reusable Solid Nuclear Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M17",
+  "era": 1,
+  "titolo": "Motore nucleare solido riutilizzabile",
+  "titolo_orig": "Reusable Solid Nuclear Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M18",
+  "era": 1,
+  "titolo": "Vettore pesante",
+  "titolo_orig": "Heavy Lifter",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M19",
+  "era": 1,
+  "titolo": "Vettore pesante",
+  "titolo_orig": "Heavy Lifter",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M20",
+  "era": 1,
+  "titolo": "Vettore pesante",
+  "titolo_orig": "Heavy Lifter",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M21",
+  "era": 1,
+  "titolo": "Vettore pesante",
+  "titolo_orig": "Heavy Lifter",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M22",
+  "era": 1,
+  "titolo": "Vettore pesante",
+  "titolo_orig": "Heavy Lifter",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M23",
+  "era": 1,
+  "titolo": "Modulo di costruzione",
+  "titolo_orig": "Build Module",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M24",
+  "era": 1,
+  "titolo": "Modulo di costruzione",
+  "titolo_orig": "Build Module",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M25",
+  "era": 1,
+  "titolo": "Modulo di costruzione",
+  "titolo_orig": "Build Module",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M26",
+  "era": 1,
+  "titolo": "Modulo di rilevamento",
+  "titolo_orig": "Survey Module",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M27",
+  "era": 1,
+  "titolo": "Modulo di rilevamento",
+  "titolo_orig": "Survey Module",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M28",
+  "era": 1,
+  "titolo": "Capsula di rilevamento",
+  "titolo_orig": "Survey Pod",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M29",
+  "era": 1,
+  "titolo": "Capsula di rilevamento",
+  "titolo_orig": "Survey Pod",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M30",
+  "era": 1,
+  "titolo": "Impianti di lavorazione",
+  "titolo_orig": "Processors",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M31",
+  "era": 1,
+  "titolo": "Impianti di lavorazione",
+  "titolo_orig": "Processors",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M32",
+  "era": 1,
+  "titolo": "Impianti di lavorazione",
+  "titolo_orig": "Processors",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M33",
+  "era": 1,
+  "titolo": "Escavatori",
+  "titolo_orig": "Excavators",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M34",
+  "era": 1,
+  "titolo": "Trivella di carotaggio",
+  "titolo_orig": "Core Driller",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M35",
+  "era": 1,
+  "titolo": "Trivella di carotaggio",
+  "titolo_orig": "Core Driller",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M36",
+  "era": 1,
+  "titolo": "Rover da costruzione",
+  "titolo_orig": "Construction Rover",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M37",
+  "era": 1,
+  "titolo": "Acceleratore genomico",
+  "titolo_orig": "Genome Accelerator",
+  "opzioni": [
+   {
+    "tipo": "ricerca",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "genetica",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M38",
+  "era": 1,
+  "titolo": "Acceleratore genomico",
+  "titolo_orig": "Genome Accelerator",
+  "opzioni": [
+   {
+    "tipo": "ricerca",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "genetica",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M39",
+  "era": 1,
+  "titolo": "Escavatori",
+  "titolo_orig": "Excavators",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "M40",
+  "era": 1,
+  "titolo": "Sonda per lo spazio vicino",
+  "titolo_orig": "Near Space Probe",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "sonda",
+  "testo": "Poni una tessera Scoperta in un sito vuoto. Ottieni ogni premio immediato."
+ },
+ {
+  "id": "M41",
+  "era": 1,
+  "titolo": "Sonda per lo spazio vicino",
+  "titolo_orig": "Near Space Probe",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "sonda",
+  "testo": "Poni una tessera Scoperta in un sito vuoto. Ottieni ogni premio immediato."
+ },
+ {
+  "id": "M42",
+  "era": 1,
+  "titolo": "Intercettazione",
+  "titolo_orig": "Intercept",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "intercettazione",
+  "speciale": "",
+  "testo": "Giocala all'inizio del tuo turno. Fai due turni di fila."
+ },
+ {
+  "id": "M43",
+  "era": 1,
+  "titolo": "Recupero",
+  "titolo_orig": "Salvage",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "recupero_nome",
+  "speciale": "",
+  "testo": "All'inizio del tuo turno, nomina un'azione. Prendi dalle offerte tutte le carte con quell'azione."
+ },
+ {
+  "id": "M44",
+  "era": 1,
+  "titolo": "Rubare",
+  "titolo_orig": "Poach",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "rubare",
+  "speciale": "",
+  "testo": "Alla fine del turno di un avversario, prendi in mano tutte le carte che ha scartato."
+ },
+ {
+  "id": "M45",
+  "era": 1,
+  "titolo": "Piratare",
+  "titolo_orig": "Hack",
+  "opzioni": [
+   {
+    "tipo": "ricerca",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "piratare",
+  "speciale": "",
+  "testo": "All'inizio del turno di un avversario, prendi una carta dalle offerte."
+ },
+ {
+  "id": "M46",
+  "era": 1,
+  "titolo": "Sabotaggio",
+  "titolo_orig": "Sabotage",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "sabotaggio",
+  "speciale": "",
+  "testo": "All'inizio di un turno qualsiasi, nomina un'azione. Fino all'inizio del tuo prossimo turno quell'azione non può essere effettuata."
+ },
+ {
+  "id": "P01",
+  "era": 2,
+  "titolo": "Motore nucleare a gas a ciclo chiuso",
+  "titolo_orig": "Closed Gas Core Nuclear Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P02",
+  "era": 2,
+  "titolo": "Propulsore nucleare a gas a ciclo chiuso",
+  "titolo_orig": "Closed Gas Core Nuclear Booster",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P03",
+  "era": 2,
+  "titolo": "Propulsore nucleare a gas a ciclo chiuso",
+  "titolo_orig": "Closed Gas Core Nuclear Booster",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P04",
+  "era": 2,
+  "titolo": "Propulsore nucleare a gas a ciclo chiuso",
+  "titolo_orig": "Closed Gas Core Nuclear Booster",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P05",
+  "era": 2,
+  "titolo": "Propulsore scientifico",
+  "titolo_orig": "Science Booster",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P06",
+  "era": 2,
+  "titolo": "Propulsore scientifico",
+  "titolo_orig": "Science Booster",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P07",
+  "era": 2,
+  "titolo": "Rete coltivata",
+  "titolo_orig": "Grown Mesh",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 1,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P08",
+  "era": 2,
+  "titolo": "Rete coltivata",
+  "titolo_orig": "Grown Mesh",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 1,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P09",
+  "era": 2,
+  "titolo": "Rete coltivata",
+  "titolo_orig": "Grown Mesh",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 1,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P10",
+  "era": 2,
+  "titolo": "Ingegneri",
+  "titolo_orig": "Engineers",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P11",
+  "era": 2,
+  "titolo": "Ingegneri",
+  "titolo_orig": "Engineers",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P12",
+  "era": 2,
+  "titolo": "Droni da rilevamento",
+  "titolo_orig": "Survey Drones",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P13",
+  "era": 2,
+  "titolo": "Motore nucleare a gas a ciclo chiuso",
+  "titolo_orig": "Closed Gas Core Nuclear Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P14",
+  "era": 2,
+  "titolo": "Motore nucleare a gas a ciclo chiuso",
+  "titolo_orig": "Closed Gas Core Nuclear Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P15",
+  "era": 2,
+  "titolo": "Motore nucleare a gas a ciclo aperto",
+  "titolo_orig": "Open Gas Core Nuclear Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 6,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P16",
+  "era": 2,
+  "titolo": "Motore nucleare a gas a ciclo aperto",
+  "titolo_orig": "Open Gas Core Nuclear Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 6,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P17",
+  "era": 2,
+  "titolo": "Motore nucleare a gas a ciclo aperto",
+  "titolo_orig": "Open Gas Core Nuclear Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 6,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P18",
+  "era": 2,
+  "titolo": "Propulsore nucleare a gas a ciclo aperto",
+  "titolo_orig": "Open Gas Core Nuclear Booster",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": true,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P19",
+  "era": 2,
+  "titolo": "Propulsore nucleare a gas a ciclo aperto",
+  "titolo_orig": "Open Gas Core Nuclear Booster",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": true,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P20",
+  "era": 2,
+  "titolo": "Estrusori",
+  "titolo_orig": "Extruders",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P21",
+  "era": 2,
+  "titolo": "Micro rete",
+  "titolo_orig": "Micro Mesh",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P22",
+  "era": 2,
+  "titolo": "Micro rete",
+  "titolo_orig": "Micro Mesh",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P23",
+  "era": 2,
+  "titolo": "Micro rete",
+  "titolo_orig": "Micro Mesh",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P24",
+  "era": 2,
+  "titolo": "Estrusori",
+  "titolo_orig": "Extruders",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P25",
+  "era": 2,
+  "titolo": "Droni da rilevamento",
+  "titolo_orig": "Survey Drones",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P26",
+  "era": 2,
+  "titolo": "Droni da rilevamento",
+  "titolo_orig": "Survey Drones",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P27",
+  "era": 2,
+  "titolo": "Droni da rilevamento",
+  "titolo_orig": "Survey Drones",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P28",
+  "era": 2,
+  "titolo": "Motore a fusione",
+  "titolo_orig": "Fusion Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 8,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P29",
+  "era": 2,
+  "titolo": "Motore a fusione",
+  "titolo_orig": "Fusion Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 8,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P30",
+  "era": 2,
+  "titolo": "Motore a fusione",
+  "titolo_orig": "Fusion Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 8,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P31",
+  "era": 2,
+  "titolo": "Catapulta nucleare",
+  "titolo_orig": "Nuclear Mass Driver",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P32",
+  "era": 2,
+  "titolo": "Catapulta nucleare",
+  "titolo_orig": "Nuclear Mass Driver",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P33",
+  "era": 2,
+  "titolo": "Catapulta nucleare",
+  "titolo_orig": "Nuclear Mass Driver",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P34",
+  "era": 2,
+  "titolo": "Fabbrica a gravità zero",
+  "titolo_orig": "Zero G Factory",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P35",
+  "era": 2,
+  "titolo": "Fabbrica a gravità zero",
+  "titolo_orig": "Zero G Factory",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P36",
+  "era": 2,
+  "titolo": "Fabbrica a gravità zero",
+  "titolo_orig": "Zero G Factory",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P37",
+  "era": 2,
+  "titolo": "Laboratori mobili",
+  "titolo_orig": "Mobile Labs",
+  "opzioni": [
+   {
+    "tipo": "ricerca",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P38",
+  "era": 2,
+  "titolo": "Laboratori mobili",
+  "titolo_orig": "Mobile Labs",
+  "opzioni": [
+   {
+    "tipo": "ricerca",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P39",
+  "era": 2,
+  "titolo": "Acceleratore genomico",
+  "titolo_orig": "Genome Accelerator",
+  "opzioni": [
+   {
+    "tipo": "ricerca",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "genetica",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P40",
+  "era": 2,
+  "titolo": "Salto quantico",
+  "titolo_orig": "Quantum Leap",
+  "opzioni": [
+   {
+    "tipo": "ricerca",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "rivelazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P41",
+  "era": 2,
+  "titolo": "Forgia di cloni",
+  "titolo_orig": "Clone Forge",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "genetica",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P42",
+  "era": 2,
+  "titolo": "Forgia di cloni",
+  "titolo_orig": "Clone Forge",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "genetica",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P43",
+  "era": 2,
+  "titolo": "Escavatori analitici",
+  "titolo_orig": "Analytic Excavators",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "rivelazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P44",
+  "era": 2,
+  "titolo": "Escavatori analitici",
+  "titolo_orig": "Analytic Excavators",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "rivelazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P45",
+  "era": 2,
+  "titolo": "Cyborg da rilevamento",
+  "titolo_orig": "Survey Cyborgs",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "genetica",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P46",
+  "era": 2,
+  "titolo": "Micro ricombinatori",
+  "titolo_orig": "Micro Splicers",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "genetica",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P47",
+  "era": 2,
+  "titolo": "Minatore da rilevamento",
+  "titolo_orig": "Survey Miner",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "P48",
+  "era": 2,
+  "titolo": "Prototipo ad antimateria",
+  "titolo_orig": "Antimatter Prototype",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "prototipo",
+  "testo": "Sposta uno dei tuoi team che si trova nel Sistema Solare Interno in un sito qualsiasi."
+ },
+ {
+  "id": "P49",
+  "era": 2,
+  "titolo": "Brevetto dell'antimateria",
+  "titolo_orig": "Antimatter Patent",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "brevetto",
+  "testo": "Ottieni 2Ŧ."
+ },
+ {
+  "id": "P50",
+  "era": 2,
+  "titolo": "Sonda per lo spazio profondo",
+  "titolo_orig": "Deep Space Probe",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "sonda",
+  "testo": "Poni una tessera Scoperta in un sito vuoto. Ottieni ogni premio immediato."
+ },
+ {
+  "id": "P51",
+  "era": 2,
+  "titolo": "Sonda per lo spazio profondo",
+  "titolo_orig": "Deep Space Probe",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "sonda",
+  "testo": "Poni una tessera Scoperta in un sito vuoto. Ottieni ogni premio immediato."
+ },
+ {
+  "id": "P52",
+  "era": 2,
+  "titolo": "Microbi ostili",
+  "titolo_orig": "Hostile Microbes",
+  "opzioni": [
+   {
+    "tipo": "genetica",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "microbi",
+  "speciale": "",
+  "testo": "Giocala alla fine di un turno qualsiasi. Per ogni base su una tessera Scoperta con vita, il proprietario perde 1Ŧ."
+ },
+ {
+  "id": "P53",
+  "era": 2,
+  "titolo": "Sabotaggio",
+  "titolo_orig": "Sabotage",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "sabotaggio",
+  "speciale": "",
+  "testo": "All'inizio di un turno qualsiasi, nomina un'azione. Fino all'inizio del tuo prossimo turno quell'azione non può essere effettuata."
+ },
+ {
+  "id": "P54",
+  "era": 2,
+  "titolo": "Rubare",
+  "titolo_orig": "Poach",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "rubare",
+  "speciale": "",
+  "testo": "Alla fine del turno di un avversario, prendi in mano tutte le carte che ha scartato."
+ },
+ {
+  "id": "P55",
+  "era": 2,
+  "titolo": "Piratare",
+  "titolo_orig": "Hack",
+  "opzioni": [
+   {
+    "tipo": "ricerca",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "piratare",
+  "speciale": "",
+  "testo": "All'inizio del turno di un avversario, prendi una carta dalle offerte."
+ },
+ {
+  "id": "P56",
+  "era": 2,
+  "titolo": "Intercettazione",
+  "titolo_orig": "Intercept",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 6,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "intercettazione",
+  "speciale": "",
+  "testo": "Giocala all'inizio del tuo turno. Fai due turni di fila."
+ },
+ {
+  "id": "P57",
+  "era": 2,
+  "titolo": "Competitori",
+  "titolo_orig": "Competitors",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "competitori",
+  "speciale": "",
+  "testo": "Quando effettui un'azione in questo turno, puoi usare le Infra di due HQ e gli avversari non ricevono ricompense per le loro Infra."
+ },
+ {
+  "id": "P58",
+  "era": 2,
+  "titolo": "Influenza sul mercato",
+  "titolo_orig": "Market Influence",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "mercato21",
+  "speciale": "",
+  "testo": "Quando un contratto viene completato: se era tuo ottieni 2Ŧ; se era di un avversario ottieni 1Ŧ."
+ },
+ {
+  "id": "P59",
+  "era": 2,
+  "titolo": "Recupero",
+  "titolo_orig": "Salvage",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "recupero_nome",
+  "speciale": "",
+  "testo": "All'inizio del tuo turno, nomina un'azione. Prendi dalle offerte tutte le carte con quell'azione."
+ },
+ {
+  "id": "S01",
+  "era": 3,
+  "titolo": "Propulsore a fusione",
+  "titolo_orig": "Fusion Booster",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S02",
+  "era": 3,
+  "titolo": "Propulsore a fusione",
+  "titolo_orig": "Fusion Booster",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S03",
+  "era": 3,
+  "titolo": "Propulsore a fusione",
+  "titolo_orig": "Fusion Booster",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S04",
+  "era": 3,
+  "titolo": "Motore ad antimateria di 1ª generazione",
+  "titolo_orig": "1st Gen Antimatter Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S05",
+  "era": 3,
+  "titolo": "Motore ad antimateria di 1ª generazione",
+  "titolo_orig": "1st Gen Antimatter Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S06",
+  "era": 3,
+  "titolo": "Motore ad antimateria di 1ª generazione",
+  "titolo_orig": "1st Gen Antimatter Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S07",
+  "era": 3,
+  "titolo": "Vettore a fusione",
+  "titolo_orig": "Fusion Lifter",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S08",
+  "era": 3,
+  "titolo": "Vettore a fusione",
+  "titolo_orig": "Fusion Lifter",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S09",
+  "era": 3,
+  "titolo": "Vettore a fusione",
+  "titolo_orig": "Fusion Lifter",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S10",
+  "era": 3,
+  "titolo": "Ingegneri interstellari",
+  "titolo_orig": "Interstellar Engineers",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S11",
+  "era": 3,
+  "titolo": "Ingegneri interstellari",
+  "titolo_orig": "Interstellar Engineers",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S12",
+  "era": 3,
+  "titolo": "Ingegneri interstellari",
+  "titolo_orig": "Interstellar Engineers",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": true,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S13",
+  "era": 3,
+  "titolo": "Propulsore ad antimateria",
+  "titolo_orig": "Antimatter Booster",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": true,
+    "moltiplica": true
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S14",
+  "era": 3,
+  "titolo": "Propulsore ad antimateria",
+  "titolo_orig": "Antimatter Booster",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": true,
+    "moltiplica": true
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S15",
+  "era": 3,
+  "titolo": "Propulsore ad antimateria",
+  "titolo_orig": "Antimatter Booster",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": true,
+    "moltiplica": true
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S16",
+  "era": 3,
+  "titolo": "Motore a fusione avanzato",
+  "titolo_orig": "Advanced Fusion Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 6,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S17",
+  "era": 3,
+  "titolo": "Motore a fusione avanzato",
+  "titolo_orig": "Advanced Fusion Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 6,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S18",
+  "era": 3,
+  "titolo": "Motore ad antimateria avanzato",
+  "titolo_orig": "Advanced Antimatter Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S19",
+  "era": 3,
+  "titolo": "Motore ad antimateria avanzato",
+  "titolo_orig": "Advanced Antimatter Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S20",
+  "era": 3,
+  "titolo": "Motore ad antimateria avanzato",
+  "titolo_orig": "Advanced Antimatter Drive",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S21",
+  "era": 3,
+  "titolo": "Esploratore ad antimateria",
+  "titolo_orig": "Antimatter Surveyor",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S22",
+  "era": 3,
+  "titolo": "Esploratore ad antimateria",
+  "titolo_orig": "Antimatter Surveyor",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S23",
+  "era": 3,
+  "titolo": "Esploratore ad antimateria",
+  "titolo_orig": "Antimatter Surveyor",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S24",
+  "era": 3,
+  "titolo": "Esploratore ad antimateria",
+  "titolo_orig": "Antimatter Surveyor",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S25",
+  "era": 3,
+  "titolo": "Vettore ad antimateria",
+  "titolo_orig": "Antimatter Lifter",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S26",
+  "era": 3,
+  "titolo": "Vettore ad antimateria",
+  "titolo_orig": "Antimatter Lifter",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S27",
+  "era": 3,
+  "titolo": "Vettore ad antimateria",
+  "titolo_orig": "Antimatter Lifter",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S28",
+  "era": 3,
+  "titolo": "Estrusori",
+  "titolo_orig": "Extruders",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S29",
+  "era": 3,
+  "titolo": "Estrusori",
+  "titolo_orig": "Extruders",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S30",
+  "era": 3,
+  "titolo": "Estrusori",
+  "titolo_orig": "Extruders",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S31",
+  "era": 3,
+  "titolo": "Estrusori",
+  "titolo_orig": "Extruders",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 2,
+    "schermato": true,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S32",
+  "era": 3,
+  "titolo": "Megastrutture",
+  "titolo_orig": "Mega Structures",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S33",
+  "era": 3,
+  "titolo": "Megastrutture",
+  "titolo_orig": "Mega Structures",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S34",
+  "era": 3,
+  "titolo": "Manipolatori di materia",
+  "titolo_orig": "Matter Manipulators",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S35",
+  "era": 3,
+  "titolo": "Manipolatori di materia",
+  "titolo_orig": "Matter Manipulators",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S36",
+  "era": 3,
+  "titolo": "Manipolatori di materia",
+  "titolo_orig": "Matter Manipulators",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S37",
+  "era": 3,
+  "titolo": "Nano minatori",
+  "titolo_orig": "Nano Miners",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "produzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S38",
+  "era": 3,
+  "titolo": "Nano minatori",
+  "titolo_orig": "Nano Miners",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "produzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S39",
+  "era": 3,
+  "titolo": "Nano minatori",
+  "titolo_orig": "Nano Miners",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "produzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S40",
+  "era": 3,
+  "titolo": "Fonderia stellare",
+  "titolo_orig": "Stellar Foundry",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S41",
+  "era": 3,
+  "titolo": "Fonderia stellare",
+  "titolo_orig": "Stellar Foundry",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "costruzione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S42",
+  "era": 3,
+  "titolo": "Scanner stellare",
+  "titolo_orig": "Star Scanner",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S43",
+  "era": 3,
+  "titolo": "Scanner stellare",
+  "titolo_orig": "Star Scanner",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": true,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S44",
+  "era": 3,
+  "titolo": "Eso investigatori",
+  "titolo_orig": "Exo Investigators",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "rivelazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S45",
+  "era": 3,
+  "titolo": "Eso investigatori",
+  "titolo_orig": "Exo Investigators",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "rivelazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S46",
+  "era": 3,
+  "titolo": "Cyborg da rilevamento",
+  "titolo_orig": "Survey Cyborgs",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "genetica",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S47",
+  "era": 3,
+  "titolo": "Cyborg da rilevamento",
+  "titolo_orig": "Survey Cyborgs",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "genetica",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S48",
+  "era": 3,
+  "titolo": "Minatore da rilevamento",
+  "titolo_orig": "Survey Miner",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S49",
+  "era": 3,
+  "titolo": "Minatore da rilevamento",
+  "titolo_orig": "Survey Miner",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S50",
+  "era": 3,
+  "titolo": "Minatore da rilevamento",
+  "titolo_orig": "Survey Miner",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S51",
+  "era": 3,
+  "titolo": "Rete di ricerca e sviluppo",
+  "titolo_orig": "R&D Network",
+  "opzioni": [
+   {
+    "tipo": "ricerca",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S52",
+  "era": 3,
+  "titolo": "Rete di ricerca e sviluppo",
+  "titolo_orig": "R&D Network",
+  "opzioni": [
+   {
+    "tipo": "ricerca",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 3,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S53",
+  "era": 3,
+  "titolo": "Acceleratore genomico",
+  "titolo_orig": "Genome Accelerator",
+  "opzioni": [
+   {
+    "tipo": "ricerca",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "genetica",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S54",
+  "era": 3,
+  "titolo": "Acceleratore genomico",
+  "titolo_orig": "Genome Accelerator",
+  "opzioni": [
+   {
+    "tipo": "ricerca",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "genetica",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S55",
+  "era": 3,
+  "titolo": "Salto quantico",
+  "titolo_orig": "Quantum Leap",
+  "opzioni": [
+   {
+    "tipo": "ricerca",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "rivelazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S56",
+  "era": 3,
+  "titolo": "Forgia di cloni",
+  "titolo_orig": "Clone Forge",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "genetica",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S57",
+  "era": 3,
+  "titolo": "Forgia di cloni",
+  "titolo_orig": "Clone Forge",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "genetica",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S58",
+  "era": 3,
+  "titolo": "Escavatori analitici",
+  "titolo_orig": "Analytic Excavators",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "rivelazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S59",
+  "era": 3,
+  "titolo": "Escavatori analitici",
+  "titolo_orig": "Analytic Excavators",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "rivelazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S60",
+  "era": 3,
+  "titolo": "Sintesi del DNA",
+  "titolo_orig": "DNA Synthesis",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "genetica",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S61",
+  "era": 3,
+  "titolo": "Acceleratori evolutivi",
+  "titolo_orig": "Evo Accelerators",
+  "opzioni": [
+   {
+    "tipo": "genetica",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "rivelazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S62",
+  "era": 3,
+  "titolo": "Acceleratori evolutivi",
+  "titolo_orig": "Evo Accelerators",
+  "opzioni": [
+   {
+    "tipo": "genetica",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "rivelazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S63",
+  "era": 3,
+  "titolo": "Nano minatori",
+  "titolo_orig": "Nano Miners",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "produzione",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S64",
+  "era": 3,
+  "titolo": "Nano ricombinatori",
+  "titolo_orig": "Nano Splicers",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   },
+   {
+    "tipo": "genetica",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S65",
+  "era": 3,
+  "titolo": "Meta investigatori",
+  "titolo_orig": "Meta Investigators",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "rivelazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S66",
+  "era": 3,
+  "titolo": "Prototipo superluminale",
+  "titolo_orig": "FTL Prototype",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 6,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S67",
+  "era": 3,
+  "titolo": "Prototipo superluminale",
+  "titolo_orig": "FTL Prototype",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": true
+   },
+   {
+    "tipo": "esplorazione",
+    "valore": 6,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "testo": ""
+ },
+ {
+  "id": "S68",
+  "era": 3,
+  "titolo": "Fuga di notizie",
+  "titolo_orig": "Leak",
+  "opzioni": [
+   {
+    "tipo": "rivelazione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "fuga",
+  "speciale": "",
+  "testo": "Quando un avversario sceglie una carta Avanzamento con premio 2Ŧ, ricevi tu la copia senza premio, se disponibile."
+ },
+ {
+  "id": "S69",
+  "era": 3,
+  "titolo": "Influenza sul mercato",
+  "titolo_orig": "Market Influence",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "mercato32",
+  "speciale": "",
+  "testo": "Quando un contratto viene completato: se era tuo ottieni 3Ŧ; se era di un avversario ottieni 2Ŧ."
+ },
+ {
+  "id": "S70",
+  "era": 3,
+  "titolo": "Diversione",
+  "titolo_orig": "Divert",
+  "opzioni": [
+   {
+    "tipo": "produzione",
+    "valore": 1,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "diversione",
+  "speciale": "",
+  "testo": "Quando un avversario Produce, ottieni anche tu XŦ, dove X è la metà di quanto ha ottenuto (arrotonda per eccesso)."
+ },
+ {
+  "id": "S71",
+  "era": 3,
+  "titolo": "Intercettazione",
+  "titolo_orig": "Intercept",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": true
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "intercettazione",
+  "speciale": "",
+  "testo": "Giocala all'inizio del tuo turno. Fai due turni di fila."
+ },
+ {
+  "id": "S72",
+  "era": 3,
+  "titolo": "Sabotaggio",
+  "titolo_orig": "Sabotage",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "sabotaggio",
+  "speciale": "",
+  "testo": "All'inizio di un turno qualsiasi, nomina un'azione. Fino all'inizio del tuo prossimo turno quell'azione non può essere effettuata."
+ },
+ {
+  "id": "S73",
+  "era": 3,
+  "titolo": "Rubare",
+  "titolo_orig": "Poach",
+  "opzioni": [
+   {
+    "tipo": "esplorazione",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "rubare",
+  "speciale": "",
+  "testo": "Alla fine del turno di un avversario, prendi in mano tutte le carte che ha scartato."
+ },
+ {
+  "id": "S74",
+  "era": 3,
+  "titolo": "Piratare",
+  "titolo_orig": "Hack",
+  "opzioni": [
+   {
+    "tipo": "ricerca",
+    "valore": 2,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "piratare",
+  "speciale": "",
+  "testo": "All'inizio del turno di un avversario, prendi una carta dalle offerte."
+ },
+ {
+  "id": "S75",
+  "era": 3,
+  "titolo": "Competitori",
+  "titolo_orig": "Competitors",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "competitori",
+  "speciale": "",
+  "testo": "Quando effettui un'azione in questo turno, puoi usare le Infra di due HQ e gli avversari non ricevono ricompense per le loro Infra."
+ },
+ {
+  "id": "S76",
+  "era": 3,
+  "titolo": "Incompatibile",
+  "titolo_orig": "Incompatible",
+  "opzioni": [
+   {
+    "tipo": "movimento",
+    "valore": 4,
+    "schermato": false,
+    "moltiplica": true
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "incompatibile",
+  "speciale": "",
+  "testo": "Giocala all'inizio del tuo turno. Ogni giocatore deve scartare dal proprio HQ una carta Infra di un'era precedente."
+ },
+ {
+  "id": "S77",
+  "era": 3,
+  "titolo": "Trattative",
+  "titolo_orig": "Negotiations",
+  "opzioni": [
+   {
+    "tipo": "costruzione",
+    "valore": 5,
+    "schermato": false,
+    "moltiplica": false
+   }
+  ],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "trattative",
+  "speciale": "",
+  "testo": "Giocala quando completi il Contratto 2, 4 o 7. Riduci di uno il requisito numerico del contratto."
+ },
+ {
+  "id": "T1",
+  "era": 0,
+  "titolo": "Tempo",
+  "titolo_orig": "Time",
+  "opzioni": [],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "tempo": true,
+  "testo": "Quando effettui un'azione di Movimento, Esplorazione o Costruzione, scegli: raddoppia il valore totale dell'azione, oppure usa il valore totale due volte, una per ciascuno di due team."
+ },
+ {
+  "id": "T2",
+  "era": 0,
+  "titolo": "Tempo",
+  "titolo_orig": "Time",
+  "opzioni": [],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "tempo": true,
+  "testo": "Quando effettui un'azione di Movimento, Esplorazione o Costruzione, scegli: raddoppia il valore totale dell'azione, oppure usa il valore totale due volte, una per ciascuno di due team."
+ },
+ {
+  "id": "T3",
+  "era": 0,
+  "titolo": "Tempo",
+  "titolo_orig": "Time",
+  "opzioni": [],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "tempo": true,
+  "testo": "Quando effettui un'azione di Movimento, Esplorazione o Costruzione, scegli: raddoppia il valore totale dell'azione, oppure usa il valore totale due volte, una per ciascuno di due team."
+ },
+ {
+  "id": "T4",
+  "era": 0,
+  "titolo": "Tempo",
+  "titolo_orig": "Time",
+  "opzioni": [],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "tempo": true,
+  "testo": "Quando effettui un'azione di Movimento, Esplorazione o Costruzione, scegli: raddoppia il valore totale dell'azione, oppure usa il valore totale due volte, una per ciascuno di due team."
+ },
+ {
+  "id": "T5",
+  "era": 0,
+  "titolo": "Tempo",
+  "titolo_orig": "Time",
+  "opzioni": [],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "tempo": true,
+  "testo": "Quando effettui un'azione di Movimento, Esplorazione o Costruzione, scegli: raddoppia il valore totale dell'azione, oppure usa il valore totale due volte, una per ciascuno di due team."
+ },
+ {
+  "id": "T6",
+  "era": 0,
+  "titolo": "Tempo",
+  "titolo_orig": "Time",
+  "opzioni": [],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "tempo": true,
+  "testo": "Quando effettui un'azione di Movimento, Esplorazione o Costruzione, scegli: raddoppia il valore totale dell'azione, oppure usa il valore totale due volte, una per ciascuno di due team."
+ },
+ {
+  "id": "T7",
+  "era": 0,
+  "titolo": "Tempo",
+  "titolo_orig": "Time",
+  "opzioni": [],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "tempo": true,
+  "testo": "Quando effettui un'azione di Movimento, Esplorazione o Costruzione, scegli: raddoppia il valore totale dell'azione, oppure usa il valore totale due volte, una per ciascuno di due team."
+ },
+ {
+  "id": "T8",
+  "era": 0,
+  "titolo": "Tempo",
+  "titolo_orig": "Time",
+  "opzioni": [],
+  "infra": false,
+  "iniziale": false,
+  "vantaggio": "",
+  "speciale": "",
+  "tempo": true,
+  "testo": "Quando effettui un'azione di Movimento, Esplorazione o Costruzione, scegli: raddoppia il valore totale dell'azione, oppure usa il valore totale due volte, una per ciascuno di due team."
+ }
+]

@@ -1,0 +1,294 @@
+[
+ {
+  "nome": "Anderson",
+  "valore": 4,
+  "effetto": "avv_colonizza_1",
+  "giocatori": [
+   2
+  ],
+  "img": "6097F03330E7",
+  "testo": "Ogni volta che un avversario Colonizza, ottieni 1Ŧ."
+ },
+ {
+  "nome": "Butterfield",
+  "valore": 3,
+  "effetto": "nessuno",
+  "giocatori": [
+   2,
+   3,
+   4
+  ],
+  "img": "10A32FA268BA",
+  "testo": "Nessun beneficio speciale."
+ },
+ {
+  "nome": "Cohen",
+  "valore": 4,
+  "effetto": "sicurezza",
+  "giocatori": [
+   2
+  ],
+  "img": "DDC0C1C0B910",
+  "testo": "Ottieni 1Ŧ per ogni sito in cui hai una base Sicurezza."
+ },
+ {
+  "nome": "Fernandez",
+  "valore": 5,
+  "effetto": "avv_produce_1",
+  "giocatori": [
+   2
+  ],
+  "img": "6C228982432D",
+  "testo": "Ogni volta che il tuo avversario Produce, ottieni 1Ŧ."
+ },
+ {
+  "nome": "Fulsang",
+  "valore": 3,
+  "effetto": "nessuno",
+  "giocatori": [
+   3,
+   4
+  ],
+  "img": "060EDE2CD20C",
+  "testo": "Nessun beneficio speciale."
+ },
+ {
+  "nome": "Garcia",
+  "valore": 4,
+  "effetto": "avv_contratto_1",
+  "giocatori": [
+   3,
+   4
+  ],
+  "img": "DA71F7C30791",
+  "testo": "Ogni volta che un avversario completa un contratto, ottieni 1Ŧ."
+ },
+ {
+  "nome": "Gonzalez",
+  "valore": 4,
+  "effetto": "sicurezza",
+  "giocatori": [
+   3,
+   4
+  ],
+  "img": "4FF011D84C80",
+  "testo": "Ottieni 1Ŧ per ogni sito in cui hai una base Sicurezza."
+ },
+ {
+  "nome": "Hernandez",
+  "valore": 4,
+  "effetto": "avanzamenti_in_gioco",
+  "giocatori": [
+   4
+  ],
+  "img": "EA715E172B66",
+  "testo": "Ottieni 1Ŧ per ogni Avanzamento in gioco."
+ },
+ {
+  "nome": "Ivanov",
+  "valore": 6,
+  "effetto": "avv_colonizza_2",
+  "giocatori": [
+   2
+  ],
+  "img": "58D1A3203EF5",
+  "testo": "Ogni volta che il tuo avversario Colonizza, ottieni 2Ŧ."
+ },
+ {
+  "nome": "Jensen",
+  "valore": 3,
+  "effetto": "nessuno",
+  "giocatori": [
+   2,
+   3,
+   4
+  ],
+  "img": "F588CE932213",
+  "testo": "Nessun beneficio speciale."
+ },
+ {
+  "nome": "Kumar",
+  "valore": 4,
+  "effetto": "adattamenti_in_gioco",
+  "giocatori": [
+   3
+  ],
+  "img": "1EBB529992EC",
+  "testo": "Ottieni 1Ŧ ogni due Adattamenti in gioco."
+ },
+ {
+  "nome": "Lee",
+  "valore": 6,
+  "effetto": "contratto_fine_era",
+  "giocatori": [
+   2
+  ],
+  "img": "36DE89509322",
+  "testo": "Alla fine dell'era reclama un contratto non completato."
+ },
+ {
+  "nome": "Li",
+  "valore": 6,
+  "effetto": "tu_colonizzi_n",
+  "giocatori": [
+   2,
+   3,
+   4
+  ],
+  "img": "32FBAEB39439",
+  "testo": "Ogni volta che Colonizzi, questa compresa, ottieni Ŧ pari al numero di colonie che controlli."
+ },
+ {
+  "nome": "Lopez",
+  "valore": 6,
+  "effetto": "tu_colonizzi_n",
+  "giocatori": [
+   3,
+   4
+  ],
+  "img": "4ADE74C797CD",
+  "testo": "Ogni volta che Colonizzi, questa compresa, ottieni Ŧ pari al numero di colonie che controlli."
+ },
+ {
+  "nome": "Martin",
+  "valore": 4,
+  "effetto": "avanzamenti_in_gioco",
+  "giocatori": [
+   4
+  ],
+  "img": "D2F055B7872A",
+  "testo": "Ottieni 1Ŧ per ogni Avanzamento in gioco."
+ },
+ {
+  "nome": "Muller",
+  "valore": 4,
+  "effetto": "avv_contratto_1",
+  "giocatori": [
+   3,
+   4
+  ],
+  "img": "73E1147A43DD",
+  "testo": "Ogni volta che un avversario completa un contratto, ottieni 1Ŧ."
+ },
+ {
+  "nome": "Nguyen",
+  "valore": 6,
+  "effetto": "tuoi_progressi",
+  "giocatori": [
+   2,
+   3,
+   4
+  ],
+  "img": "C44E9A73A135",
+  "testo": "Ottieni 1Ŧ per ogni Adattamento e Avanzamento che possiedi."
+ },
+ {
+  "nome": "Novak",
+  "valore": 4,
+  "effetto": "adattamenti_in_gioco",
+  "giocatori": [
+   3
+  ],
+  "img": "B5DB1C6011B9",
+  "testo": "Ottieni 1Ŧ ogni due Adattamenti in gioco."
+ },
+ {
+  "nome": "Rodriguez",
+  "valore": 5,
+  "effetto": "avv_colonizza_1",
+  "giocatori": [
+   3,
+   4
+  ],
+  "img": "BBA32F1AF122",
+  "testo": "Ogni volta che un avversario Colonizza, ottieni 1Ŧ."
+ },
+ {
+  "nome": "Rossi",
+  "valore": 5,
+  "effetto": "adattamenti_in_gioco",
+  "giocatori": [
+   4
+  ],
+  "img": "D98EF74DE986",
+  "testo": "Ottieni 1Ŧ ogni due Adattamenti in gioco."
+ },
+ {
+  "nome": "Silva",
+  "valore": 5,
+  "effetto": "adattamenti_in_gioco",
+  "giocatori": [
+   4
+  ],
+  "img": "88818EB96303",
+  "testo": "Ottieni 1Ŧ ogni due Adattamenti in gioco."
+ },
+ {
+  "nome": "Smirnov",
+  "valore": 6,
+  "effetto": "premio_contratto",
+  "giocatori": [
+   3,
+   4
+  ],
+  "img": "C425248B0ADB",
+  "testo": "Ottieni Ŧ pari al premio stampato di un contratto Viaggiatori delle Stelle non completato."
+ },
+ {
+  "nome": "Smith",
+  "valore": 4,
+  "effetto": "tu_colonizzi_1",
+  "giocatori": [
+   2,
+   3,
+   4
+  ],
+  "img": "7A4AE1D17BA3",
+  "testo": "Ogni volta che Colonizzi, questa compresa, ottieni 1Ŧ."
+ },
+ {
+  "nome": "Toppen",
+  "valore": 3,
+  "effetto": "nessuno",
+  "giocatori": [
+   4
+  ],
+  "img": "8C35C34E5156",
+  "testo": "Nessun beneficio speciale."
+ },
+ {
+  "nome": "Traore",
+  "valore": 5,
+  "effetto": "avv_colonizza_1",
+  "giocatori": [
+   3,
+   4
+  ],
+  "img": "7D9A954A755F",
+  "testo": "Ogni volta che un avversario Colonizza, ottieni 1Ŧ."
+ },
+ {
+  "nome": "Wang",
+  "valore": 4,
+  "effetto": "tu_colonizzi_1",
+  "giocatori": [
+   2,
+   3,
+   4
+  ],
+  "img": "DE309B294F8A",
+  "testo": "Ogni volta che Colonizzi, questa compresa, ottieni 1Ŧ."
+ },
+ {
+  "nome": "Zhang",
+  "valore": 6,
+  "effetto": "tuoi_progressi",
+  "giocatori": [
+   2,
+   3,
+   4
+  ],
+  "img": "B24C39E9B6CA",
+  "testo": "Ottieni 1Ŧ per ogni Adattamento e Avanzamento che possiedi."
+ }
+]

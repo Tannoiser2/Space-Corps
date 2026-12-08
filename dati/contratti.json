@@ -1,0 +1,278 @@
+{
+ "34": [
+  {
+   "n": 1,
+   "marinai": [
+    "prima_produzione",
+    0,
+    2
+   ],
+   "cercatori": [
+    "progressi",
+    2,
+    3
+   ],
+   "viaggiatori": [
+    "prima_colonia",
+    0,
+    3
+   ]
+  },
+  {
+   "n": 2,
+   "marinai": [
+    "basi_lagrange",
+    3,
+    3
+   ],
+   "cercatori": [
+    "basi_asteroide",
+    3,
+    2
+   ],
+   "viaggiatori": [
+    "valore_colonie",
+    15,
+    4
+   ]
+  },
+  {
+   "n": 3,
+   "marinai": [
+    "basi_non_lagrange",
+    3,
+    2
+   ],
+   "cercatori": [
+    "regioni_oltre_giove",
+    3,
+    3
+   ],
+   "viaggiatori": [
+    "regioni_non_adiacenti",
+    3,
+    3
+   ]
+  },
+  {
+   "n": 4,
+   "marinai": [
+    "prima_base_marte",
+    0,
+    3
+   ],
+   "cercatori": [
+    "basi_oltre_urano",
+    2,
+    3
+   ],
+   "viaggiatori": [
+    "regioni_multistella",
+    3,
+    4
+   ]
+  },
+  {
+   "n": 5,
+   "marinai": [
+    "genetica",
+    2,
+    2
+   ],
+   "cercatori": [
+    "basi_in_regione",
+    3,
+    3
+   ],
+   "viaggiatori": [
+    "progressi",
+    6,
+    4
+   ]
+  },
+  {
+   "n": 6,
+   "marinai": [
+    "infra",
+    3,
+    2
+   ],
+   "cercatori": [
+    "infra_era",
+    3,
+    2
+   ],
+   "viaggiatori": [
+    "infra_era",
+    3,
+    2
+   ]
+  },
+  {
+   "n": 7,
+   "marinai": [
+    "regioni",
+    4,
+    2
+   ],
+   "cercatori": [
+    "siti_acqua_vita",
+    4,
+    3
+   ],
+   "viaggiatori": [
+    "regioni",
+    5,
+    4
+   ]
+  }
+ ],
+ "12": [
+  {
+   "n": 1,
+   "marinai": [
+    "prima_produzione",
+    0,
+    2
+   ],
+   "cercatori": [
+    "progressi",
+    2,
+    3
+   ],
+   "viaggiatori": [
+    "prima_colonia",
+    0,
+    3
+   ]
+  },
+  {
+   "n": 2,
+   "marinai": [
+    "basi_lagrange",
+    4,
+    3
+   ],
+   "cercatori": [
+    "basi_asteroide",
+    4,
+    2
+   ],
+   "viaggiatori": [
+    "valore_colonie",
+    16,
+    4
+   ]
+  },
+  {
+   "n": 3,
+   "marinai": [
+    "basi_non_lagrange",
+    4,
+    2
+   ],
+   "cercatori": [
+    "regioni_oltre_giove",
+    3,
+    3
+   ],
+   "viaggiatori": [
+    "regioni_non_adiacenti",
+    4,
+    3
+   ]
+  },
+  {
+   "n": 4,
+   "marinai": [
+    "prima_base_marte",
+    0,
+    3
+   ],
+   "cercatori": [
+    "basi_oltre_urano",
+    2,
+    3
+   ],
+   "viaggiatori": [
+    "regioni_multistella",
+    3,
+    4
+   ]
+  },
+  {
+   "n": 5,
+   "marinai": [
+    "genetica",
+    2,
+    2
+   ],
+   "cercatori": [
+    "basi_in_regione",
+    3,
+    3
+   ],
+   "viaggiatori": [
+    "progressi",
+    7,
+    4
+   ]
+  },
+  {
+   "n": 6,
+   "marinai": [
+    "infra",
+    3,
+    2
+   ],
+   "cercatori": [
+    "infra_era",
+    3,
+    2
+   ],
+   "viaggiatori": [
+    "infra_era",
+    3,
+    2
+   ]
+  },
+  {
+   "n": 7,
+   "marinai": [
+    "regioni",
+    5,
+    2
+   ],
+   "cercatori": [
+    "siti_acqua_vita",
+    4,
+    3
+   ],
+   "viaggiatori": [
+    "regioni",
+    6,
+    4
+   ]
+  }
+ ],
+ "testi": {
+  "prima_produzione": "Prima azione di Produzione",
+  "basi_lagrange": "{n} basi Lagrange",
+  "basi_non_lagrange": "{n} basi non Lagrange",
+  "prima_base_marte": "Prima base su Marte",
+  "genetica": "Il tuo cubo Genetica è avanzato di {n} spazi",
+  "infra": "Carte in {n} caselle Infra",
+  "regioni": "Basi in {n} regioni",
+  "progressi": "{n} carte Progresso",
+  "basi_asteroide": "{n} basi su asteroidi",
+  "regioni_oltre_giove": "Basi in {n} regioni oltre Giove",
+  "basi_oltre_urano": "{n} basi oltre Urano",
+  "basi_in_regione": "{n} basi in una regione",
+  "infra_era": "Carte non Iniziali dell'era in {n} caselle Infra",
+  "siti_acqua_vita": "Basi su {n} siti con acqua o vita",
+  "prima_colonia": "Prima colonia",
+  "valore_colonie": "Colonie con valore totale di almeno {n}",
+  "regioni_non_adiacenti": "Basi in {n} regioni non adiacenti",
+  "regioni_multistella": "Basi in {n} regioni multi-stella"
+ }
+}

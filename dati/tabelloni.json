@@ -1,0 +1,1831 @@
+{
+ "1": {
+  "immagine": "marinai",
+  "lato": 1869,
+  "regioni": {
+   "terra": {
+    "nome": "Terra",
+    "siti": [
+     "terra",
+     "luna",
+     "llp4",
+     "llp5"
+    ]
+   },
+   "nw": {
+    "nome": "Punto di Lagrange solare 4",
+    "siti": [
+     "slp4"
+    ]
+   },
+   "ne": {
+    "nome": "Punto di Lagrange solare 2",
+    "siti": [
+     "slp2"
+    ]
+   },
+   "se": {
+    "nome": "Punto di Lagrange solare 5",
+    "siti": [
+     "slp5"
+    ]
+   },
+   "sw": {
+    "nome": "Punto di Lagrange solare 1",
+    "siti": [
+     "slp1"
+    ]
+   },
+   "halley": {
+    "nome": "Cometa di Halley",
+    "siti": [
+     "halley"
+    ]
+   },
+   "marte": {
+    "nome": "Marte",
+    "siti": [
+     "phobos",
+     "marte_s",
+     "marte_n",
+     "deimos"
+    ]
+   },
+   "sisifo": {
+    "nome": "Sisyphus",
+    "siti": [
+     "sisifo"
+    ]
+   },
+   "fascia": {
+    "nome": "Fascia degli asteroidi",
+    "siti": [
+     "oltre"
+    ]
+   }
+  },
+  "confini": [
+   [
+    "terra",
+    "nw",
+    1
+   ],
+   [
+    "terra",
+    "ne",
+    1
+   ],
+   [
+    "terra",
+    "se",
+    1
+   ],
+   [
+    "terra",
+    "sw",
+    1
+   ],
+   [
+    "nw",
+    "ne",
+    1
+   ],
+   [
+    "ne",
+    "se",
+    1
+   ],
+   [
+    "se",
+    "sw",
+    1
+   ],
+   [
+    "sw",
+    "nw",
+    1
+   ],
+   [
+    "nw",
+    "halley",
+    1
+   ],
+   [
+    "ne",
+    "marte",
+    3
+   ],
+   [
+    "se",
+    "sisifo",
+    1
+   ],
+   [
+    "halley",
+    "marte",
+    3
+   ],
+   [
+    "marte",
+    "sisifo",
+    3
+   ],
+   [
+    "marte",
+    "fascia",
+    2
+   ]
+  ],
+  "siti": [
+   {
+    "id": "terra",
+    "nome": "Terra",
+    "x": 765,
+    "y": 1130,
+    "e": 0,
+    "b": 0,
+    "gravita": 2,
+    "caselle": [],
+    "tipo": "casa",
+    "solo": 0
+   },
+   {
+    "id": "luna",
+    "nome": "Luna",
+    "x": 980,
+    "y": 935,
+    "e": 1,
+    "b": 2,
+    "gravita": 0,
+    "caselle": [
+     [
+      902,
+      968
+     ]
+    ],
+    "tipo": "",
+    "solo": 11
+   },
+   {
+    "id": "llp4",
+    "nome": "Punto di Lagrange lunare 4",
+    "x": 755,
+    "y": 893,
+    "e": 0,
+    "b": 1,
+    "gravita": 0,
+    "caselle": [],
+    "tipo": "lagrange",
+    "solo": 3
+   },
+   {
+    "id": "llp5",
+    "nome": "Punto di Lagrange lunare 5",
+    "x": 1000,
+    "y": 1127,
+    "e": 0,
+    "b": 1,
+    "gravita": 0,
+    "caselle": [],
+    "tipo": "lagrange",
+    "solo": 2
+   },
+   {
+    "id": "slp4",
+    "nome": "Punto di Lagrange solare 4",
+    "x": 547,
+    "y": 685,
+    "e": 0,
+    "b": 2,
+    "gravita": 0,
+    "caselle": [],
+    "tipo": "lagrange",
+    "solo": 4
+   },
+   {
+    "id": "slp2",
+    "nome": "Punto di Lagrange solare 2",
+    "x": 1195,
+    "y": 685,
+    "e": 0,
+    "b": 2,
+    "gravita": 0,
+    "caselle": [],
+    "tipo": "lagrange",
+    "solo": 6
+   },
+   {
+    "id": "slp5",
+    "nome": "Punto di Lagrange solare 5",
+    "x": 1180,
+    "y": 1320,
+    "e": 0,
+    "b": 2,
+    "gravita": 0,
+    "caselle": [],
+    "tipo": "lagrange",
+    "solo": 5
+   },
+   {
+    "id": "slp1",
+    "nome": "Punto di Lagrange solare 1",
+    "x": 537,
+    "y": 1352,
+    "e": 0,
+    "b": 2,
+    "gravita": 0,
+    "caselle": [],
+    "tipo": "lagrange",
+    "solo": 1
+   },
+   {
+    "id": "halley",
+    "nome": "Cometa di Halley",
+    "x": 565,
+    "y": 205,
+    "e": 1,
+    "b": 4,
+    "gravita": 0,
+    "caselle": [
+     [
+      571,
+      290
+     ]
+    ],
+    "tipo": "",
+    "solo": 9
+   },
+   {
+    "id": "phobos",
+    "nome": "Phobos",
+    "x": 1287,
+    "y": 277,
+    "e": 1,
+    "b": 5,
+    "gravita": 0,
+    "caselle": [
+     [
+      1212,
+      290
+     ]
+    ],
+    "tipo": "",
+    "solo": 7
+   },
+   {
+    "id": "marte_s",
+    "nome": "Marte Sud",
+    "x": 1430,
+    "y": 440,
+    "e": 2,
+    "b": 6,
+    "gravita": 1,
+    "caselle": [
+     [
+      1428,
+      560
+     ]
+    ],
+    "tipo": "marte",
+    "solo": 12
+   },
+   {
+    "id": "marte_n",
+    "nome": "Marte Nord",
+    "x": 1482,
+    "y": 428,
+    "e": 2,
+    "b": 6,
+    "gravita": 1,
+    "caselle": [
+     [
+      1470,
+      343
+     ]
+    ],
+    "tipo": "marte",
+    "solo": 13
+   },
+   {
+    "id": "deimos",
+    "nome": "Deimos",
+    "x": 1578,
+    "y": 612,
+    "e": 1,
+    "b": 5,
+    "gravita": 0,
+    "caselle": [
+     [
+      1660,
+      600
+     ]
+    ],
+    "tipo": "",
+    "solo": 8
+   },
+   {
+    "id": "sisifo",
+    "nome": "Sisyphus",
+    "x": 1625,
+    "y": 1270,
+    "e": 1,
+    "b": 4,
+    "gravita": 0,
+    "caselle": [
+     [
+      1710,
+      1270
+     ]
+    ],
+    "tipo": "",
+    "solo": 10
+   },
+   {
+    "id": "oltre",
+    "nome": "Fascia degli asteroidi",
+    "x": 1700,
+    "y": 170,
+    "e": 0,
+    "b": 0,
+    "gravita": 0,
+    "caselle": [],
+    "tipo": "oltre",
+    "solo": 0
+   }
+  ],
+  "speciali": {
+   "marte_marte": 3
+  },
+  "offerte": [
+   [
+    160,
+    225
+   ],
+   [
+    160,
+    632
+   ],
+   [
+    160,
+    1045
+   ],
+   [
+    160,
+    1457
+   ]
+  ]
+ },
+ "2": {
+  "immagine": "cercatori",
+  "lato": 1867,
+  "regioni": {
+   "interno": {
+    "nome": "Sistema Solare Interno",
+    "siti": [
+     "interno"
+    ]
+   },
+   "vicini": {
+    "nome": "Asteroidi vicini",
+    "siti": [
+     "hygiea",
+     "vesta"
+    ]
+   },
+   "interamnia": {
+    "nome": "Interamnia",
+    "siti": [
+     "interamnia"
+    ]
+   },
+   "ceres": {
+    "nome": "Ceres",
+    "siti": [
+     "ceres"
+    ]
+   },
+   "pallas": {
+    "nome": "Pallas",
+    "siti": [
+     "pallas"
+    ]
+   },
+   "giove": {
+    "nome": "Giove",
+    "siti": [
+     "europa",
+     "callisto",
+     "io",
+     "ganimede"
+    ],
+    "radiazioni": true
+   },
+   "saturno": {
+    "nome": "Saturno",
+    "siti": [
+     "giapeto",
+     "dione",
+     "rhea",
+     "encelado",
+     "titano"
+    ],
+    "radiazioni": true,
+    "transito": {
+     "urano": 6,
+     "nettuno": 6,
+     "plutone": 6
+    }
+   },
+   "urano": {
+    "nome": "Urano",
+    "siti": [
+     "oberon",
+     "titania",
+     "ariel",
+     "umbriel"
+    ],
+    "radiazioni": true,
+    "transito": {
+     "saturno": 6,
+     "nettuno": 12,
+     "plutone": 12
+    }
+   },
+   "nettuno": {
+    "nome": "Nettuno",
+    "siti": [
+     "tritone"
+    ],
+    "radiazioni": true,
+    "transito": {
+     "saturno": 6,
+     "urano": 12,
+     "plutone": 18
+    }
+   },
+   "plutone": {
+    "nome": "Plutone",
+    "siti": [
+     "caronte",
+     "plutone"
+    ],
+    "radiazioni": true,
+    "transito": {
+     "saturno": 6,
+     "urano": 12,
+     "nettuno": 18
+    }
+   },
+   "oort": {
+    "nome": "Nube di Oort",
+    "siti": [
+     "oltre"
+    ],
+    "radiazioni": true
+   }
+  },
+  "confini": [
+   [
+    "interno",
+    "vicini",
+    1
+   ],
+   [
+    "vicini",
+    "interamnia",
+    1
+   ],
+   [
+    "vicini",
+    "ceres",
+    1
+   ],
+   [
+    "vicini",
+    "pallas",
+    1
+   ],
+   [
+    "interamnia",
+    "ceres",
+    1
+   ],
+   [
+    "ceres",
+    "pallas",
+    1
+   ],
+   [
+    "interamnia",
+    "giove",
+    1
+   ],
+   [
+    "ceres",
+    "giove",
+    1
+   ],
+   [
+    "pallas",
+    "giove",
+    1
+   ],
+   [
+    "giove",
+    "saturno",
+    2
+   ],
+   [
+    "saturno",
+    "urano",
+    4
+   ],
+   [
+    "urano",
+    "nettuno",
+    6
+   ],
+   [
+    "nettuno",
+    "plutone",
+    6
+   ],
+   [
+    "plutone",
+    "oort",
+    6
+   ]
+  ],
+  "siti": [
+   {
+    "id": "interno",
+    "nome": "Sistema Solare Interno",
+    "x": 385,
+    "y": 1480,
+    "e": 0,
+    "b": 0,
+    "gravita": 0,
+    "caselle": [],
+    "tipo": "casa",
+    "solo": 0
+   },
+   {
+    "id": "hygiea",
+    "nome": "Hygiea",
+    "x": 590,
+    "y": 1418,
+    "e": 1,
+    "b": 3,
+    "gravita": 0,
+    "caselle": [
+     [
+      585,
+      1500
+     ]
+    ],
+    "tipo": "asteroide",
+    "solo": 1
+   },
+   {
+    "id": "vesta",
+    "nome": "Vesta",
+    "x": 462,
+    "y": 1283,
+    "e": 1,
+    "b": 3,
+    "gravita": 0,
+    "caselle": [
+     [
+      392,
+      1270
+     ]
+    ],
+    "tipo": "asteroide",
+    "solo": 2
+   },
+   {
+    "id": "pallas",
+    "nome": "Pallas",
+    "x": 780,
+    "y": 1408,
+    "e": 1,
+    "b": 3,
+    "gravita": 0,
+    "caselle": [
+     [
+      785,
+      1490
+     ]
+    ],
+    "tipo": "asteroide",
+    "solo": 3
+   },
+   {
+    "id": "ceres",
+    "nome": "Ceres",
+    "x": 695,
+    "y": 1240,
+    "e": 1,
+    "b": 3,
+    "gravita": 0,
+    "caselle": [
+     [
+      660,
+      1190
+     ]
+    ],
+    "tipo": "asteroide",
+    "solo": 4
+   },
+   {
+    "id": "interamnia",
+    "nome": "Interamnia",
+    "x": 395,
+    "y": 1050,
+    "e": 1,
+    "b": 3,
+    "gravita": 0,
+    "caselle": [
+     [
+      475,
+      1075
+     ]
+    ],
+    "tipo": "asteroide",
+    "solo": 5
+   },
+   {
+    "id": "europa",
+    "nome": "Europa",
+    "x": 455,
+    "y": 850,
+    "e": 3,
+    "b": 4,
+    "gravita": 0,
+    "caselle": [
+     [
+      415,
+      790
+     ]
+    ],
+    "tipo": "",
+    "solo": 6
+   },
+   {
+    "id": "callisto",
+    "nome": "Callisto",
+    "x": 580,
+    "y": 685,
+    "e": 3,
+    "b": 5,
+    "gravita": 1,
+    "caselle": [
+     [
+      543,
+      735
+     ]
+    ],
+    "tipo": "",
+    "solo": 20
+   },
+   {
+    "id": "io",
+    "nome": "Io",
+    "x": 835,
+    "y": 845,
+    "e": 2,
+    "b": 6,
+    "gravita": 1,
+    "caselle": [
+     [
+      782,
+      790
+     ]
+    ],
+    "tipo": "",
+    "solo": 15
+   },
+   {
+    "id": "ganimede",
+    "nome": "Ganimede",
+    "x": 793,
+    "y": 1018,
+    "e": 3,
+    "b": 5,
+    "gravita": 1,
+    "caselle": [
+     [
+      857,
+      1078
+     ]
+    ],
+    "tipo": "",
+    "solo": 19
+   },
+   {
+    "id": "giapeto",
+    "nome": "Giapeto",
+    "x": 1195,
+    "y": 925,
+    "e": 2,
+    "b": 5,
+    "gravita": 0,
+    "caselle": [
+     [
+      1135,
+      955
+     ]
+    ],
+    "tipo": "",
+    "solo": 8
+   },
+   {
+    "id": "dione",
+    "nome": "Dione",
+    "x": 1323,
+    "y": 935,
+    "e": 2,
+    "b": 5,
+    "gravita": 0,
+    "caselle": [
+     [
+      1352,
+      1003
+     ]
+    ],
+    "tipo": "",
+    "solo": 11
+   },
+   {
+    "id": "rhea",
+    "nome": "Rhea",
+    "x": 1060,
+    "y": 1027,
+    "e": 2,
+    "b": 5,
+    "gravita": 0,
+    "caselle": [
+     [
+      1095,
+      1093
+     ]
+    ],
+    "tipo": "",
+    "solo": 7
+   },
+   {
+    "id": "encelado",
+    "nome": "Encelado",
+    "x": 1415,
+    "y": 1187,
+    "e": 2,
+    "b": 5,
+    "gravita": 0,
+    "caselle": [
+     [
+      1387,
+      1245
+     ]
+    ],
+    "tipo": "",
+    "solo": 12
+   },
+   {
+    "id": "titano",
+    "nome": "Titano",
+    "x": 1290,
+    "y": 1345,
+    "e": 3,
+    "b": 6,
+    "gravita": 1,
+    "caselle": [
+     [
+      1252,
+      1400
+     ]
+    ],
+    "tipo": "",
+    "solo": 21
+   },
+   {
+    "id": "oberon",
+    "nome": "Oberon",
+    "x": 878,
+    "y": 238,
+    "e": 2,
+    "b": 7,
+    "gravita": 0,
+    "caselle": [
+     [
+      800,
+      225
+     ]
+    ],
+    "tipo": "",
+    "solo": 10
+   },
+   {
+    "id": "titania",
+    "nome": "Titania",
+    "x": 1015,
+    "y": 340,
+    "e": 2,
+    "b": 7,
+    "gravita": 0,
+    "caselle": [
+     [
+      1077,
+      378
+     ]
+    ],
+    "tipo": "",
+    "solo": 14
+   },
+   {
+    "id": "ariel",
+    "nome": "Ariel",
+    "x": 748,
+    "y": 395,
+    "e": 2,
+    "b": 7,
+    "gravita": 0,
+    "caselle": [
+     [
+      672,
+      377
+     ]
+    ],
+    "tipo": "",
+    "solo": 9
+   },
+   {
+    "id": "umbriel",
+    "nome": "Umbriel",
+    "x": 943,
+    "y": 472,
+    "e": 2,
+    "b": 7,
+    "gravita": 0,
+    "caselle": [
+     [
+      985,
+      532
+     ]
+    ],
+    "tipo": "",
+    "solo": 13
+   },
+   {
+    "id": "tritone",
+    "nome": "Tritone",
+    "x": 1640,
+    "y": 820,
+    "e": 2,
+    "b": 10,
+    "gravita": 0,
+    "caselle": [
+     [
+      1627,
+      735
+     ]
+    ],
+    "tipo": "",
+    "solo": 18
+   },
+   {
+    "id": "caronte",
+    "nome": "Caronte",
+    "x": 1405,
+    "y": 145,
+    "e": 2,
+    "b": 12,
+    "gravita": 0,
+    "caselle": [
+     [
+      1345,
+      98
+     ]
+    ],
+    "tipo": "",
+    "solo": 16
+   },
+   {
+    "id": "plutone",
+    "nome": "Plutone",
+    "x": 1520,
+    "y": 262,
+    "e": 2,
+    "b": 12,
+    "gravita": 0,
+    "caselle": [
+     [
+      1580,
+      310
+     ]
+    ],
+    "tipo": "",
+    "solo": 17
+   },
+   {
+    "id": "oltre",
+    "nome": "Nube di Oort",
+    "x": 1750,
+    "y": 120,
+    "e": 0,
+    "b": 0,
+    "gravita": 0,
+    "caselle": [],
+    "tipo": "oltre",
+    "solo": 0
+   }
+  ],
+  "speciali": {},
+  "offerte": [
+   [
+    152,
+    225
+   ],
+   [
+    152,
+    632
+   ],
+   [
+    152,
+    1045
+   ],
+   [
+    152,
+    1457
+   ]
+  ]
+ },
+ "3": {
+  "immagine": "viaggiatori",
+  "lato": 1866,
+  "regioni": {
+   "sol": {
+    "nome": "Sol",
+    "siti": [
+     "sol"
+    ]
+   },
+   "luhman": {
+    "nome": "Luhman 16",
+    "siti": [
+     "luhman"
+    ],
+    "multi": true
+   },
+   "centauri": {
+    "nome": "Alpha Centauri",
+    "siti": [
+     "centauri"
+    ],
+    "multi": true
+   },
+   "groom34": {
+    "nome": "Groombridge 34",
+    "siti": [
+     "groom34"
+    ],
+    "multi": false
+   },
+   "lac9352": {
+    "nome": "Lacaille 9352",
+    "siti": [
+     "lac9352"
+    ],
+    "multi": false
+   },
+   "ross": {
+    "nome": "Ross 780",
+    "siti": [
+     "ross"
+    ],
+    "multi": false
+   },
+   "gliese": {
+    "nome": "Gliese 1",
+    "siti": [
+     "gliese"
+    ],
+    "multi": false
+   },
+   "cygni": {
+    "nome": "61 Cygni",
+    "siti": [
+     "cygni"
+    ],
+    "multi": true
+   },
+   "indi": {
+    "nome": "Epsilon Indi",
+    "siti": [
+     "indi"
+    ],
+    "multi": true
+   },
+   "ceti": {
+    "nome": "Tau Ceti",
+    "siti": [
+     "ceti"
+    ],
+    "multi": false
+   },
+   "lac8760": {
+    "nome": "Lacaille 8760",
+    "siti": [
+     "lac8760"
+    ],
+    "multi": false
+   },
+   "groom1618": {
+    "nome": "Groombridge 1618",
+    "siti": [
+     "groom1618"
+    ],
+    "multi": false
+   },
+   "wolf": {
+    "nome": "Wolf 1061",
+    "siti": [
+     "wolf"
+    ],
+    "multi": false
+   },
+   "kapteyn": {
+    "nome": "Stella di Kapteyn",
+    "siti": [
+     "kapteyn"
+    ],
+    "multi": false
+   },
+   "eridani": {
+    "nome": "Epsilon Eridani",
+    "siti": [
+     "eridani"
+    ],
+    "multi": false
+   },
+   "vuota_o": {
+    "nome": "Spazio vuoto",
+    "siti": [],
+    "vuota": true
+   },
+   "vuota_n": {
+    "nome": "Spazio vuoto",
+    "siti": [],
+    "vuota": true
+   },
+   "vuota_e": {
+    "nome": "Spazio vuoto",
+    "siti": [],
+    "vuota": true
+   },
+   "vuota_se": {
+    "nome": "Spazio vuoto",
+    "siti": [],
+    "vuota": true
+   },
+   "orione_no": {
+    "nome": "Verso il Braccio di Orione",
+    "siti": [
+     "orione_no"
+    ],
+    "orione": true
+   },
+   "orione_ne": {
+    "nome": "Verso il Braccio di Orione",
+    "siti": [
+     "orione_ne"
+    ],
+    "orione": true
+   },
+   "orione_so": {
+    "nome": "Verso il Braccio di Orione",
+    "siti": [
+     "orione_so"
+    ],
+    "orione": true
+   }
+  },
+  "confini": [
+   [
+    "sol",
+    "luhman",
+    30
+   ],
+   [
+    "sol",
+    "vuota_o",
+    30
+   ],
+   [
+    "luhman",
+    "vuota_o",
+    20
+   ],
+   [
+    "vuota_o",
+    "groom1618",
+    50
+   ],
+   [
+    "sol",
+    "centauri",
+    20
+   ],
+   [
+    "sol",
+    "vuota_n",
+    30
+   ],
+   [
+    "luhman",
+    "kapteyn",
+    50
+   ],
+   [
+    "kapteyn",
+    "vuota_n",
+    40
+   ],
+   [
+    "eridani",
+    "vuota_n",
+    20
+   ],
+   [
+    "ceti",
+    "vuota_n",
+    30
+   ],
+   [
+    "eridani",
+    "ceti",
+    20
+   ],
+   [
+    "kapteyn",
+    "orione_no",
+    120
+   ],
+   [
+    "sol",
+    "vuota_e",
+    30
+   ],
+   [
+    "vuota_e",
+    "indi",
+    30
+   ],
+   [
+    "vuota_e",
+    "lac9352",
+    20
+   ],
+   [
+    "lac9352",
+    "lac8760",
+    10
+   ],
+   [
+    "indi",
+    "lac9352",
+    20
+   ],
+   [
+    "lac9352",
+    "ross",
+    30
+   ],
+   [
+    "indi",
+    "gliese",
+    20
+   ],
+   [
+    "gliese",
+    "ross",
+    20
+   ],
+   [
+    "gliese",
+    "orione_ne",
+    100
+   ],
+   [
+    "ross",
+    "orione_ne",
+    100
+   ],
+   [
+    "sol",
+    "vuota_se",
+    30
+   ],
+   [
+    "vuota_se",
+    "cygni",
+    30
+   ],
+   [
+    "vuota_se",
+    "groom34",
+    30
+   ],
+   [
+    "cygni",
+    "groom34",
+    20
+   ],
+   [
+    "centauri",
+    "wolf",
+    50
+   ],
+   [
+    "groom1618",
+    "orione_so",
+    100
+   ],
+   [
+    "wolf",
+    "orione_so",
+    120
+   ]
+  ],
+  "siti": [
+   {
+    "id": "sol",
+    "nome": "Sol",
+    "x": 905,
+    "y": 797,
+    "e": 0,
+    "b": 0,
+    "gravita": 0,
+    "caselle": [],
+    "tipo": "casa",
+    "solo": 0
+   },
+   {
+    "id": "luhman",
+    "nome": "Luhman 16",
+    "x": 540,
+    "y": 705,
+    "e": 4,
+    "b": 8,
+    "gravita": 0,
+    "caselle": [
+     [
+      517,
+      800
+     ]
+    ],
+    "tipo": "stella",
+    "solo": 1,
+    "primarie": 1,
+    "multi": true,
+    "pista": [
+     [
+      398,
+      705
+     ],
+     [
+      442,
+      705
+     ],
+     [
+      486,
+      705
+     ]
+    ]
+   },
+   {
+    "id": "centauri",
+    "nome": "Alpha Centauri",
+    "x": 865,
+    "y": 1125,
+    "e": 4,
+    "b": 8,
+    "gravita": 0,
+    "caselle": [
+     [
+      873,
+      1215
+     ]
+    ],
+    "tipo": "stella",
+    "solo": 2,
+    "primarie": 1,
+    "multi": true,
+    "pista": [
+     [
+      722,
+      1130
+     ],
+     [
+      767,
+      1130
+     ],
+     [
+      812,
+      1130
+     ]
+    ]
+   },
+   {
+    "id": "groom34",
+    "nome": "Groombridge 34",
+    "x": 1492,
+    "y": 1210,
+    "e": 4,
+    "b": 4,
+    "gravita": 0,
+    "caselle": [
+     [
+      1430,
+      1300
+     ]
+    ],
+    "tipo": "stella",
+    "solo": 3,
+    "primarie": 1,
+    "multi": false,
+    "pista": [
+     [
+      1347,
+      1210
+     ],
+     [
+      1392,
+      1210
+     ],
+     [
+      1437,
+      1210
+     ]
+    ]
+   },
+   {
+    "id": "lac9352",
+    "nome": "Lacaille 9352",
+    "x": 1730,
+    "y": 714,
+    "e": 4,
+    "b": 4,
+    "gravita": 0,
+    "caselle": [
+     [
+      1608,
+      622
+     ]
+    ],
+    "tipo": "stella",
+    "solo": 4,
+    "primarie": 1,
+    "multi": false,
+    "pista": [
+     [
+      1587,
+      714
+     ],
+     [
+      1631,
+      714
+     ],
+     [
+      1675,
+      714
+     ]
+    ]
+   },
+   {
+    "id": "ross",
+    "nome": "Ross 780",
+    "x": 1787,
+    "y": 410,
+    "e": 4,
+    "b": 6,
+    "gravita": 0,
+    "caselle": [
+     [
+      1733,
+      315
+     ]
+    ],
+    "tipo": "stella",
+    "solo": 5,
+    "primarie": 1,
+    "multi": false,
+    "pista": [
+     [
+      1647,
+      410
+     ],
+     [
+      1692,
+      410
+     ],
+     [
+      1736,
+      410
+     ]
+    ]
+   },
+   {
+    "id": "gliese",
+    "nome": "Gliese 1",
+    "x": 1553,
+    "y": 172,
+    "e": 4,
+    "b": 6,
+    "gravita": 0,
+    "caselle": [
+     [
+      1492,
+      264
+     ]
+    ],
+    "tipo": "stella",
+    "solo": 6,
+    "primarie": 1,
+    "multi": false,
+    "pista": [
+     [
+      1412,
+      172
+     ],
+     [
+      1456,
+      172
+     ],
+     [
+      1500,
+      172
+     ]
+    ]
+   },
+   {
+    "id": "cygni",
+    "nome": "61 Cygni",
+    "x": 1175,
+    "y": 1385,
+    "e": 7,
+    "b": 14,
+    "gravita": 0,
+    "caselle": [
+     [
+      1133,
+      1288
+     ],
+     [
+      1163,
+      1485
+     ]
+    ],
+    "tipo": "stella",
+    "solo": 7,
+    "primarie": 1,
+    "multi": true,
+    "pista": [
+     [
+      1035,
+      1395
+     ],
+     [
+      1079,
+      1395
+     ],
+     [
+      1123,
+      1395
+     ]
+    ]
+   },
+   {
+    "id": "indi",
+    "nome": "Epsilon Indi",
+    "x": 1380,
+    "y": 493,
+    "e": 10,
+    "b": 20,
+    "gravita": 0,
+    "caselle": [
+     [
+      1348,
+      405
+     ],
+     [
+      1293,
+      583
+     ],
+     [
+      1408,
+      583
+     ]
+    ],
+    "tipo": "stella",
+    "solo": 8,
+    "primarie": 1,
+    "multi": true,
+    "pista": [
+     [
+      1225,
+      493
+     ],
+     [
+      1269,
+      493
+     ],
+     [
+      1313,
+      493
+     ]
+    ]
+   },
+   {
+    "id": "ceti",
+    "nome": "Tau Ceti",
+    "x": 1235,
+    "y": 158,
+    "e": 7,
+    "b": 6,
+    "gravita": 0,
+    "caselle": [
+     [
+      1107,
+      256
+     ],
+     [
+      1220,
+      256
+     ]
+    ],
+    "tipo": "stella",
+    "solo": 9,
+    "primarie": 1,
+    "multi": false,
+    "pista": [
+     [
+      1087,
+      158
+     ],
+     [
+      1132,
+      158
+     ],
+     [
+      1177,
+      158
+     ]
+    ]
+   },
+   {
+    "id": "lac8760",
+    "nome": "Lacaille 8760",
+    "x": 1705,
+    "y": 935,
+    "e": 7,
+    "b": 6,
+    "gravita": 0,
+    "caselle": [
+     [
+      1614,
+      1028
+     ],
+     [
+      1738,
+      1028
+     ]
+    ],
+    "tipo": "stella",
+    "solo": 10,
+    "primarie": 1,
+    "multi": false,
+    "pista": [
+     [
+      1562,
+      935
+     ],
+     [
+      1607,
+      935
+     ],
+     [
+      1652,
+      935
+     ]
+    ]
+   },
+   {
+    "id": "groom1618",
+    "nome": "Groombridge 1618",
+    "x": 528,
+    "y": 1055,
+    "e": 7,
+    "b": 8,
+    "gravita": 0,
+    "caselle": [
+     [
+      419,
+      1147
+     ],
+     [
+      533,
+      1147
+     ]
+    ],
+    "tipo": "stella",
+    "solo": 11,
+    "primarie": 1,
+    "multi": false,
+    "pista": [
+     [
+      378,
+      1055
+     ],
+     [
+      423,
+      1055
+     ],
+     [
+      468,
+      1055
+     ]
+    ]
+   },
+   {
+    "id": "wolf",
+    "nome": "Wolf 1061",
+    "x": 713,
+    "y": 1418,
+    "e": 7,
+    "b": 8,
+    "gravita": 0,
+    "caselle": [
+     [
+      693,
+      1328
+     ],
+     [
+      703,
+      1500
+     ]
+    ],
+    "tipo": "stella",
+    "solo": 12,
+    "primarie": 1,
+    "multi": false,
+    "pista": [
+     [
+      573,
+      1418
+     ],
+     [
+      618,
+      1418
+     ],
+     [
+      662,
+      1418
+     ]
+    ]
+   },
+   {
+    "id": "kapteyn",
+    "nome": "Stella di Kapteyn",
+    "x": 518,
+    "y": 433,
+    "e": 7,
+    "b": 8,
+    "gravita": 0,
+    "caselle": [
+     [
+      440,
+      340
+     ],
+     [
+      553,
+      340
+     ]
+    ],
+    "tipo": "stella",
+    "solo": 13,
+    "primarie": 1,
+    "multi": false,
+    "pista": [
+     [
+      372,
+      433
+     ],
+     [
+      416,
+      433
+     ],
+     [
+      460,
+      433
+     ]
+    ]
+   },
+   {
+    "id": "eridani",
+    "nome": "Epsilon Eridani",
+    "x": 862,
+    "y": 205,
+    "e": 10,
+    "b": 8,
+    "gravita": 0,
+    "caselle": [
+     [
+      773,
+      287
+     ],
+     [
+      776,
+      113
+     ],
+     [
+      885,
+      113
+     ]
+    ],
+    "tipo": "stella",
+    "solo": 14,
+    "primarie": 1,
+    "multi": false,
+    "pista": [
+     [
+      713,
+      205
+     ],
+     [
+      757,
+      205
+     ],
+     [
+      800,
+      205
+     ]
+    ]
+   },
+   {
+    "id": "orione_no",
+    "nome": "Braccio di Orione",
+    "x": 455,
+    "y": 165,
+    "e": 0,
+    "b": 0,
+    "gravita": 0,
+    "caselle": [],
+    "tipo": "orione",
+    "solo": 0
+   },
+   {
+    "id": "orione_ne",
+    "nome": "Braccio di Orione",
+    "x": 1735,
+    "y": 115,
+    "e": 0,
+    "b": 0,
+    "gravita": 0,
+    "caselle": [],
+    "tipo": "orione",
+    "solo": 0
+   },
+   {
+    "id": "orione_so",
+    "nome": "Braccio di Orione",
+    "x": 410,
+    "y": 1330,
+    "e": 0,
+    "b": 0,
+    "gravita": 0,
+    "caselle": [],
+    "tipo": "orione",
+    "solo": 0
+   }
+  ],
+  "speciali": {},
+  "offerte": [
+   [
+    145,
+    225
+   ],
+   [
+    145,
+    632
+   ],
+   [
+    145,
+    1045
+   ],
+   [
+    145,
+    1457
+   ]
+  ]
+ }
+}
