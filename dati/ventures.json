@@ -1,0 +1,1242 @@
+{
+ "hq": [
+  {
+   "id": 1,
+   "nome": "Ahead of the Curve",
+   "giocatori": [
+    2,
+    3,
+    4
+   ],
+   "team": [
+    2,
+    2,
+    3
+   ],
+   "carte": [
+    [
+     "T",
+     "T"
+    ],
+    [
+     "T",
+     "T"
+    ],
+    [
+     "T",
+     "T"
+    ]
+   ],
+   "infra": {
+    "1": "M1",
+    "2": "B1"
+   },
+   "regole": [
+    [
+     "tutte",
+     "!",
+     "Non puoi usare Infra o basi degli altri giocatori."
+    ],
+    [
+     "tutte",
+     "!",
+     "Quando gli altri usano le tue Infra o basi non ottieni ricompense."
+    ],
+    [
+     "tutte",
+     "!",
+     "Non puoi giocare carte come Vantaggio."
+    ],
+    [
+     "tutte",
+     "Avanguardia",
+     "All'inizio del tuo primo turno di ogni era, avanza di uno spazio il cubo Genetica o Rivelazione."
+    ],
+    [
+     "2-3",
+     "Slancio I",
+     "Alla fine del turno in cui reclami il tuo primo contratto dell'era, fai un altro turno."
+    ],
+    [
+     "3",
+     "Slancio II",
+     "Alla fine del turno in cui piazzi la tua seconda colonia, fai un altro turno."
+    ],
+    [
+     "3",
+     "Fede nel futuro",
+     "Se sei il primo a passare e in quel momento non sei il Leader, ottieni 5Ŧ."
+    ]
+   ],
+   "punteggio_alt": "Ottieni Ŧ pari al numero di carte Progresso che possiedi.",
+   "ricerca": 2,
+   "caselle": 2,
+   "eredita": false,
+   "basi_max": {},
+   "genetica": true,
+   "rivelazione": true,
+   "passo6": "normale",
+   "soglia_pesca": 4,
+   "no_contratti": [
+    6
+   ]
+  },
+  {
+   "id": 2,
+   "nome": "SpaceCorp",
+   "giocatori": [
+    2,
+    3,
+    4
+   ],
+   "team": [
+    2,
+    2,
+    3
+   ],
+   "carte": [
+    [
+     "S",
+     "S",
+     "T",
+     "T3"
+    ],
+    [
+     "S",
+     "S",
+     "T",
+     "T3"
+    ],
+    [
+     "S",
+     "S",
+     "T",
+     "T3"
+    ]
+   ],
+   "infra": {
+    "1": "M1"
+   },
+   "regole": [
+    [
+     "2-3",
+     "Pro-concorrenza",
+     "Quando il Leader inizia il suo turno, puoi dichiarare che in quel turno può usare solo le proprie Infra e basi."
+    ],
+    [
+     "3",
+     "La tua stessa medicina",
+     "Quando sei il Leader non puoi usare Infra o basi degli altri giocatori."
+    ]
+   ],
+   "punteggio_alt": "Subito prima dell'adeguamento finale del profitto, scegli la carta Punteggio di un altro giocatore (un lato qualsiasi) e usala come tua. Non puoi scegliere il profitto finale alternativo di Nova Capital.",
+   "ricerca": 2,
+   "caselle": 3,
+   "eredita": true,
+   "basi_max": {},
+   "genetica": true,
+   "rivelazione": true,
+   "passo6": "normale",
+   "soglia_pesca": 4
+  },
+  {
+   "id": 3,
+   "nome": "Allied Transit",
+   "giocatori": [
+    2,
+    3,
+    4
+   ],
+   "team": [
+    2,
+    2,
+    3
+   ],
+   "carte": [
+    [
+     "T"
+    ],
+    [
+     "T",
+     "T4"
+    ],
+    [
+     "T"
+    ]
+   ],
+   "infra": {
+    "1": "M2"
+   },
+   "regole": [
+    [
+     "tutte",
+     "Passo 4",
+     "Effettua un trasporto gratuito di un team fra tue basi di qualsiasi tipo."
+    ],
+    [
+     "tutte",
+     "Decollo",
+     "Puoi costruire uno Spazioporto in qualsiasi sito."
+    ],
+    [
+     "2-3",
+     "Costruisci e lancia",
+     "Quando costruisci uno Spazioporto, puoi spostare il tuo team da lì a un sito qualsiasi della stessa regione."
+    ],
+    [
+     "2-3",
+     "Scudi in società",
+     "Quando non sei il Leader, le tue azioni di Movimento che partono da un sito con un tuo Spazioporto sono schermate."
+    ],
+    [
+     "3",
+     "Costruisci e salta",
+     "Quando costruisci uno Spazioporto, puoi spostare il tuo team da lì a un sito vicino, ponendolo sulla stella."
+    ]
+   ],
+   "punteggio_alt": "Ottieni 2Ŧ per ogni regione del tabellone Viaggiatori delle Stelle in cui hai uno Spazioporto, più altri 2Ŧ se quella regione ha una colonia.",
+   "ricerca": 2,
+   "caselle": 3,
+   "eredita": true,
+   "basi_max": {},
+   "genetica": true,
+   "rivelazione": true,
+   "passo6": "iniziale",
+   "soglia_pesca": 4
+  },
+  {
+   "id": 4,
+   "nome": "Polaris GCI",
+   "giocatori": [
+    2,
+    3,
+    4
+   ],
+   "team": [
+    2,
+    2,
+    3
+   ],
+   "carte": [
+    [
+     "T",
+     "T3"
+    ],
+    [
+     "T"
+    ],
+    [
+     "T",
+     "T3"
+    ]
+   ],
+   "infra": {
+    "1": "M1",
+    "2": "B1"
+   },
+   "regole": [
+    [
+     "tutte",
+     "Prefabbricati",
+     "Alla fine di un'azione di Costruzione puoi fare automaticamente Progresso con una carta idonea giocata dalla mano."
+    ],
+    [
+     "2-3",
+     "Riconversione",
+     "Come tua azione puoi sostituire una tua base costruita in un turno precedente con una base di tipo idoneo dal tuo HQ. Ottieni i benefici della nuova base. La base tolta esce dal gioco per il resto dell'era. Lo Sfruttamento non si può sostituire."
+    ],
+    [
+     "3",
+     "Bonus di riconversione",
+     "Se al termine di un'azione di Costruzione non sei il Leader, puoi anche riconvertire una tua base costruita in un turno precedente."
+    ]
+   ],
+   "punteggio_alt": "Ottieni 1Ŧ per ogni tipo diverso di base che hai sul tabellone Viaggiatori delle Stelle. Se li hai tutti e nove, ottieni altri 4Ŧ.",
+   "ricerca": 2,
+   "caselle": 3,
+   "eredita": true,
+   "basi_max": {},
+   "genetica": true,
+   "rivelazione": true,
+   "passo6": "costruzione",
+   "soglia_pesca": 4
+  },
+  {
+   "id": 5,
+   "nome": "Discover Prime",
+   "giocatori": [
+    2,
+    3,
+    4
+   ],
+   "team": [
+    2,
+    2,
+    3
+   ],
+   "carte": [
+    [
+     "T"
+    ],
+    [
+     "T",
+     "T3"
+    ],
+    [
+     "T",
+     "T3"
+    ]
+   ],
+   "infra": {
+    "1": "M1",
+    "2": "E1"
+   },
+   "regole": [
+    [
+     "tutte",
+     "!",
+     "Non puoi giocare carte Tempo durante le azioni di Costruzione."
+    ],
+    [
+     "tutte",
+     "Rampe mobili",
+     "Le tue azioni di Movimento non richiedono una base."
+    ],
+    [
+     "tutte",
+     "Rover veloci",
+     "Alla fine di un'azione di Esplorazione puoi fare automaticamente Progresso con una carta idonea giocata dalla mano."
+    ],
+    [
+     "2-3",
+     "Compenso dello scopritore",
+     "Ogni volta che piazzi una tessera Scoperta ottieni 1Ŧ, a meno che la tessera venga scartata."
+    ],
+    [
+     "2-3",
+     "Grand Tour",
+     "Al termine di un'azione di Esplorazione puoi spostare il team esploratore in un sito vuoto della stessa regione."
+    ],
+    [
+     "3",
+     "Reclute",
+     "Per te la carta Adattamento Figli delle stelle non ha prerequisiti."
+    ],
+    [
+     "3",
+     "Antitrust",
+     "Quando sei il Leader non hai diritto al Compenso dello scopritore."
+    ]
+   ],
+   "punteggio_alt": "Ottieni 2Ŧ per ogni regione del tabellone Viaggiatori delle Stelle occupata da una tua base o un tuo team. Le regioni del Braccio di Orione contano; Sol no.",
+   "ricerca": 2,
+   "caselle": 3,
+   "eredita": true,
+   "basi_max": {
+    "sfruttamento": 0
+   },
+   "genetica": true,
+   "rivelazione": true,
+   "passo6": "iniziale",
+   "soglia_pesca": 4
+  },
+  {
+   "id": 6,
+   "nome": "NEXT Generation",
+   "giocatori": [
+    2,
+    3,
+    4
+   ],
+   "team": [
+    2,
+    2,
+    3
+   ],
+   "carte": [
+    [
+     "T"
+    ],
+    [
+     "T",
+     "T4"
+    ],
+    [
+     "T"
+    ]
+   ],
+   "infra": {},
+   "regole": [
+    [
+     "tutte",
+     "!",
+     "Non puoi fare Progresso nella casella Infra 3 finché non hai due carte Adattamento."
+    ],
+    [
+     "tutte",
+     "Editing genetico",
+     "All'inizio del tuo primo turno di ogni era, avanza di uno spazio il segnalino Genetica."
+    ],
+    [
+     "tutte",
+     "Ricombinazione",
+     "Ogni volta che un avversario costruisce un Bio Lab, avanza di uno spazio il segnalino Genetica."
+    ],
+    [
+     "2-3",
+     "Adattamento rapido",
+     "Quando completi un turno in cui hai effettuato l'azione Genetica e ottenuto una carta Adattamento, puoi fare un altro turno."
+    ],
+    [
+     "3",
+     "Epigenetica",
+     "Puoi usare solo Infra o basi di giocatori con almeno una carta Adattamento."
+    ],
+    [
+     "3",
+     "Mercato genetico",
+     "Quando otterresti una carta Adattamento puoi ottenere invece 5Ŧ."
+    ],
+    [
+     "3",
+     "Non del tutto umani",
+     "Quando sei il Leader non hai diritto ad Adattamento rapido e Mercato genetico."
+    ]
+   ],
+   "punteggio_alt": "Ottieni 1Ŧ per ogni carta Adattamento che possiedi e per ciascuno dei tuoi Bio Lab sul tabellone Viaggiatori delle Stelle.",
+   "ricerca": 2,
+   "caselle": 3,
+   "eredita": false,
+   "basi_max": {
+    "sicurezza": 1,
+    "scudi": 1
+   },
+   "genetica": true,
+   "rivelazione": true,
+   "passo6": "iniziale",
+   "soglia_pesca": 4
+  },
+  {
+   "id": 7,
+   "nome": "Drell Institute",
+   "giocatori": [
+    3,
+    4
+   ],
+   "team": [
+    2,
+    2,
+    3
+   ],
+   "carte": [
+    [
+     "T",
+     "T"
+    ],
+    [
+     "T",
+     "T4"
+    ],
+    [
+     "T",
+     "T4"
+    ]
+   ],
+   "infra": {},
+   "regole": [
+    [
+     "tutte",
+     "Età dell'oro",
+     "All'inizio del tuo primo turno di ogni era, avanza di uno spazio il segnalino Rivelazione."
+    ],
+    [
+     "tutte",
+     "Complesso militare-industriale",
+     "Quando costruisci una base Ricerca, ottieni 1Ŧ oppure prendi una carta dalle offerte."
+    ],
+    [
+     "2-3",
+     "Dissertazioni",
+     "Quando un avversario ottiene una carta Avanzamento, avanza di uno spazio il segnalino Rivelazione."
+    ],
+    [
+     "2-3",
+     "Ricerca militare",
+     "La tua base Sicurezza ha i benefici di una base Ricerca e di una base Sicurezza."
+    ],
+    [
+     "3",
+     "Sovvenzioni",
+     "Quando prenderesti una carta Avanzamento puoi ottenere invece 5Ŧ."
+    ],
+    [
+     "3",
+     "!",
+     "Colonizzare: non puoi ottenere un Punto Colonia accumulando valore di Costruzione."
+    ],
+    [
+     "3",
+     "Troppo furbi",
+     "Quando sei il Leader non hai diritto alle Dissertazioni."
+    ]
+   ],
+   "punteggio_alt": "Ottieni 1Ŧ per ogni carta Avanzamento che possiedi e per ciascuna delle tue basi Ricerca sul tabellone Viaggiatori delle Stelle.",
+   "ricerca": 2,
+   "caselle": 3,
+   "eredita": false,
+   "basi_max": {
+    "raffineria": 1,
+    "sicurezza": 1
+   },
+   "genetica": true,
+   "rivelazione": true,
+   "passo6": "offerta",
+   "soglia_pesca": 4
+  },
+  {
+   "id": 8,
+   "nome": "D.P. Roberts Ltd.",
+   "giocatori": [
+    3,
+    4
+   ],
+   "team": [
+    2,
+    2,
+    3
+   ],
+   "carte": [
+    [
+     "T",
+     "T4",
+     "M42",
+     "M46"
+    ],
+    [
+     "T",
+     "T4",
+     "P53",
+     "P56"
+    ],
+    [
+     "T",
+     "T4",
+     "S71",
+     "S72"
+    ]
+   ],
+   "infra": {
+    "1": "M1",
+    "3": "sM0 sB0"
+   },
+   "regole": [
+    [
+     "tutte",
+     "!",
+     "Non puoi usare Infra o basi degli altri giocatori e loro non possono usare le tue."
+    ],
+    [
+     "tutte",
+     "Guerra di corsa",
+     "Quando costruisci una base su una tessera Scoperta reclamata, chi l'ha reclamata non riceve Ŧ."
+    ],
+    [
+     "2-3",
+     "Azione Razzia",
+     "Come tua azione puoi rimuovere il team di un altro giocatore da un sito occupato da un tuo team. Quel giocatore lo ricolloca in un altro sito con una sua base. Non è permesso se quel giocatore ha una base Sicurezza nella regione o in una vicina."
+    ],
+    [
+     "3",
+     "Missione furtiva",
+     "Quando effettui un Movimento da Sol con valore 60 o più, puoi porre il team sulla Pista Stellare Furtiva, se libera. Nel Passo 0 del turno in cui raggiunge la Stella Furtiva, spostalo direttamente su un qualsiasi sito stellare."
+    ]
+   ],
+   "punteggio_alt": "Ottieni 1Ŧ per ogni regione del tabellone Viaggiatori delle Stelle occupata da una tua base o un tuo team, e 3Ŧ per ogni tuo team in una regione con la colonia di un altro giocatore.",
+   "ricerca": 2,
+   "caselle": 3,
+   "eredita": false,
+   "basi_max": {},
+   "genetica": true,
+   "rivelazione": true,
+   "passo6": "iniziale",
+   "soglia_pesca": 4
+  },
+  {
+   "id": 9,
+   "nome": "InfraMaxx",
+   "giocatori": [
+    2,
+    3,
+    4
+   ],
+   "team": [
+    2,
+    2,
+    3
+   ],
+   "carte": [
+    [
+     "S",
+     "T"
+    ],
+    [
+     "S",
+     "T"
+    ],
+    [
+     "S",
+     "T"
+    ]
+   ],
+   "infra": {
+    "1": "M1",
+    "2": "E1",
+    "3": "B1"
+   },
+   "regole": [
+    [
+     "tutte",
+     "!",
+     "Non puoi completare il Contratto 6 in nessuna era."
+    ],
+    [
+     "tutte",
+     "Infra adattabile",
+     "Quando effettui l'azione Progresso, puoi usare una carta idonea dalla mano o dalle offerte."
+    ],
+    [
+     "2-3",
+     "Capi progetto",
+     "Quando effettui l'azione Progresso, puoi fare Progresso con due carte idonee."
+    ],
+    [
+     "2-3",
+     "Impassibili",
+     "Ignora l'Empatia cooperativa degli avversari quando usano le tue Infra."
+    ],
+    [
+     "3",
+     "Colonia potenziata",
+     "Quando Colonizzi, puoi scartare dalla mano una carta idonea al Progresso per ottenere 1 Punto Colonia."
+    ],
+    [
+     "3",
+     "Tangenti",
+     "Quando sei il Leader non ottieni ricompense quando gli avversari usano le tue Infra."
+    ]
+   ],
+   "punteggio_alt": "In 2 giocatori: ottieni 2Ŧ per colonia sul tabellone Viaggiatori delle Stelle. In 1, 3 o 4 giocatori: ottieni 1Ŧ per colonia sul tabellone.",
+   "ricerca": 1,
+   "caselle": 4,
+   "eredita": true,
+   "basi_max": {},
+   "genetica": true,
+   "rivelazione": true,
+   "passo6": "normale",
+   "soglia_pesca": 4,
+   "no_contratti": [
+    6
+   ]
+  },
+  {
+   "id": 10,
+   "nome": "Nova Capital",
+   "giocatori": [
+    3,
+    4
+   ],
+   "team": [
+    1,
+    1,
+    2
+   ],
+   "carte": [
+    [
+     "S",
+     "T",
+     "T4"
+    ],
+    [
+     "S",
+     "T",
+     "T4"
+    ],
+    [
+     "S",
+     "T",
+     "T4"
+    ]
+   ],
+   "infra": {
+    "1": "M1"
+   },
+   "regole": [
+    [
+     "tutte",
+     "Speculazione sui contratti",
+     "Nel Passo 6 del tuo turno puoi porre un team dal tuo HQ su un contratto non completato. Quando un giocatore lo completa, riprendi il team e ottieni 1Ŧ."
+    ],
+    [
+     "tutte",
+     "Speculazione fallita",
+     "Alla fine di ogni era perdi 1Ŧ per ogni tuo team sulla Scheda del Business o sulla Plancia laterale. Riprendi quei team."
+    ],
+    [
+     "2-3",
+     "Speculazione sul progresso",
+     "Nel Passo 6 puoi porre un team dal tuo HQ su una carta Progresso della Plancia laterale. Quando un altro giocatore prende una delle due carte con quel nome, riprendi il team e ottieni 2Ŧ."
+    ],
+    [
+     "2-3",
+     "Materie prime",
+     "Quando otterresti Ŧ dalla Speculazione puoi invece pescare dal mazzo altrettante carte."
+    ],
+    [
+     "3",
+     "Speculazione sulle colonie",
+     "Nel Passo 6 puoi porre un team dal tuo HQ su una colonia della Plancia laterale. Quando un altro giocatore acquisisce una colonia di quel tipo, riprendi il team e ottieni 3Ŧ."
+    ]
+   ],
+   "punteggio_alt": "Quando scegli questa opzione, scegli un avversario. All'adeguamento finale ottieni Ŧ pari al suo profitto finale. Se è stato il più alto fra i tuoi avversari, ottieni altri 4Ŧ.",
+   "ricerca": 2,
+   "caselle": 3,
+   "eredita": true,
+   "basi_max": {},
+   "genetica": true,
+   "rivelazione": true,
+   "passo6": "speculazione",
+   "soglia_pesca": 4
+  },
+  {
+   "id": 11,
+   "nome": "Stellar Security",
+   "giocatori": [
+    3,
+    4
+   ],
+   "team": [
+    2,
+    2,
+    3
+   ],
+   "carte": [
+    [
+     "T",
+     "T"
+    ],
+    [
+     "T",
+     "B03"
+    ],
+    [
+     "T"
+    ]
+   ],
+   "infra": {
+    "1": "M1"
+   },
+   "regole": [
+    [
+     "tutte",
+     "La sicurezza comincia a casa",
+     "Puoi costruire basi Sicurezza nell'era Marinai."
+    ],
+    [
+     "tutte",
+     "Protezione",
+     "Quando costruisci una base Sicurezza ottieni Ŧ pari al numero di regioni che proteggi. Proteggi una regione se vi si trova un team o una base avversaria e solo tu vi hai una base Sicurezza."
+    ],
+    [
+     "2-3",
+     "Campi di forza",
+     "All'inizio dell'era Cercatori di Pianeti ottieni la carta Avanzamento Campi di energia da 2Ŧ e il suo premio."
+    ],
+    [
+     "2-3",
+     "Rastrellamento",
+     "Quando effettui l'azione Rivelazione e non sei il Leader, ottieni 1Ŧ per ogni regione che proteggi."
+    ],
+    [
+     "2-3",
+     "Ricadute tecnologiche",
+     "Quando piazzi una tessera Scoperta con un premio Rivelazione, prendi una carta dalle offerte."
+    ],
+    [
+     "3",
+     "Progetti segreti",
+     "All'inizio del tuo primo turno nell'era Viaggiatori delle Stelle ottieni una carta Progresso disponibile a tua scelta. Prerequisiti e premi si applicano."
+    ],
+    [
+     "3",
+     "Proiezione di forza",
+     "Proteggi una regione se vi si trova un team o una base avversaria e sei l'unico ad avere una base Sicurezza nella regione o in una vicina."
+    ]
+   ],
+   "punteggio_alt": "Ottieni 1Ŧ per ogni colonia che hai sul tabellone Viaggiatori delle Stelle e 3Ŧ per ogni regione di quel tabellone che proteggi.",
+   "ricerca": 2,
+   "caselle": 3,
+   "eredita": false,
+   "basi_max": {},
+   "genetica": true,
+   "rivelazione": false,
+   "passo6": "iniziale",
+   "soglia_pesca": 4
+  },
+  {
+   "id": 12,
+   "nome": "Humanistics",
+   "giocatori": [
+    3,
+    4
+   ],
+   "team": [
+    2,
+    2,
+    3
+   ],
+   "carte": [
+    [
+     "T"
+    ],
+    [
+     "T",
+     "T4"
+    ],
+    [
+     "T"
+    ]
+   ],
+   "infra": {
+    "1": "M1"
+   },
+   "regole": [
+    [
+     "tutte",
+     "Penale",
+     "Quando acquisisci una carta Genetica in qualsiasi modo, ottieni Ŧ pari al valore Genetica della carta. Se la peschi dal mazzo devi mostrarla per ottenere i Ŧ."
+    ],
+    [
+     "2-3",
+     "Sintesi degli scudi",
+     "Puoi costruire una Fabbrica di Scudi su una tessera Scoperta con acqua, P# o un modificatore negativo al costo di costruzione."
+    ],
+    [
+     "2-3",
+     "Restiamo puri",
+     "Quando piazzi una tessera Scoperta con un premio Genetica e non sei il Leader, ottieni Ŧ pari al valore Genetica della tessera."
+    ],
+    [
+     "3",
+     "!",
+     "Intoccabili: non puoi usare Infra o basi di un giocatore con più di una carta Adattamento."
+    ],
+    [
+     "3",
+     "Nuovo Eden",
+     "Quando Colonizzi puoi scartare una carta Genetica per ottenere Punti Colonia pari al suo valore Genetica."
+    ]
+   ],
+   "punteggio_alt": "Ottieni 1Ŧ per ogni carta Adattamento diversa rimasta sulla Plancia laterale e 1Ŧ per ogni colonia che hai sul tabellone Viaggiatori delle Stelle.",
+   "ricerca": 2,
+   "caselle": 3,
+   "eredita": false,
+   "basi_max": {
+    "biolab": 0
+   },
+   "genetica": false,
+   "rivelazione": true,
+   "passo6": "genetica",
+   "soglia_pesca": 4
+  },
+  {
+   "id": 13,
+   "nome": "New Nomads",
+   "giocatori": [
+    2,
+    3,
+    4
+   ],
+   "team": [
+    3,
+    3,
+    4
+   ],
+   "carte": [
+    [
+     "T"
+    ],
+    [
+     "T"
+    ],
+    [
+     "T",
+     "A13"
+    ]
+   ],
+   "infra": {
+    "3": "sM0 sB0"
+   },
+   "regole": [
+    [
+     "tutte",
+     "Migrare",
+     "Nella tua azione di Movimento puoi rimuovere la tua base dal sito di partenza invece di pagare il costo del Movimento. Riponi la base sul tuo HQ."
+    ],
+    [
+     "tutte",
+     "Stabilirsi",
+     "Nella tua azione di Costruzione puoi rimuovere il tuo team dal sito invece di pagare il costo di Costruzione. Riponi il team sul tuo HQ."
+    ],
+    [
+     "2-3",
+     "Materiale riciclato",
+     "Quando Migri o ti Stabilisci, l'azione è considerata schermata."
+    ],
+    [
+     "2-3",
+     "Popolare",
+     "Quando ottieni una carta Adattamento puoi anche porre un team dal tuo HQ su una tua base in gioco."
+    ],
+    [
+     "2-3",
+     "Esaurire",
+     "Quando piazzi la tua base Sfruttamento ottieni 1Ŧ in più. Non puoi rimuovere lo Sfruttamento per Migrare."
+    ],
+    [
+     "3",
+     "Ibridi",
+     "All'inizio dell'era Viaggiatori delle Stelle ottieni la carta Adattamento Ibridi da 1Ŧ e il suo premio."
+    ],
+    [
+     "3",
+     "!",
+     "Zavorrati: non puoi Stabilirti in un sito con più di una tessera Scoperta. Puoi Migrare solo da un sito con una tessera che ha due tue basi, rimuovendone una."
+    ],
+    [
+     "3",
+     "Terra promessa",
+     "Quando rimuovi un team durante un'azione Colonizzare ottieni 2 Punti Colonia invece di 1. Riponi il team sul tuo HQ."
+    ]
+   ],
+   "punteggio_alt": "Ottieni 2Ŧ per ogni regione del tabellone Viaggiatori delle Stelle occupata da una tua base, e altri 1Ŧ per ogni colonia in quelle regioni.",
+   "ricerca": 2,
+   "caselle": 3,
+   "eredita": false,
+   "basi_max": {
+    "raffineria": 1,
+    "sicurezza": 1
+   },
+   "genetica": true,
+   "rivelazione": true,
+   "passo6": "iniziale",
+   "soglia_pesca": 4
+  },
+  {
+   "id": 14,
+   "nome": "GravTech",
+   "giocatori": [
+    2,
+    3,
+    4
+   ],
+   "team": [
+    2,
+    2,
+    3
+   ],
+   "carte": [
+    [
+     "T",
+     "T4"
+    ],
+    [
+     "T",
+     "T3"
+    ],
+    [
+     "T",
+     "T3"
+    ]
+   ],
+   "infra": {},
+   "regole": [
+    [
+     "tutte",
+     "!",
+     "Non puoi usare Infra o basi degli altri giocatori quando effettui un'azione di Movimento."
+    ],
+    [
+     "tutte",
+     "Surf gravitazionale",
+     "Le penalità di gravità vengono sottratte dalla distanza dei tuoi Movimenti, invece di essere sommate."
+    ],
+    [
+     "2-3",
+     "Onde gravitazionali",
+     "La tua base in un sito con penalità di gravità (Cercatori di Pianeti) o su un'Anomalia (Viaggiatori delle Stelle) dà anche il beneficio di uno Spazioporto. Gli altri giocatori non possono usarlo."
+    ],
+    [
+     "3",
+     "Mega onde",
+     "Quando muovi un team in una regione con un sistema multi-stella e giochi una carta Tempo in quell'azione, poni il team direttamente sulla stella."
+    ],
+    [
+     "3",
+     "Zone abitabili",
+     "Nelle regioni con sistemi multi-stella o un'Anomalia le tue azioni Colonizzare ottengono 1 Punto Colonia."
+    ]
+   ],
+   "punteggio_alt": "Ottieni 4Ŧ per ogni colonia che hai sul tabellone Viaggiatori delle Stelle in una regione con più stelle o un'Anomalia.",
+   "ricerca": 2,
+   "caselle": 3,
+   "eredita": true,
+   "basi_max": {},
+   "genetica": true,
+   "rivelazione": true,
+   "passo6": "iniziale",
+   "soglia_pesca": 2
+  }
+ ],
+ "contratti8": {
+  "1": [
+   {
+    "id": "C01",
+    "a": [
+     "basi_su_esotici",
+     2,
+     2,
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     "Basi su 2 tessere Elementi esotici"
+    ],
+    "b": [
+     "base_su_reclamata",
+     1,
+     2,
+     [
+      2,
+      3,
+      4
+     ],
+     "Base su una tessera reclamata da un avversario"
+    ]
+   },
+   {
+    "id": "C02",
+    "a": [
+     "oltre_e_basi",
+     2,
+     2,
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     "Segnalino Oltre e 2 basi"
+    ],
+    "b": [
+     "carte_in_mano",
+     10,
+     2,
+     [
+      2,
+      3,
+      4
+     ],
+     "Almeno 10 carte in mano"
+    ]
+   },
+   {
+    "id": "C03",
+    "a": [
+     "seconda_base_marte",
+     2,
+     2,
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     "Seconda base su Marte"
+    ],
+    "b": [
+     "basi_stesso_tipo",
+     3,
+     2,
+     [
+      2,
+      3,
+      4
+     ],
+     "3 basi dello stesso tipo"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "id": "C04",
+    "a": [
+     "base_su_pirati",
+     1,
+     3,
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     "Base sulla tessera Pirati!"
+    ],
+    "b": [
+     "basi_tipo:spazioporto",
+     3,
+     3,
+     [
+      2,
+      3,
+      4
+     ],
+     "3 basi Spazioporto"
+    ]
+   },
+   {
+    "id": "C05",
+    "a": [
+     "basi_su_minerali",
+     2,
+     3,
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     "Basi su 2 tessere Minerali abbondanti"
+    ],
+    "b": [
+     "ricerca_4",
+     4,
+     3,
+     [
+      2,
+      3,
+      4
+     ],
+     "Ottieni 4 o più carte in un'azione di Ricerca"
+    ]
+   },
+   {
+    "id": "C06",
+    "a": [
+     "oltre_e_basi",
+     4,
+     3,
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     "Segnalino Oltre e 4 basi"
+    ],
+    "b": [
+     "basi_tipo:ricerca",
+     3,
+     3,
+     [
+      2,
+      3,
+      4
+     ],
+     "3 basi Ricerca"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "id": "C07",
+    "a": [
+     "colonie_vicine",
+     2,
+     4,
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     "Colonie in 2 siti vicini fra loro"
+    ],
+    "b": [
+     "avanzamenti",
+     3,
+     4,
+     [
+      2,
+      3,
+      4
+     ],
+     "3 carte Avanzamento"
+    ]
+   },
+   {
+    "id": "C08",
+    "a": [
+     "adattamenti",
+     4,
+     4,
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     "4 carte Adattamento"
+    ],
+    "b": [
+     "team_orione",
+     2,
+     4,
+     [
+      2,
+      3,
+      4
+     ],
+     "Team in 2 siti del Braccio di Orione"
+    ]
+   },
+   {
+    "id": "C09",
+    "a": [
+     "colonie_una_tessera",
+     2,
+     4,
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     "Colonie in 2 siti con 1 sola tessera Scoperta"
+    ],
+    "b": [
+     "basi_tipo:biolab",
+     3,
+     4,
+     [
+      2,
+      3,
+      4
+     ],
+     "3 basi Bio Lab"
+    ]
+   }
+  ]
+ }
+}

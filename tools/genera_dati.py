@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Genera i file JSON dei dati di gioco di Space Corps (carte, tessere, tabelloni).
 Trascrizione dal materiale originale: i valori sono quelli stampati sulle carte."""
-import json, os, re
+import json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import dati_ventures
 QUI = os.path.dirname(os.path.abspath(__file__))
 DATI = os.path.join(QUI, "..", "dati")
 
@@ -446,7 +448,8 @@ def contratti():
 if __name__ == "__main__":
     os.makedirs(DATI, exist_ok=True)
     for nome, dati in [("carte", carte()), ("tessere", tessere()), ("progresso", progresso()),
-                       ("colonie", colonie()), ("tabelloni", tabelloni()), ("contratti", contratti())]:
+                       ("colonie", colonie()), ("tabelloni", tabelloni()), ("contratti", contratti()),
+                       ("ventures", {"hq": dati_ventures.HQ, "contratti8": dati_ventures.CONTRATTI8})]:
         with open(os.path.join(DATI, nome + ".json"), "w", encoding="utf-8") as f:
             json.dump(dati, f, ensure_ascii=False, indent=1)
         print(nome, len(dati))
