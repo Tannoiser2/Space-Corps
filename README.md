@@ -18,6 +18,9 @@ Si gioca qui: https://tannoiser2.github.io/Space-Corps/
   propria mano e decide dal telefono con una pagina semplice, senza mappa. Chi ha un computer o un iPad può entrare nella stanza
   anche con il gioco completo.
 - **Salvataggi**: la partita si riprende dal menu; le stanze stanno su Firebase in `spacecorps/rooms`.
+- **Scheda del Business e Plancia laterale** sul tavolo, accanto al tabellone e tradotte in italiano
+  (`tools/scheda_it.py`, `tools/laterale_it.py`): pista del profitto con i segnalini, segnalini dei contratti completati,
+  carte Progresso e colonie ancora disponibili. In alto i pulsanti Tabellone, Contratti e Tecnologie spostano la vista.
 - **Ventures**: i 14 quartier generali con le loro regole speciali (per era, con il Leader), mani iniziali e team propri,
   il Passo 6 di ogni HQ, l'ottavo contratto scelto a ogni era, la scelta del profitto finale standard o alternativo
   al secondo contratto dei Viaggiatori. Dal menu: Espansione, Ventures; l'HQ si sceglie o si estrae a caso.
@@ -32,7 +35,7 @@ Si gioca qui: https://tannoiser2.github.io/Space-Corps/
 - Solitario: le **5 colonie del solitario** che non sono nel modulo TTS (ce ne sono 6 su 11) e le carte opzionali
   Situazioni delle Ere.
 - Ventures, D.P. Roberts: la Missione furtiva (Pista Stellare Furtiva) non c'è.
-- Testi inglesi stampati sui tabelloni e sulla scheda dei contratti (i nomi compaiono in italiano nell'interfaccia).
+- Testi inglesi stampati sui tre tabelloni (i nomi dei siti compaiono in italiano nell'interfaccia).
 - Scelte rese automatiche: piazzamento con i segnalini Oltre a inizio era, Focus sensoriale (sceglie la tessera migliore),
   Socio occulto in caso di parità, modo di pagare i Punti Colonia (usa prima ciò che non costa).
 

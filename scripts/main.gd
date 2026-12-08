@@ -259,6 +259,9 @@ func _costruisci_gioco() -> void:
 	_barra_stato.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_barra_stato.clip_text = true
 	ra.add_child(_barra_stato)
+	ra.add_child(UI.bottone("Tabellone", func(): tavolo.vista_iniziale(), 120, 18))
+	ra.add_child(UI.bottone("Contratti", func(): tavolo.guarda("contratti"), 120, 18))
+	ra.add_child(UI.bottone("Tecnologie", func(): tavolo.guarda("laterale"), 130, 18))
 	ra.add_child(UI.bottone("Vista 3D" if due_d else "Vista 2D", _cambia_vista, 120, 18))
 	if not tv:
 		ra.add_child(UI.bottone("Carte sotto" if carte_a_lato else "Carte a lato", _cambia_carte, 150, 18))

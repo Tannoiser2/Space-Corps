@@ -355,6 +355,7 @@ func aggiorna(S: Dictionary) -> void:
 	_S = S
 	imposta_era(int(S.era))
 	for c in _pezzi.get_children(): c.queue_free()
+	_plance(S)
 	var tb: Dictionary = Dati.tab(era)
 	# offerte e mazzo
 	for i in 4:
@@ -425,3 +426,116 @@ func _sbiadito(k: int) -> StandardMaterial3D:
 	var m: StandardMaterial3D = mat_tex(UI.img("res://assets/img/tessere/%d.webp" % k)).duplicate()
 	m.albedo_color = Color(0.5, 0.5, 0.55)
 	return m
+
+
+# ------------------------------------------------------------------ Scheda del Business e Plancia laterale
+const SCHEDA_W := 12.0          # larghezza della Scheda del Business sul tavolo
+const LATERALE_W := 12.5        # lato della Plancia laterale
+const RIGHE_Y := [190, 286, 382, 478, 574, 671, 768]                     # righe dei contratti (pixel della scheda 1210x935)
+const PREMI_X := [[490, 500, 504, 508, 506, 496, 489], [772, 784, 788, 792, 786, 781, 771], [1052, 1062, 1068, 1070, 1066, 1058, 1052]]
+const SEGNALINO_X := [190, 195, 198, 200, 198, 193, 187]
+const SLOT_PROG := {"massa": [0, 0], "efficienza": [1, 0], "empatia": [0, 1], "focus": [1, 1], "radiazioni": [0, 2], "quantistica": [1, 2],
+	"campi": [0, 3], "rete": [1, 3], "tolleranza": [2, 0], "ibridi": [3, 0], "socio": [2, 1], "figli": [3, 1],
+	"trasmettitore": [2, 2], "salto": [3, 2], "materia": [2, 3], "trasferimento": [3, 3]}
+
+func centro_scheda() -> Vector3:
+	return Vector3(lato * U / 2.0 + 0.7 + SCHEDA_W / 2.0, 0, -lato * U / 2.0 + SCHEDA_W * 935.0 / 1210.0 / 2.0)
+
+func centro_laterale() -> Vector3:
+	return Vector3(-lato * U / 2.0 - 0.7 - LATERALE_W / 2.0, 0, -lato * U / 2.0 + LATERALE_W / 2.0)
+
+func _su_scheda(px: float, py: float, su := 0.0) -> Vector3:
+	var k := SCHEDA_W / 1210.0
+	return centro_scheda() + Vector3((px - 605.0) * k, su, (py - 467.5) * k)
+
+func _su_laterale(px: float, py: float, su := 0.0) -> Vector3:
+	var k := LATERALE_W / 1870.0
+	return centro_laterale() + Vector3((px - 935.0) * k, su, (py - 935.0) * k)
+
+func _pos_profitto(n: int) -> Vector2:
+	n = n % 50
+	var f := 1210.0 / 1200.0
+	var p: Vector2
+	if n <= 14: p = Vector2(55 + 75 * n, 50)
+	elif n <= 24: p = Vector2(1113, 125 + 75 * (n - 15))
+	elif n <= 39: p = Vector2(1105 - 75 * (n - 25), 878)
+	else: p = Vector2(55, 800 - 75 * (n - 40))
+	return p * f
+
+func _plancia(tex: Texture2D, dim: Vector2, pos: Vector3) -> void:
+	var mi := MeshInstance3D.new()
+	var b := BoxMesh.new(); b.size = Vector3(dim.x, 0.08, dim.y)
+	mi.mesh = b; mi.material_override = mat(Color(0.05, 0.06, 0.09))
+	mi.position = pos + Vector3(0, -0.04, 0)
+	var f := MeshInstance3D.new()
+	var pm := PlaneMesh.new(); pm.size = dim
+	f.mesh = pm; f.material_override = mat_tex(tex); f.position = Vector3(0, 0.042, 0)
+	mi.add_child(f)
+	_pezzi.add_child(mi)
+
+func _disco(col: Color, pos: Vector3, r := 0.26, h := 0.07) -> void:
+	var d := MeshInstance3D.new()
+	var cm := CylinderMesh.new(); cm.top_radius = r; cm.bottom_radius = r; cm.height = h
+	d.mesh = cm; d.material_override = mat(col, 0.55)
+	d.position = pos + Vector3(0, h / 2.0, 0)
+	_pezzi.add_child(d)
+
+func _plance(S: Dictionary) -> void:
+	var n: int = S.giocatori.size()
+	var quale := "12" if n <= 2 else "34"
+	_plancia(UI.img("res://assets/img/scheda_%s.jpg" % quale), Vector2(SCHEDA_W, SCHEDA_W * 935.0 / 1210.0), centro_scheda())
+	_plancia(UI.img("res://assets/img/laterale.jpg"), Vector2(LATERALE_W, LATERALE_W), centro_laterale())
+	var arancio := Color(0.93, 0.52, 0.16)
+	# segnalini dei contratti completati: nel cerchio di partenza o sull'ultimo contratto completato
+	for r in 7:
+		var e: int = int(S.contr[r])
+		var p: Vector3
+		if e <= 0: p = _su_scheda(SEGNALINO_X[r], RIGHE_Y[r], 0.0)
+		else: p = _su_scheda(PREMI_X[e - 1][r] - 4, RIGHE_Y[r], 0.0)
+		_disco(arancio, p, 0.3, 0.08)
+	# team della Competizione sui contratti (solitario)
+	for r in S.get("comp_contr", []):
+		_team(Dati.COLORI[int(S.giocatori[int(S.comp)].colore)], _su_scheda(PREMI_X[int(S.era) - 1][int(r)] - 120, RIGHE_Y[int(r)], 0.0))
+	# segnalini del profitto sulla pista
+	var per_casella := {}
+	for g in n:
+		var v: int = int(S.giocatori[g].profitto)
+		var k: int = v % 50
+		var gia: int = int(per_casella.get(k, 0))
+		per_casella[k] = gia + 1
+		var q := _pos_profitto(k)
+		_disco(Dati.COLORI[int(S.giocatori[g].colore)], _su_scheda(q.x, q.y, 0.075 * gia), 0.24, 0.07)
+		if v >= 50:
+			var l := Label3D.new(); l.text = "+50"; l.font_size = 40; l.pixel_size = 0.004
+			l.rotation_degrees = Vector3(-90, 0, 0); l.position = _su_scheda(q.x, q.y, 0.075 * gia + 0.09)
+			l.modulate = Color.WHITE; l.outline_size = 8
+			_pezzi.add_child(l)
+	# carte Progresso ancora disponibili sulla Plancia laterale (quella con il premio sopra)
+	var prima := {}
+	for id in S.get("prog_disp", []):
+		var c: Dictionary = Dati.progresso[id]
+		if not prima.has(c.chiave) or int(c.premio) > int(Dati.progresso[prima[c.chiave]].premio): prima[c.chiave] = id
+	var f := 1870.0 / 1200.0
+	for chiave in prima:
+		if not SLOT_PROG.has(chiave): continue
+		var sl: Array = SLOT_PROG[chiave]
+		var cx: float = [167.0, 432.0, 767.0, 1032.0][int(sl[0])] * f
+		var cy: float = [105.0, 297.0, 484.0, 670.0][int(sl[1])] * f
+		_carta_piana(UI.img("res://assets/img/progresso/%02d.webp" % int(Dati.progresso[prima[chiave]].img)),
+			Vector2(250.0 * f * LATERALE_W / 1870.0, 178.0 * f * LATERALE_W / 1870.0), _su_laterale(cx, cy, 0.0), 0.03)
+	# colonie ancora disponibili, sotto la Plancia laterale
+	var col_disp: Array = S.get("col_disp", [])
+	for i in col_disp.size():
+		var cpos := centro_laterale() + Vector3(-LATERALE_W / 2.0 + 0.75 + (i % 10) * 1.22, 0.0, LATERALE_W / 2.0 + 0.8 + (i / 10) * 1.1)
+		_carta_piana(UI.img("res://assets/img/colonie/%s.png" % Dati.colonie[col_disp[i]].img), Vector2(1.1, 0.95), cpos, 0.05)
+
+## Inquadra una delle plance accanto al tabellone.
+func guarda(cosa: String) -> void:
+	bersaglio = centro_scheda() if cosa == "contratti" else centro_laterale()
+	imb = 0.0
+	var grande := cosa != "contratti"
+	if due_d: dist = 18.0 if grande else 14.0
+	else:
+		incl = 1.32
+		dist = 22.0 if grande else 17.0
+	_metti_camera()
