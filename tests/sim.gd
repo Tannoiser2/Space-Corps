@@ -1,0 +1,62 @@
+extends SceneTree
+## Partite automatiche con mosse casuali o con l'IA: cercano errori e stati impossibili.
+func _init() -> void:
+	var args := OS.get_cmdline_user_args()
+	var quante: int = int(args[0]) if args.size() > 0 else 10
+	var modo: String = args[1] if args.size() > 1 else "caso"
+	Dati.carica()
+	var t0 := Time.get_ticks_msec()
+	var tot_turni := 0; var finite := 0
+	var stat := {}
+	for partita in quante:
+		var n: int = 2 + partita % 3
+		var gioc: Array = []
+		for i in n: gioc.append({"nome": "G%d" % (i + 1), "ia": true})
+		var s := Motore.nuova({"giocatori": gioc, "seme": 1000 + partita})
+		var passi := 0
+		while not s.finita and passi < 20000:
+			passi += 1
+			var ms := Motore.mosse(s)
+			if ms.is_empty():
+				print("ERRORE: nessuna mossa. attesa=", s.attesa); break
+			var m: Dictionary
+			if modo == "ia": m = IA.scegli(s, ms)
+			else: m = ms[randi_range(0, ms.size() - 1)] if s.attesa.tipo != "azione" else _caso_pesato(ms)
+			stat[m.t] = int(stat.get(m.t, 0)) + 1
+			Motore.applica(s, m)
+			var err := _controlla(s)
+			if err != "":
+				print("ERRORE partita %d passo %d: %s" % [partita, passi, err]); break
+		if s.finita: finite += 1
+		tot_turni += s.turni
+		var pt: Array = []
+		for p in s.giocatori: pt.append(p.profitto)
+		print("partita %d (%d gioc.): era %d, turni %d, passi %d, profitti %s, contratti %s, colonie %d%s" % [partita, n, s.era, s.turni, passi, pt, s.contr, s.colonie.size(), "" if s.finita else "  NON FINITA"])
+	print("finite %d/%d, turni medi %d, %d ms" % [finite, quante, tot_turni / maxi(1, quante), Time.get_ticks_msec() - t0])
+	print(stat)
+	quit()
+
+func _caso_pesato(ms: Array) -> Dictionary:
+	# evita di passare sempre e di fare sempre Progresso
+	var buone: Array = []
+	for m in ms:
+		if m.t in ["passa", "progresso"] and randf() < 0.85: continue
+		buone.append(m)
+	if buone.is_empty(): buone = ms
+	return buone[randi_range(0, buone.size() - 1)]
+
+func _controlla(s: Dictionary) -> String:
+	var viste := {}
+	var tutte: Array = s.mazzo + s.scarti
+	for o in s.offerte:
+		if o != "": tutte.append(o)
+	for p in s.giocatori:
+		tutte.append_array(p.mano)
+		if p.profitto < 0: return "profitto negativo"
+		for b in p.basi:
+			if p.basi[b] < 0: return "basi negative " + b
+	if s.has("t") and s.t.has("giocate"): tutte.append_array(s.t.giocate)
+	for id in tutte:
+		if viste.has(id): return "carta doppia " + id
+		viste[id] = true
+	return ""
