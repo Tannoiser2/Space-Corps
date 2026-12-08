@@ -1,0 +1,193 @@
+# Azione della Competizione stampata in basso su ogni carta (solitario), trascritta dalle immagini.
+# Formati: SITO nome[/nome] | SCOPERTA n contratto | OFFERTE caselle icone (era, prod, mov, costr, espl, ric, gen, riv, vant)
+# | PROGRESSO sigla + OFFERTE ... | SITO_ID maggiore/minore pari/dispari
+P01 SITO Solar LP2/South Mars
+P02 SCOPERTA 1 6
+P03 OFFERTE 23 era
+P04 SITO Luna
+P05 SITO Solar LP2/North Mars
+P06 SITO Solar LP5
+P07 OFFERTE 24 era
+P08 OFFERTE 13 era
+P09 SITO Luna
+P10 SITO Lunar LP4
+P11 SITO Lunar LP5
+P12 SITO Solar LP4
+P13 SCOPERTA 1 1
+P14 SCOPERTA 1 1
+P15 SCOPERTA 1 6
+P16 SCOPERTA 1 6
+P17 OFFERTE 123 prod
+P18 SITO Solar LP2/North Mars
+P19 OFFERTE 124 mov
+P20 OFFERTE 134 costr
+P21 SCOPERTA 1 5
+P22 OFFERTE 134 espl
+P23 OFFERTE 124 ric
+P24 OFFERTE 123 ric
+P25 OFFERTE 23 era
+P26 SCOPERTA 1 1
+P27 OFFERTE 124 prod
+P28 OFFERTE 34 era
+P29 OFFERTE 234 prod
+P30 SCOPERTA 1 5
+P31 SITO Solar LP1
+P32 OFFERTE 34 era
+P33 SITO Solar LP5/Solar LP4
+P34 SITO Lunar LP4/Lunar LP5
+P35 SITO Solar LP1
+P36 SITO Lunar LP5/Lunar LP4
+P37 SITO Solar LP4/Solar LP5
+P38 SITO Solar LP2/South Mars
+P39 SITO Lunar LP4
+P40 SITO Lunar LP5
+P41 SITO Luna/Solar LP2
+P42 OFFERTE 14 era
+P43 SITO Sisyphus/Halley's Comet
+P44 SITO Sisyphus
+P45 SITO Halley's Comet
+P46 SITO Halley's Comet/Sisyphus
+P47 SITO North Mars
+P48 SITO North Mars
+P49 SITO North Mars/South Mars
+P50 SITO South Mars/North Mars
+P51 SITO South Mars
+P52 SITO South Mars
+P53 SITO South Mars
+P54 SITO Phobos
+P55 SITO Phobos/Deimos
+P56 SITO Deimos
+P57 SITO Deimos/Phobos
+P58 SITO North Mars
+P59 SITO Halley's Comet/Sisyphus
+S01 OFFERTE 23 era
+S02 SITO Ganymede
+S03 OFFERTE 34 era
+S04 OFFERTE 12 era
+S05 OFFERTE 14 era
+S06 SITO Europa
+S07 SCOPERTA 2 6
+S08 SITO Hygiea
+S09 SITO Vesta
+S10 SITO Interamnia
+S11 SITO Ceres
+S12 SITO Pallas
+S13 OFFERTE 123 era
+S14 OFFERTE 234 era
+S15 OFFERTE 124 era
+S16 OFFERTE 134 era
+S17 PROGRESSO efficienza OFFERTE 24 prod
+S18 OFFERTE 12 prod
+S19 OFFERTE 13 prod
+S20 PROGRESSO focus OFFERTE 23 prod
+S21 PROGRESSO rete OFFERTE 34 ric
+S22 PROGRESSO massa OFFERTE 14 ric
+S23 PROGRESSO radiazioni* OFFERTE 34 ric
+S24 PROGRESSO radiazioni* OFFERTE 23 ric
+S25 PROGRESSO quantistica OFFERTE 13 riv vant
+S26 PROGRESSO massa OFFERTE 14 riv vant
+S27 PROGRESSO campi OFFERTE 12 riv vant
+S28 PROGRESSO efficienza OFFERTE 24 riv vant
+S29 SITO Enceladus
+S30 SITO Ganymede
+S31 SCOPERTA 2 6
+S32 SCOPERTA 2 6
+S33 SITO Pallas/Hygiea
+S34 SITO Pallas/Interamnia
+S35 SITO Ceres/Pallas
+S36 SITO Ceres/Vesta
+S37 SITO Hygiea/Vesta
+S38 SITO Hygiea/Enceladus
+S39 SITO Interamnia/Ceres
+S40 SITO_ID minore dispari
+S41 SITO_ID minore pari
+S42 SITO Vesta/Interamnia
+S43 SITO Triton
+S44 SITO Triton
+S45 SITO Charon
+S46 SITO Charon
+S47 SITO Pluto
+S48 SITO Pluto
+S49 SITO Titan
+S50 SITO Callisto
+S51 OFFERTE 134 era
+S52 SITO Europa
+S53 SITO_ID maggiore pari
+S54 SITO Callisto
+S55 OFFERTE 234 era
+S56 SITO Io
+S57 SITO Io
+S58 SITO Dione
+S59 SITO Dione
+S60 SITO Dione
+S61 SITO Iapetus
+S62 SITO Iapetus
+S63 SITO Enceladus
+S64 SITO_ID maggiore dispari
+S65 SITO Rhea
+S66 SITO Rhea
+S67 SITO_ID maggiore pari
+S68 SITO Titan
+S69 SITO Titania/Umbriel
+S70 SITO Titania/Ariel
+S71 SITO Ariel/Titania
+S72 SITO Ariel/Oberon
+S73 SITO Oberon/Titania
+S74 SITO Oberon/Umbriel
+S75 SITO Umbriel/Oberon
+S76 SITO Umbriel/Ariel
+S77 SITO Callisto/Titan
+M01 OFFERTE 1234 prod
+M02 OFFERTE 1234 ric
+M03 OFFERTE 1234 era
+M04 CONTRATTO 6
+M05 STELLA Epsilon Indi 4
+M06 STELLA Lacaille 8760 3
+M07 STELLA Lacaille 9352 1
+M08 STELLA 61 Cygni 0
+M09 STELLA Groombridge 34 0
+M10 STELLA Wolf 1061 1
+M11 STELLA Epsilon Eridani 4
+M12 STELLA Tau Ceti 1
+M13 PROGRESSO trasmettitore OFFERTE 1234 prod
+M14 OFFERTE 1234 prod
+M15 PROGRESSO trasferimento OFFERTE 1234 ric
+M16 PROGRESSO figli* OFFERTE 1234 era
+M17 PROGRESSO tolleranza OFFERTE 1234 era
+M18 PROGRESSO salto* OFFERTE 1234 riv vant
+M19 PROGRESSO ibridi OFFERTE 1234 riv vant
+M20 PROGRESSO trasmettitore OFFERTE 1234 era
+M21 PROGRESSO salto* OFFERTE 1234 era
+M22 PROGRESSO tolleranza OFFERTE 1234 era
+M23 PROGRESSO figli* OFFERTE 1234 era
+M24 CONTRATTO 6
+M25 STELLA_ID maggiore pari 8
+M26 STELLA_ID maggiore dispari 6
+M27 STELLA Ross 780 4
+M28 STELLA Ross 780 1
+M29 STELLA Kapteyn's Star 2
+M30 STELLA Kapteyn's Star 5
+M31 STELLA Kapteyn's Star 8
+M32 STELLA 61 Cygni 6
+M33 STELLA 61 Cygni 3
+M34 STELLA Epsilon Indi 6
+M35 STELLA Epsilon Indi 8
+M36 STELLA Epsilon Indi 8
+M37 STELLA Wolf 1061 6
+M38 STELLA Wolf 1061 4
+M39 STELLA Alpha Centauri 0
+M40 STELLA Luhman 16 0
+M41 STELLA Groombridge 1618 2
+M42 STELLA Groombridge 1618 5
+M43 STELLA Groombridge 1618 7
+M44 STELLA Epsilon Eridani 7
+M45 STELLA Epsilon Eridani 5
+M46 STELLA Epsilon Eridani 9
+T1 STELLA Tau Ceti 7
+T2 STELLA Tau Ceti 4
+T3 STELLA Lacaille 8760 8
+T4 STELLA Lacaille 8760 6
+T5 STELLA Lacaille 9352 3
+T6 STELLA Groombridge 34 2
+T7 STELLA Gleise 1 2
+T8 STELLA Gleise 1 0
