@@ -825,10 +825,13 @@ static func _mosse_movimento(s: Dictionary, g: int, filtro: Dictionary, solo_tea
 	var casa := Dati.casa(era)
 	var altri := _puo_usare_altri(s, g)
 	var memo := {}
+	var siti_visti := {}
 	for ti in team_attivi(s, g):
 		if solo_team >= 0 and ti != solo_team: continue
-		if valore_fisso >= 0 and ti == solo_team: pass
 		var da: String = s.team[ti].sito
+		if solo_team < 0:
+			if siti_visti.has(da): continue
+			siti_visti[da] = true
 		var r1: String = tb.regione_di[da]
 		var base_da := _chi_ha_base(s, da, g)
 		var sp := _chi_ha_base(s, da, g, "spazioporto")
@@ -1924,7 +1927,7 @@ static func _fine_partita(s: Dictionary) -> void:
 			var nc: int = colonie_di(s, g).size()
 			var bonus: int = [-1, 1, 4, 8, 13][mini(nc, 4)]
 			p.profitto = maxi(0, p.profitto + bonus)
-			riga.voci.append(["%d colonie" % nc, bonus])
+			riga.voci.append(["1 colonia" if nc == 1 else "%d colonie" % nc, bonus])
 			var val := 0
 			for r in colonie_di(s, g): val += Dati.colonie[s.colonie[r].nome].valore
 			riga["spareggio"] = [val, p.prog.size()]

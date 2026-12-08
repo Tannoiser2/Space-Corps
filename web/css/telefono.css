@@ -1,0 +1,46 @@
+@font-face { font-family: 'Audiowide'; src: url('../font/Audiowide-Regular.ttf'); }
+@font-face { font-family: 'Saira'; src: url('../font/SairaCondensed-SemiBold.ttf'); }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; padding: 0; background: #05070d; color: #e6edfa; font-family: 'Saira', sans-serif; font-size: 19px; }
+body { background: radial-gradient(circle at 50% 0%, #17233f, #05070d 70%) fixed; min-height: 100vh; }
+#app { max-width: 620px; margin: 0 auto; padding: 10px 10px 40px; }
+h1 { font-family: 'Audiowide', sans-serif; color: #e0343a; -webkit-text-stroke: 1px #fff; font-size: 34px; margin: 6px 0; text-align: center; }
+h2 { font-family: 'Audiowide', sans-serif; color: #8cd1fa; font-size: 17px; margin: 14px 0 6px; font-weight: normal; }
+.box { background: rgba(15, 23, 41, .95); border: 2px solid #4d7ab3; border-radius: 14px 4px 14px 4px; padding: 10px 12px; margin: 8px 0; }
+.testa { display: flex; align-items: center; gap: 10px; }
+.testa .nome { flex: 1; font-size: 24px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.testa .prof { font-size: 30px; color: #fad04d; }
+.disco { width: 22px; height: 22px; border-radius: 50%; border: 2px solid #fff; flex: none; }
+.piccolo { color: #9aa8c2; font-size: 16px; }
+.titolo { color: #fad04d; font-size: 21px; margin: 4px 0 8px; }
+button { font-family: 'Saira', sans-serif; font-size: 20px; color: #fff; background: #36568a; border: 2px solid #86a9dc; border-radius: 12px 4px 12px 4px;
+  padding: 11px 12px; margin: 4px 0; width: 100%; text-align: left; min-height: 48px; }
+button:active { background: #223a63; }
+button.ok { background: #3f8f3a; border-color: #8fd08a; text-align: center; }
+button.no { background: #8e2a2f; border-color: #dc8086; text-align: center; }
+button.movimento { background: #4f8f3c; border-color: #9fd58c; }
+button.esplorazione { background: #1f6fb0; border-color: #7fbdf0; }
+button.costruzione { background: #c9781a; border-color: #f6c07e; }
+button.produzione { background: #b79f1c; border-color: #f1e08a; }
+button.ricerca { background: #8f3c5f; border-color: #d795b0; }
+button.genetica { background: #867a52; border-color: #cfc59f; }
+button.rivelazione { background: #45413a; border-color: #a39c8d; }
+button.colonizza { background: #6b4f9a; border-color: #b9a2e0; }
+button.passa { background: #3d4150; border-color: #8a90a4; }
+button[disabled] { opacity: .45; }
+.mano { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.mano img, .carte img { width: 100%; border-radius: 6px; display: block; }
+.mano .c { position: relative; border: 3px solid transparent; border-radius: 9px; }
+.mano .c.sel { border-color: #fad04d; transform: translateY(-4px); }
+.carte { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.carte .c { text-align: center; }
+.mini { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 6px; }
+.mini img { width: 54px; border-radius: 4px; }
+.riga { display: flex; align-items: center; gap: 8px; padding: 3px 0; }
+.riga .n { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fatto { color: #68738a; }
+input { font-family: 'Saira', sans-serif; font-size: 24px; width: 100%; padding: 10px; border-radius: 8px; border: 2px solid #4d7ab3; background: #0a1020; color: #fff; margin: 4px 0 10px; text-transform: none; }
+.errore { color: #ff9aa0; }
+.grande { position: fixed; inset: 0; background: rgba(0, 0, 8, .88); display: flex; align-items: center; justify-content: center; z-index: 9; padding: 14px; }
+.grande img { max-width: 100%; max-height: 100%; border-radius: 14px; }
+.diario { font-size: 15px; color: #9aa8c2; margin: 2px 0; }
