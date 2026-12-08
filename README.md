@@ -18,13 +18,15 @@ Si gioca qui: https://tannoiser2.github.io/Space-Corps/
   propria mano e decide dal telefono con una pagina semplice, senza mappa. Chi ha un computer o un iPad può entrare nella stanza
   anche con il gioco completo.
 - **Salvataggi**: la partita si riprende dal menu; le stanze stanno su Firebase in `spacecorps/rooms`.
+- **Ventures**: i 14 quartier generali con le loro regole speciali (per era, con il Leader), mani iniziali e team propri,
+  il Passo 6 di ogni HQ, l'ottavo contratto scelto a ogni era, la scelta del profitto finale standard o alternativo
+  al secondo contratto dei Viaggiatori. Dal menu: Espansione, Ventures; l'HQ si sceglie o si estrae a caso.
 
 ## Non ancora fatto
 
-- Espansione **Ventures**: le 14 plance HQ, l'ottavo contratto e i punteggi alternativi sono trascritti e tradotti in
-  `tools/dati_ventures.py`, ma le loro regole speciali non sono ancora nel motore (si gioca con la plancia standard).
 - **Solitario ufficiale** contro la Competizione.
-- Tessere Scoperta, carte Progresso e plance ancora con i testi inglesi originali.
+- Ventures, D.P. Roberts: la Missione furtiva (Pista Stellare Furtiva) non c'è.
+- Testi inglesi stampati sui tabelloni e sulla scheda dei contratti (i nomi compaiono in italiano nell'interfaccia).
 - Scelte rese automatiche: piazzamento con i segnalini Oltre a inizio era, Focus sensoriale (sceglie la tessera migliore),
   Socio occulto in caso di parità, modo di pagare i Punti Colonia (usa prima ciò che non costa).
 
@@ -45,6 +47,8 @@ Si gioca qui: https://tannoiser2.github.io/Space-Corps/
 ```
 godot --headless --path . -s tests/regole.gd
 godot --headless --path . -s tests/sim.gd -- 30 ia
+godot --headless --path . -s tests/sim.gd -- 30 ia v      # con Ventures e HQ a caso
+godot --headless --path . -s tests/ventures.gd           # ogni HQ con 2, 3 e 4 giocatori
 python3 tools/controlla_glifi.py
 tools/costruisci_web.sh godot
 python3 tests/web.py

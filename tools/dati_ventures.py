@@ -63,7 +63,7 @@ HQ = [
    ["tutte","Guerra di corsa","Quando costruisci una base su una tessera Scoperta reclamata, chi l'ha reclamata non riceve Ŧ."],
    ["2-3","Azione Razzia","Come tua azione puoi rimuovere il team di un altro giocatore da un sito occupato da un tuo team. Quel giocatore lo ricolloca in un altro sito con una sua base. Non è permesso se quel giocatore ha una base Sicurezza nella regione o in una vicina."],
    ["3","Missione furtiva","Quando effettui un Movimento da Sol con valore 60 o più, puoi porre il team sulla Pista Stellare Furtiva, se libera. Nel Passo 0 del turno in cui raggiunge la Stella Furtiva, spostalo direttamente su un qualsiasi sito stellare."]],
-   "Ottieni 1Ŧ per ogni regione del tabellone Viaggiatori delle Stelle occupata da una tua base o un tuo team, e 3Ŧ per ogni tuo team in una regione con la colonia di un altro giocatore.", passo6="iniziale", eredita=False),
+   "Ottieni 1Ŧ per ogni regione del tabellone Viaggiatori delle Stelle in cui hai una colonia, e 3Ŧ per ogni tuo team in una regione con la colonia di un altro giocatore.", passo6="iniziale", eredita=False),
  hq(9,"InfraMaxx",[2,3,4],[2,2,3],[["S","T"]]*3,{"1":"M1","2":"E1","3":"B1"},[
    ["tutte","!","Non puoi completare il Contratto 6 in nessuna era."],
    ["tutte","Infra adattabile","Quando effettui l'azione Progresso, puoi usare una carta idonea dalla mano o dalle offerte."],
@@ -78,7 +78,7 @@ HQ = [
    ["2-3","Speculazione sul progresso","Nel Passo 6 puoi porre un team dal tuo HQ su una carta Progresso della Plancia laterale. Quando un altro giocatore prende una delle due carte con quel nome, riprendi il team e ottieni 2Ŧ."],
    ["2-3","Materie prime","Quando otterresti Ŧ dalla Speculazione puoi invece pescare dal mazzo altrettante carte."],
    ["3","Speculazione sulle colonie","Nel Passo 6 puoi porre un team dal tuo HQ su una colonia della Plancia laterale. Quando un altro giocatore acquisisce una colonia di quel tipo, riprendi il team e ottieni 3Ŧ."]],
-   "Quando scegli questa opzione, scegli un avversario. All'adeguamento finale ottieni Ŧ pari al suo profitto finale. Se è stato il più alto fra i tuoi avversari, ottieni altri 4Ŧ.", passo6="speculazione"),
+   "Quando scegli questa opzione, scegli un avversario. All'adeguamento finale del profitto ottieni tanti Ŧ quanti ne ottiene lui con il suo adeguamento finale. Se il suo è stato il più alto fra i tuoi avversari, ottieni altri 4Ŧ.", passo6="speculazione"),
  hq(11,"Stellar Security",[3,4],[2,2,3],[["T","T"],["T","B03"],["T"]],{"1":"M1"},[
    ["tutte","La sicurezza comincia a casa","Puoi costruire basi Sicurezza nell'era Marinai."],
    ["tutte","Protezione","Quando costruisci una base Sicurezza ottieni Ŧ pari al numero di regioni che proteggi. Proteggi una regione se vi si trova un team o una base avversaria e solo tu vi hai una base Sicurezza."],
@@ -94,7 +94,7 @@ HQ = [
    ["2-3","Restiamo puri","Quando piazzi una tessera Scoperta con un premio Genetica e non sei il Leader, ottieni Ŧ pari al valore Genetica della tessera."],
    ["3","!","Intoccabili: non puoi usare Infra o basi di un giocatore con più di una carta Adattamento."],
    ["3","Nuovo Eden","Quando Colonizzi puoi scartare una carta Genetica per ottenere Punti Colonia pari al suo valore Genetica."]],
-   "Ottieni 1Ŧ per ogni carta Adattamento diversa rimasta sulla Plancia laterale e 1Ŧ per ogni colonia che hai sul tabellone Viaggiatori delle Stelle.", passo6="genetica", eredita=False, genetica=False, basi_max={"biolab":0}),
+   "Ottieni 1Ŧ per ogni carta Adattamento diversa rimasta sulla Plancia laterale e 1Ŧ per ogni colonia sul tabellone Viaggiatori delle Stelle.", passo6="genetica", eredita=False, genetica=False, basi_max={"biolab":0}),
  hq(13,"New Nomads",[2,3,4],[3,3,4],[["T"],["T"],["T","A13"]],{"3":"sM0 sB0"},[
    ["tutte","Migrare","Nella tua azione di Movimento puoi rimuovere la tua base dal sito di partenza invece di pagare il costo del Movimento. Riponi la base sul tuo HQ."],
    ["tutte","Stabilirsi","Nella tua azione di Costruzione puoi rimuovere il tuo team dal sito invece di pagare il costo di Costruzione. Riponi il team sul tuo HQ."],

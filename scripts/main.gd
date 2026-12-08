@@ -23,7 +23,7 @@ var vista_g := 0                       # giocatore di cui si vede la mano
 var carte_a_lato := false
 var due_d := false
 var ia_timer := 0.0
-var opz := {"n": 3, "tipi": ["locale", "ia", "ia", "ia"], "livelli": [2, 2, 2, 2], "era_finale": 3, "nomi": ["", "", "", ""]}
+var opz := {"n": 3, "tipi": ["locale", "ia", "ia", "ia"], "livelli": [2, 2, 2, 2], "era_finale": 3, "nomi": ["", "", "", ""], "ventures": false, "hq": [0, 0, 0, 0]}
 var stanza_posti: Array = []           # chi e' entrato nella stanza: {uid, nome}
 var _barra_stato: Label
 var _pan_sin: VBoxContainer
@@ -144,6 +144,24 @@ func _menu() -> void:
 			for liv in [1, 2, 3]:
 				r.add_child(UI.bottone(["Facile", "Media", "Esperta"][liv - 1], func(): opz.livelli[i] = liv; _menu(), 130, 20, UI.GHIACCIO if opz.livelli[i] == liv else UI.BORDO))
 		v.add_child(r)
+	var rv := UI.riga(10)
+	rv.add_child(_etichetta("Espansione", 200))
+	rv.add_child(UI.bottone("Gioco base", func(): opz.ventures = false; _menu(), 250, 20, UI.ORO if not opz.ventures else UI.BORDO))
+	rv.add_child(UI.bottone("Ventures: quartier generali", func(): opz.ventures = true; _menu(), 340, 20, UI.ORO if opz.ventures else UI.BORDO))
+	v.add_child(rv)
+	if opz.ventures:
+		var rh := HFlowContainer.new()
+		rh.add_theme_constant_override("h_separation", 10); rh.add_theme_constant_override("v_separation", 8)
+		rh.custom_minimum_size.x = 960
+		for i in int(opz.n):
+			var cella := UI.riga(4)
+			cella.add_child(UI.disco(Dati.COLORI[i], 22))
+			var h: int = int(opz.hq[i])
+			if h > 0 and not Motore.contiene(Dati.hq[h].giocatori, int(opz.n)): h = 0; opz.hq[i] = 0
+			cella.add_child(UI.bottone(Dati.hq[h].nome if h > 0 else "HQ casuale", func(): _cambia_hq(i), 230, 18, UI.GHIACCIO.darkened(0.45) if h > 0 else UI.BORDO))
+			if h > 0: cella.add_child(UI.bottone("Leggi", func(): _mostra_hq(h), 90, 16))
+			rh.add_child(cella)
+		v.add_child(rh)
 	var r3 := UI.riga(10)
 	r3.add_child(_etichetta("Durata", 200))
 	for e in [3, 2, 1]:
@@ -179,7 +197,8 @@ func _nuova() -> void:
 		var nome_g: String = opz.nomi[i] if opz.nomi[i] != "" else (("IA " + Dati.COLORI_NOME[i]) if ia else Dati.COLORI_NOME[i])
 		gioc.append({"nome": nome_g, "ia": ia, "livello": opz.livelli[i], "colore": i})
 		posti.append(opz.tipi[i])
-	S = Motore.nuova({"giocatori": gioc, "era_finale": opz.era_finale, "seme": randi() % 1000000000})
+	_assegna_hq(gioc)
+	S = Motore.nuova({"giocatori": gioc, "era_finale": opz.era_finale, "seme": randi() % 1000000000, "ventures": opz.ventures})
 	ospito = true; ospite = false
 	_avvia_gioco()
 
@@ -441,11 +460,15 @@ func _pannello_giocatori() -> void:
 		r1.add_child(UI.grassetto("%dŦ" % int(p.profitto), 27, UI.ORO))
 		v.add_child(r1)
 		var info := "Carte %d   Team liberi %d" % [p.mano.size(), int(p.team_ris)]
-		if p.passato: info += "   HA PASSATO"
-		v.add_child(UI.testo(info, 15, UI.GRIGIO))
+		if int(p.hq) > 0: info = "%s   Carte %d   Team %d" % [Dati.hq[int(p.hq)].nome, p.mano.size(), int(p.team_ris)]
+		if p.passato: info += "   PASSATO"
+		var il := UI.testo(info, 15, UI.GRIGIO); il.clip_text = true; il.custom_minimum_size.x = 270
+		v.add_child(il)
 		var r3 := UI.riga(4); r3.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		var intr := Motore.infra_intrinseca(S, i)
-		for slot in ["1", "2", "3"]:
+		var caselle: Array = p.infra.keys(); caselle.sort()
+		if caselle.size() >= 4: w_mini = 40.0
+		for slot in caselle:
 			var id: String = p.infra[slot]
 			if id != "": r3.add_child(_mini_carta(id, w_mini))
 			else: r3.add_child(_casella_vuota(_testo_intrinseco(intr.get(slot, "")) if intr.has(slot) else "Infra " + slot, w_mini))
@@ -469,9 +492,8 @@ func _pannello_destro() -> void:
 	var era: int = int(S.era)
 	var W: float = _pan_des.get_parent().custom_minimum_size.x - 20
 	_pan_des.add_child(UI.testo("CONTRATTI", 20, UI.GHIACCIO, true))
-	var righe := Motore._righe_contratti(S)
-	for r in 7:
-		var c: Array = righe[r][Motore._colonna(era)]
+	for r in Motore.n_contratti(S):
+		var cc := Motore.contratto(S, r)
 		var fatto: bool = int(S.contr[r]) >= era
 		var riga := UI.riga(6)
 		var num := UI.grassetto(str(r + 1), 16, UI.SCURO)
@@ -481,7 +503,7 @@ func _pannello_destro() -> void:
 		num.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		cerchio.add_child(num)
 		riga.add_child(cerchio)
-		var testo_c: String = String(Dati.contratti.testi[c[0]]).replace("{n}", str(int(c[1])))
+		var testo_c: String = String(cc.nome) if not cc.is_empty() else "Ottavo contratto: da scegliere"
 		var l := UI.testo(testo_c, 15, UI.GRIGIO.darkened(0.25) if fatto else UI.CHIARO)
 		l.custom_minimum_size.x = W - 90
 		l.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -637,6 +659,8 @@ func _barra() -> void:
 			_azioni.add_child(_bott_azione(m.testo, "produzione", func(): _proponi(m)))
 		elif m.t == "passa":
 			_azioni.add_child(_bott_azione(m.testo, "passa", func(): _esegui(m)))
+		elif m.t == "progresso" and m.has("offerta") and not manuale:
+			_azioni.add_child(_bott_azione(m.testo.replace("Progresso dalle offerte: ", "Dalle offerte: "), "progresso", func(): _esegui(m)))
 	# con una sola carta scelta: Progresso e Speciale
 	if sel.size() == 1:
 		for m in Motore.mosse(S):
@@ -665,8 +689,8 @@ func _barra() -> void:
 	# azioni del sito scelto sulla mappa
 	if sito_sel != "":
 		for m in _M:
-			if m.t in ["esplorazione", "costruzione"] and m.sito == sito_sel:
-				_azioni.add_child(_bott_azione(m.testo, m.t, func(): _proponi(m)))
+			if m.t in ["esplorazione", "costruzione", "riconverti", "razzia"] and m.sito == sito_sel:
+				_azioni.add_child(_bott_azione(m.testo, m.t if m.t in ["esplorazione", "costruzione"] else "speciale", func(): _proponi(m)))
 	# evidenziazioni sulla mappa
 	var ev := {}
 	for m in _M:
@@ -679,6 +703,7 @@ func _barra() -> void:
 		if m.t == "esplorazione" and not (team_sel >= 0 and ev.has(m.sito)): ev[m.sito] = Color(0.3, 0.6, 1.0)
 		elif m.t == "costruzione" and not (team_sel >= 0 and ev.has(m.sito)): ev[m.sito] = Color(1.0, 0.65, 0.2)
 		elif m.t == "speciale" and m.has("sito"): ev[m.sito] = Color(0.85, 0.6, 1.0)
+		elif m.t in ["riconverti", "razzia"] and not ev.has(m.sito): ev[m.sito] = Color(0.85, 0.6, 1.0) if m.t == "riconverti" else Color(1.0, 0.35, 0.3)
 	tavolo.evidenzia(ev)
 	if team_sel >= 0:
 		_titolo_scelta.text = "Team su %s: tocca la destinazione (anelli verdi), oppure un altro sito." % Dati.sito(int(S.era), S.team[team_sel].sito).nome
@@ -691,7 +716,7 @@ func _titolo_di(a: Dictionary) -> String:
 	match a.tipo:
 		"ricerca": return "Ricerca: prendi una carta (ne restano %d)." % int(a.op.n)
 		"tipo_base": return "Quale base costruisci su %s?" % Dati.sito(int(S.era), a.sito).nome
-		"progresso": return "Scegli una carta %s." % ("Adattamento" if a.cosa == "adattamento" else "Avanzamento")
+		"progresso": return "Scegli una carta %s." % {"adattamento": "Adattamento", "avanzamento": "Avanzamento"}.get(a.cosa, "Progresso")
 		"trasporto": return "Trasporto gratuito di un team (facoltativo)."
 		"secondo": return "Carta Tempo: la stessa azione con un secondo team."
 		"eredita": return "Fine dell'era: quale produzione tieni in eredità?"
@@ -708,9 +733,16 @@ func _sito_toccato(id: String) -> void:
 		return
 	if not in_attesa.is_empty(): return
 	if team_sel >= 0:
+		var scelte: Array = []
 		for m in _M:
-			if m.t == "movimento" and int(m.team) == team_sel and m.a == id:
-				_proponi(m); return
+			if m.t == "movimento" and int(m.team) == team_sel and m.a == id: scelte.append(m)
+		if scelte.size() == 1:
+			_proponi(scelte[0]); return
+		if scelte.size() > 1:
+			_finestra("Come raggiungi %s?" % Dati.sito(int(S.era), id).nome, func(v: VBoxContainer):
+				for m in scelte:
+					v.add_child(UI.bottone(m.testo, func(): _chiudi_finestra(); _proponi(m), 720, 20, UI.COL_AZ.movimento)))
+			return
 	for m in _M:
 		if m.t == "speciale" and m.get("sito", "") == id:
 			_esegui(m); return
@@ -775,7 +807,7 @@ func _scelta() -> void:
 			var et := UI.testo("Pesca dal mazzo", 16, UI.CHIARO); et.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 			cv.add_child(et)
 			flusso.add_child(cv)
-		elif m.t == "progresso_scelta":
+		elif m.t == "progresso_scelta" and m.id != "":
 			var cp := UI.colonna(2)
 			cp.add_child(UI.immagine(UI.img("res://assets/img/progresso/%02d.webp" % int(Dati.progresso[m.id].img)), Vector2(260, 185), func(): _esegui(m)))
 			flusso.add_child(cp)
@@ -855,7 +887,8 @@ func _plancia(i: int) -> void:
 		cr.add_child(UI.grassetto("Infra Ricerca", 18, UI.GHIACCIO))
 		cr.add_child(_casella_vuota("Ricerca %d" % Motore.ricerca_base(S, i), 150))
 		r.add_child(cr)
-		for slot in ["1", "2", "3"]:
+		var caselle: Array = p.infra.keys(); caselle.sort()
+		for slot in caselle:
 			var c := UI.colonna(4)
 			c.add_child(UI.grassetto("Casella Infra " + slot, 18, UI.GHIACCIO))
 			if p.infra[slot] != "": c.add_child(_mini_carta(p.infra[slot], 150))
@@ -890,7 +923,27 @@ func _plancia(i: int) -> void:
 		if not cols.is_empty():
 			var nomi: Array = []
 			for reg in cols: nomi.append("%s (%s)" % [S.colonie[reg].nome, Dati.sito(3, reg).nome])
-			v.add_child(UI.paragrafo("Colonie: " + ", ".join(nomi), 900, 18, UI.ORO)))
+			v.add_child(UI.paragrafo("Colonie: " + ", ".join(nomi), 900, 18, UI.ORO))
+		if int(p.hq) > 0:
+			var rq := UI.riga(12)
+			rq.add_child(UI.grassetto("Quartier generale: %s" % Dati.hq[int(p.hq)].nome, 20, UI.GHIACCIO))
+			var h: int = int(p.hq)
+			rq.add_child(UI.bottone("Regole speciali", func(): _mostra_hq(h), 220, 18))
+			v.add_child(rq)
+			var note: Array = []
+			for sp in S.spec:
+				if int(sp.g) == i:
+					match String(sp.cosa):
+						"contratto": note.append("contratto %d" % (int(sp.chi) + 1))
+						"progresso":
+							var nome_p: String = sp.chi
+							for id in Dati.progresso:
+								if Dati.progresso[id].chiave == sp.chi: nome_p = Dati.progresso[id].nome
+							note.append("carta %s" % nome_p)
+						_: note.append("colonia %s" % sp.chi)
+			if not note.is_empty(): v.add_child(UI.paragrafo("Team in speculazione: " + ", ".join(note), 900, 17, UI.CHIARO))
+			if int(p.alt) >= 0 and S.dichiarato:
+				v.add_child(UI.paragrafo("Profitto finale scelto: " + ("alternativo del quartier generale" if int(p.alt) > 0 else "standard per le colonie"), 900, 17, UI.ORO)))
 
 func _mostra_diario() -> void:
 	_finestra("Diario di bordo", func(v: VBoxContainer):
@@ -1027,7 +1080,8 @@ func _comincia_stanza() -> void:
 			gioc.append({"nome": Dati.COLORI_NOME[i], "ia": false, "colore": i}); posti.append("locale")
 		else:
 			gioc.append({"nome": "IA " + Dati.COLORI_NOME[i], "ia": true, "livello": 2, "colore": i}); posti.append("ia")
-	S = Motore.nuova({"giocatori": gioc, "era_finale": opz.era_finale, "seme": randi() % 1000000000})
+	_assegna_hq(gioc)
+	S = Motore.nuova({"giocatori": gioc, "era_finale": opz.era_finale, "seme": randi() % 1000000000, "ventures": opz.ventures})
 	_chiudi_finestra()
 	_avvia_gioco()
 
@@ -1059,7 +1113,7 @@ func _pubblica(filtro_tel: Dictionary = {}) -> void:
 			var ms: Array = []
 			var una: String = filtro_tel.carte[0] if filtro_tel.get("carte", []).size() == 1 else ""
 			for m in tutte:
-				if S.attesa.tipo == "azione" and filtro_tel.is_empty() and m.t in ["progresso", "speciale"]: continue
+				if S.attesa.tipo == "azione" and filtro_tel.is_empty() and m.t in ["progresso", "speciale"] and not m.has("offerta"): continue
 				ms.append(m)
 			if una != "":
 				for m in Motore.mosse(S):
@@ -1069,7 +1123,7 @@ func _pubblica(filtro_tel: Dictionary = {}) -> void:
 				var voce := {"t": m.t, "x": m.testo}
 				for k in ["carte", "da", "si", "hq", "spesa", "penale"]:
 					if m.has(k): voce[k] = m[k]
-				if m.t == "progresso_scelta": voce["img"] = int(Dati.progresso[m.id].img)
+				if m.t == "progresso_scelta" and m.id != "": voce["img"] = int(Dati.progresso[m.id].img)
 				lista.append(voce)
 			tel = {"g": g, "tipo": S.attesa.tipo, "titolo": _titolo_di(S.attesa) if S.attesa.tipo != "azione" else "", "mosse": lista, "filtro": filtro_tel.get("carte", []),
 				"carta": S.attesa.get("carta", "")}
@@ -1134,3 +1188,77 @@ func _evento_rete(e: Dictionary) -> void:
 					for id in carte:
 						if Dati.carte.has(id) and Dati.carte[id].get("tempo", false): f.tempo = String(v.get("tempo", "x2"))
 				_pubblica(f)
+
+# ------------------------------------------------------------------ Ventures: quartier generali
+func _hq_validi(n: int) -> Array:
+	var out: Array = []
+	for h in Dati.hq:
+		if Motore.contiene(Dati.hq[h].giocatori, n): out.append(int(h))
+	out.sort()
+	return out
+
+func _cambia_hq(i: int) -> void:
+	var lista: Array = [0] + _hq_validi(int(opz.n))
+	var k: int = lista.find(int(opz.hq[i]))
+	var guardia := 0
+	while guardia < 20:
+		guardia += 1
+		k = (k + 1) % lista.size()
+		var h: int = lista[k]
+		var preso := false
+		for j in int(opz.n):
+			if j != i and int(opz.hq[j]) == h and h > 0: preso = true
+		if not preso: break
+	opz.hq[i] = lista[k]
+	_menu()
+
+func _assegna_hq(gioc: Array) -> void:
+	if not opz.ventures: return
+	var n: int = gioc.size()
+	var liberi: Array = _hq_validi(n)
+	for i in n:
+		var h: int = int(opz.hq[i])
+		if h > 0 and h in liberi:
+			gioc[i]["hq"] = h; liberi.erase(h)
+	liberi.shuffle()
+	for i in n:
+		if not gioc[i].has("hq"): gioc[i]["hq"] = liberi.pop_back()
+
+## Testo delle regole speciali di un HQ, diviso per era.
+func _regole_hq(h: int, larg: float) -> VBoxContainer:
+	var d: Dictionary = Dati.hq[h]
+	var v := UI.colonna(4)
+	var gruppi := {"tutte": "Tutte le ere", "2-3": "Solo Cercatori di Pianeti e Viaggiatori delle Stelle", "3": "Solo Viaggiatori delle Stelle"}
+	for k in ["tutte", "2-3", "3"]:
+		var righe: Array = []
+		for r in d.regole:
+			if r[0] == k: righe.append(r)
+		if righe.is_empty(): continue
+		v.add_child(UI.grassetto(gruppi[k], 17, UI.GHIACCIO))
+		for r in righe:
+			var t: String = (("%s: %s" % [r[1], r[2]]) if r[1] != "!" else ("Limite: " + String(r[2])))
+			v.add_child(UI.paragrafo(t, larg, 16, UI.ROSSO.lightened(0.45) if r[1] == "!" else UI.CHIARO))
+	var extra: Array = []
+	extra.append("Team per era: %d / %d / %d" % [int(d.team[0]), int(d.team[1]), int(d.team[2])])
+	extra.append("Ricerca %d" % int(d.ricerca))
+	extra.append("%d caselle Infra" % int(d.caselle))
+	if not d.eredita: extra.append("nessuna Produzione ereditata")
+	if not d.genetica: extra.append("niente cubo Genetica")
+	if not d.rivelazione: extra.append("niente cubo Rivelazione")
+	for b in d.basi_max: extra.append("basi %s: %d" % [Dati.BASI_NOME[b], int(d.basi_max[b])])
+	if int(d.soglia_pesca) != 4: extra.append("peschi se hai %d carte o meno" % int(d.soglia_pesca))
+	if d.has("no_contratti"): extra.append("non può completare il contratto 6")
+	var p6 := {"iniziale": "Passo 6: prendi una carta Iniziale dalle offerte, se non c'è peschi",
+		"costruzione": "Passo 6: puoi prendere dalle offerte una carta con Costruzione invece di pescare",
+		"offerta": "Passo 6: puoi prendere una carta dalle offerte invece di pescare",
+		"genetica": "Passo 6: puoi prendere dalle offerte una carta con Genetica invece di pescare",
+		"speculazione": "Passo 6: puoi Speculare oppure pescare"}
+	if p6.has(d.passo6): extra.append(p6[d.passo6])
+	if h == 3: extra.append("Passo 4: trasporto gratuito fra tue basi di qualsiasi tipo")
+	v.add_child(UI.paragrafo(". ".join(extra) + ".", larg, 15, UI.GRIGIO))
+	v.add_child(UI.grassetto("Profitto finale alternativo", 17, UI.ORO))
+	v.add_child(UI.paragrafo(d.punteggio_alt, larg, 16, UI.CHIARO))
+	return v
+
+func _mostra_hq(h: int) -> void:
+	_finestra(Dati.hq[h].nome, func(v: VBoxContainer): v.add_child(_regole_hq(h, 860)))

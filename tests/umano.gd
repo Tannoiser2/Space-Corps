@@ -23,6 +23,10 @@ func _bottoni(n: Node, out: Array) -> void:
 func _giro(foto: String) -> void:
 	for i in 10: await process_frame
 	main.opz.n = 3; main.opz.tipi = ["locale", "ia", "ia", "ia"]; main.opz.era_finale = 3
+	var hq_env := OS.get_environment("HQ")
+	if hq_env != "":
+		main.opz.ventures = true
+		main.opz.hq = [int(hq_env), 0, 0, 0]
 	main._nuova()
 	var fermo := 0
 	var ultimo_turno := -1

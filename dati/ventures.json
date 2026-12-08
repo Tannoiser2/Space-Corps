@@ -551,7 +551,7 @@
      "Quando effettui un Movimento da Sol con valore 60 o più, puoi porre il team sulla Pista Stellare Furtiva, se libera. Nel Passo 0 del turno in cui raggiunge la Stella Furtiva, spostalo direttamente su un qualsiasi sito stellare."
     ]
    ],
-   "punteggio_alt": "Ottieni 1Ŧ per ogni regione del tabellone Viaggiatori delle Stelle occupata da una tua base o un tuo team, e 3Ŧ per ogni tuo team in una regione con la colonia di un altro giocatore.",
+   "punteggio_alt": "Ottieni 1Ŧ per ogni regione del tabellone Viaggiatori delle Stelle in cui hai una colonia, e 3Ŧ per ogni tuo team in una regione con la colonia di un altro giocatore.",
    "ricerca": 2,
    "caselle": 3,
    "eredita": false,
@@ -697,7 +697,7 @@
      "Nel Passo 6 puoi porre un team dal tuo HQ su una colonia della Plancia laterale. Quando un altro giocatore acquisisce una colonia di quel tipo, riprendi il team e ottieni 3Ŧ."
     ]
    ],
-   "punteggio_alt": "Quando scegli questa opzione, scegli un avversario. All'adeguamento finale ottieni Ŧ pari al suo profitto finale. Se è stato il più alto fra i tuoi avversari, ottieni altri 4Ŧ.",
+   "punteggio_alt": "Quando scegli questa opzione, scegli un avversario. All'adeguamento finale del profitto ottieni tanti Ŧ quanti ne ottiene lui con il suo adeguamento finale. Se il suo è stato il più alto fra i tuoi avversari, ottieni altri 4Ŧ.",
    "ricerca": 2,
    "caselle": 3,
    "eredita": true,
@@ -836,7 +836,7 @@
      "Quando Colonizzi puoi scartare una carta Genetica per ottenere Punti Colonia pari al suo valore Genetica."
     ]
    ],
-   "punteggio_alt": "Ottieni 1Ŧ per ogni carta Adattamento diversa rimasta sulla Plancia laterale e 1Ŧ per ogni colonia che hai sul tabellone Viaggiatori delle Stelle.",
+   "punteggio_alt": "Ottieni 1Ŧ per ogni carta Adattamento diversa rimasta sulla Plancia laterale e 1Ŧ per ogni colonia sul tabellone Viaggiatori delle Stelle.",
    "ricerca": 2,
    "caselle": 3,
    "eredita": false,

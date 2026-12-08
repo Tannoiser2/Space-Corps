@@ -28,6 +28,7 @@ static func _valuta(s: Dictionary, g: int, a: Dictionary, m: Dictionary) -> floa
 		"tipo_base": return _tipo_base(s, g, a, m)
 		"progresso":
 			var ordine := ["rete", "massa", "efficienza", "salto", "quantistica", "materia", "tolleranza", "radiazioni", "ibridi", "figli", "campi", "trasmettitore", "empatia", "focus", "socio", "trasferimento"]
+			if m.id == "": return 13.0
 			var c: Dictionary = Dati.progresso[m.id]
 			return 20.0 - ordine.find(c.chiave) + c.premio * 2.0
 		"trasporto":
@@ -52,6 +53,7 @@ static func _valuta(s: Dictionary, g: int, a: Dictionary, m: Dictionary) -> floa
 			return 3.0 + st.caselle.size() - st.e * 0.1 - Motore.basi_sito(s, m.sito).size() * 2.0
 		"team":
 			return 1.0 if s.team[int(m.team)].sito == "sol" else 0.0
+		"scelta": return float(m.get("ia", 0.0))
 	return 0.0
 
 ## Quanto vale per il giocatore avere un team in questo sito (cose da fare).
@@ -111,6 +113,9 @@ static func _azione(s: Dictionary, g: int, m: Dictionary) -> float:
 			var qui := _valore_sito(s, g, s.team[ti].sito, ti)
 			var la := _valore_sito(s, g, m.a, ti)
 			if s.era == 3: la *= 0.85
+			if m.get("migra", false):
+				var fine_vicina: bool = s.fatti_era >= 4 or s.mazzo.size() < 10
+				costo = 2.0 + (1.5 if fine_vicina else 0.0) + (1.0 if m.base_tipo in ["attrazione", "raffineria"] else 0.0)
 			return la - maxf(0.0, qui) * 1.1 - costo - 0.6
 		"esplorazione":
 			var n := Motore._caselle_esplorabili(s, m.sito).size()
@@ -121,7 +126,14 @@ static func _azione(s: Dictionary, g: int, m: Dictionary) -> float:
 				if k2 >= 0: v3 += 0.6 * maxi(0, Dati.tessere[k2].P) + 0.8 * Dati.tessere[k2].col + 0.4
 			var rec: int = s.siti[m.sito].rec
 			if rec >= 0 and s.team[rec].g != g: v3 -= 1.6
+			if m.get("stabilisci", false): v3 -= 1.6 + (1.0 if s.era == 3 else 0.0)
 			return v3 - costo
+		"riconverti":
+			var v6 := _tipo_base(s, g, {"sito": m.sito, "i": m.i}, {"tipo": m.tipo}) - _tipo_base(s, g, {"sito": m.sito, "i": m.i}, {"tipo": m.da})
+			return v6 - 0.8
+		"razzia":
+			var k: int = int(s.team[int(m.team)].g)
+			return 1.2 + (1.0 if k == Motore.leader(s) else 0.0) + _valore_sito(s, k, m.sito, int(m.team)) * 0.4
 		"progresso":
 			var c: Dictionary = Dati.carte[m.carta]
 			var attuale: String = p.infra[m.casella]

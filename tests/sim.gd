@@ -11,8 +11,18 @@ func _init() -> void:
 	for partita in quante:
 		var n: int = 2 + partita % 3
 		var gioc: Array = []
-		for i in n: gioc.append({"nome": "G%d" % (i + 1), "ia": true})
-		var s := Motore.nuova({"giocatori": gioc, "seme": 1000 + partita})
+		var ventures: bool = args.size() > 2 and args[2] == "v"
+		var hq_lib: Array = []
+		for h in Dati.hq:
+			if Motore.contiene(Dati.hq[h].giocatori, n): hq_lib.append(h)
+		hq_lib.shuffle()
+		if args.size() > 3: hq_lib.push_front(int(args[3]))
+		for i in n: gioc.append({"nome": "G%d" % (i + 1), "ia": true, "hq": hq_lib[i] if ventures else 0})
+		var s := Motore.nuova({"giocatori": gioc, "seme": 1000 + partita, "ventures": ventures})
+		if ventures:
+			var nomi: Array = []
+			for p in s.giocatori: nomi.append(Dati.hq[int(p.hq)].nome)
+			print("HQ: ", nomi)
 		var passi := 0
 		while not s.finita and passi < 4000:
 			passi += 1

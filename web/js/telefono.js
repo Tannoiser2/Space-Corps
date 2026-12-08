@@ -8,7 +8,7 @@ const COLORI = ['#9e5cc7', '#edd438', '#33b85c', '#339ef2'];
 const ERE = ['', 'Marinai', 'Cercatori di Pianeti', 'Viaggiatori delle Stelle'];
 const GRUPPI = [['ricerca', 'Ricerca'], ['produzione', 'Produzione'], ['genetica', 'Genetica'], ['rivelazione', 'Rivelazione'], ['movimento', 'Movimento'],
   ['esplorazione', 'Esplorazione'], ['costruzione', 'Costruzione'], ['progresso', 'Progresso (la carta diventa Infra)'], ['speciale', 'Azione speciale'],
-  ['colonizza', 'Colonizzare'], ['passa', '']];
+  ['riconverti', 'Riconversione'], ['razzia', 'Razzia'], ['colonizza', 'Colonizzare'], ['passa', '']];
 
 let rete = null;
 let uid = '';
@@ -147,7 +147,7 @@ function boxScelta(s, tel, io) {
     tel.mosse.forEach((m, i) => {
       if ((m.t === 'ricerca' || m.t === 'offerta') && m.da >= 0) {
         conCarta.push(el('div', { classe: 'c' }, [el('img', { src: carta(s.offerte[m.da]), tocca: () => manda('indice', { i }) })]));
-      } else if (m.t === 'progresso_scelta') {
+      } else if (m.t === 'progresso_scelta' && m.img !== undefined) {
         altri.push(el('img', { src: `img/progresso/${String(m.img).padStart(2, '0')}.webp`, style: 'width:100%;border-radius:8px;margin:4px 0', tocca: () => manda('indice', { i }) }));
       } else {
         altri.push(el('button', { classe: m.t === 'vantaggio' && m.si ? 'no' : '', testo: m.x, tocca: () => manda('indice', { i }) }));
