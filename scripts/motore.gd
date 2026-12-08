@@ -429,7 +429,7 @@ static func pesca(s: Dictionary, g: int) -> String:
 	s.giocatori[g].mano.append(c)
 	s.eventi.append({"e": "pesca", "g": g})
 	if s.mazzo.is_empty() and not s.mazzo_vuoto:
-		s.mazzo_vuoto = true; s.innescata = true
+		s.mazzo_vuoto = true; s.innescata = true; s["vuoto_da"] = s.turni
 		diario(s, "Il mazzo è finito: da ora si può passare.")
 	return c
 
@@ -1043,7 +1043,7 @@ static func _mosse_azione(s: Dictionary, g: int, filtro: Dictionary) -> Array:
 	# azioni a valore semplice
 	for tipo in ["ricerca", "genetica", "rivelazione"]:
 		if bloccata(s, tipo): continue
-		if tipo == "ricerca" and p.mano.size() > 7: continue
+		if tipo == "ricerca" and (p.mano.size() > 7 or (s.mazzo.is_empty() and not s.offerte.any(func(x): return x != ""))): continue
 		if tipo == "rivelazione" and era == 1: continue
 		var visti := {}
 		for pg in pagamenti(s, g, tipo, ctx_f):
@@ -1834,7 +1834,7 @@ static func _esegui(s: Dictionary, op: Dictionary) -> void:
 				if s.offerte[i] == "" and not s.mazzo.is_empty():
 					s.offerte[i] = s.mazzo.pop_back()
 					if s.mazzo.is_empty() and not s.mazzo_vuoto:
-						s.mazzo_vuoto = true; s.innescata = true
+						s.mazzo_vuoto = true; s.innescata = true; s["vuoto_da"] = s.turni
 						diario(s, "Il mazzo è finito: da ora si può passare.")
 		"pesca_fine":
 			if s.giocatori[s.turno].mano.size() <= 4 and not s.giocatori[s.turno].passato: pesca(s, s.turno)
@@ -1858,6 +1858,10 @@ static func _esegui(s: Dictionary, op: Dictionary) -> void:
 static func _turno_fine(s: Dictionary) -> void:
 	var n: int = s.giocatori.size()
 	var g: int = s.turno
+	var az: String = s.t.get("azione", "")
+	var pg: Dictionary = s.giocatori[g]
+	pg["ripeti"] = (int(pg.get("ripeti", 0)) + 1) if (az == pg.get("ult", "") and az == "progresso") else 0
+	pg["ult"] = az
 	if s.t.get("extra", false):
 		diario(s, "%s fa un altro turno." % nome(s, g), g)
 		s.coda.push_front({"op": "turno_inizio"}); return

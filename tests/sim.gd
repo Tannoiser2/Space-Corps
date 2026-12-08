@@ -14,13 +14,13 @@ func _init() -> void:
 		for i in n: gioc.append({"nome": "G%d" % (i + 1), "ia": true})
 		var s := Motore.nuova({"giocatori": gioc, "seme": 1000 + partita})
 		var passi := 0
-		while not s.finita and passi < 20000:
+		while not s.finita and passi < 4000:
 			passi += 1
 			var ms := Motore.mosse(s)
 			if ms.is_empty():
 				print("ERRORE: nessuna mossa. attesa=", s.attesa); break
 			var m: Dictionary
-			if modo == "ia": m = IA.scegli(s, ms)
+			if modo == "ia" or (modo == "misto" and s.attesa.g == 0): m = IA.scegli(s, ms)
 			else: m = ms[randi_range(0, ms.size() - 1)] if s.attesa.tipo != "azione" else _caso_pesato(ms)
 			stat[m.t] = int(stat.get(m.t, 0)) + 1
 			Motore.applica(s, m)
@@ -28,6 +28,12 @@ func _init() -> void:
 			if err != "":
 				print("ERRORE partita %d passo %d: %s" % [partita, passi, err]); break
 		if s.finita: finite += 1
+		else:
+			print("  mazzo ", s.mazzo.size(), " offerte ", s.offerte, " attesa ", s.attesa)
+			for p in s.giocatori: print("  ", p.nome, " ", p.profitto, " mano ", p.mano, " infra ", p.infra)
+			print("  team ", s.team)
+			for d in s.diario.slice(-12): print("    ", d.t)
+			for m in Motore.mosse(s): print("    * ", m.testo, " -> ", IA._valuta(s, s.attesa.g, s.attesa, m))
 		tot_turni += s.turni
 		var pt: Array = []
 		for p in s.giocatori: pt.append(p.profitto)
