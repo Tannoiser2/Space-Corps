@@ -23,7 +23,7 @@ var vista_g := 0                       # giocatore di cui si vede la mano
 var carte_a_lato := false
 var due_d := false
 var ia_timer := 0.0
-var opz := {"n": 3, "tipi": ["locale", "ia", "ia", "ia"], "livelli": [2, 2, 2, 2], "era_finale": 3, "nomi": ["", "", "", ""], "ventures": false, "hq": [0, 0, 0, 0]}
+var opz := {"n": 3, "tipi": ["locale", "ia", "ia", "ia"], "livelli": [2, 2, 2, 2], "era_finale": 3, "nomi": ["", "", "", ""], "ventures": false, "hq": [0, 0, 0, 0], "solo_v": false}
 var stanza_posti: Array = []           # chi e' entrato nella stanza: {uid, nome}
 var _barra_stato: Label
 var _pan_sin: VBoxContainer
@@ -149,7 +149,13 @@ func _menu() -> void:
 	rv.add_child(UI.bottone("Gioco base", func(): opz.ventures = false; _menu(), 250, 20, UI.ORO if not opz.ventures else UI.BORDO))
 	rv.add_child(UI.bottone("Ventures: quartier generali", func(): opz.ventures = true; _menu(), 340, 20, UI.ORO if opz.ventures else UI.BORDO))
 	if int(opz.n) > 1: v.add_child(rv)
-	else: v.add_child(UI.paragrafo("Solitario ufficiale: giochi contro la Competizione, guidata dal mazzo dell'era successiva.", 900, 18, UI.GRIGIO))
+	else:
+		v.add_child(UI.paragrafo("Solitario ufficiale: giochi contro la Competizione, guidata dal mazzo dell'era successiva.", 900, 18, UI.GRIGIO))
+		var rs := UI.riga(10)
+		rs.add_child(_etichetta("Azioni Sito", 200))
+		rs.add_child(UI.bottone("Regole base", func(): opz.solo_v = false; _menu(), 250, 20, UI.ORO if not opz.solo_v else UI.BORDO))
+		rs.add_child(UI.bottone("Aggiornate di Ventures (più dure)", func(): opz.solo_v = true; _menu(), 360, 20, UI.ORO if opz.solo_v else UI.BORDO))
+		v.add_child(rs)
 	if opz.ventures and int(opz.n) > 1:
 		var rh := HFlowContainer.new()
 		rh.add_theme_constant_override("h_separation", 10); rh.add_theme_constant_override("v_separation", 8)
@@ -201,7 +207,7 @@ func _nuova() -> void:
 	var solo: bool = int(opz.n) == 1
 	if solo: posti.append("ia")
 	else: _assegna_hq(gioc)
-	S = Motore.nuova({"giocatori": gioc, "era_finale": opz.era_finale, "seme": randi() % 1000000000, "ventures": opz.ventures and not solo, "solo": solo})
+	S = Motore.nuova({"giocatori": gioc, "era_finale": opz.era_finale, "seme": randi() % 1000000000, "ventures": opz.ventures and not solo, "solo": solo, "solo_v": opz.solo_v})
 	ospito = true; ospite = false
 	_avvia_gioco()
 
@@ -1106,7 +1112,7 @@ func _comincia_stanza() -> void:
 	var solo: bool = n == 1
 	if solo: posti.append("ia")
 	else: _assegna_hq(gioc)
-	S = Motore.nuova({"giocatori": gioc, "era_finale": opz.era_finale, "seme": randi() % 1000000000, "ventures": opz.ventures and not solo, "solo": solo})
+	S = Motore.nuova({"giocatori": gioc, "era_finale": opz.era_finale, "seme": randi() % 1000000000, "ventures": opz.ventures and not solo, "solo": solo, "solo_v": opz.solo_v})
 	_chiudi_finestra()
 	_avvia_gioco()
 

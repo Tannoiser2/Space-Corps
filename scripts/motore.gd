@@ -157,6 +157,7 @@ static func nuova(opz: Dictionary) -> Dictionary:
 	if bool(opz.get("solo", false)) and n == 1:
 		s.ventures = false
 		Solo.prepara_partita(s, int(s.giocatori[0].colore))
+		s["solo_v"] = bool(opz.get("solo_v", false))
 	_prepara_era(s)
 	avanza(s)
 	return s

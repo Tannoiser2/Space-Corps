@@ -32,6 +32,9 @@ Si gioca qui: https://tannoiser2.github.io/Space-Corps/
 
 ## Non ancora fatto
 
+- **Solitario di Ventures** (giocatore con il lato 1P di un HQ contro uno dei 4 HQ della Competizione, aiuto di gioco
+  aggiornato): servono le scansioni del lato 1P delle 10 plance, delle 4 plance della Competizione e dell'aiuto di gioco,
+  che non sono nel modulo TTS. Le regole aggiornate delle Azioni Sito ci sono già, come opzione del solitario base.
 - Solitario: le **5 colonie del solitario** che non sono nel modulo TTS (ce ne sono 6 su 11) e le carte opzionali
   Situazioni delle Ere.
 - Ventures, D.P. Roberts: la Missione furtiva (Pista Stellare Furtiva) non c'è.

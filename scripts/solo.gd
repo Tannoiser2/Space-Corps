@@ -319,10 +319,30 @@ static func _base_di(s: Dictionary, sid: String, g: int) -> bool:
 		if int(b.g) == g: return true
 	return false
 
+## Regole aggiornate del solitario (Ventures): sito con team della Competizione con il numero piu' alto o piu' basso.
+static func _sito_con_team(s: Dictionary, piu_alto: bool) -> String:
+	var meglio := ""; var num := -1
+	for st in Dati.tab(s.era).siti:
+		var n: int = int(st.solo)
+		if n <= 0 or team_comp(s, st.id) < 0: continue
+		if s.era < 3 and not _disponibile(s, st.id): continue
+		if s.era == 3 and (s.colonie.has(st.id) or _base_di(s, st.id, 0)): continue
+		if meglio == "" or (n > num if piu_alto else n < num): meglio = st.id; num = n
+	return meglio
+
 static func _sito_lista(s: Dictionary, siti: Array) -> String:
 	var liberi: Array = []
 	for x in siti:
 		if _disponibile(s, x): liberi.append(x)
+	if liberi.is_empty() and s.get("solo_v", false):
+		var alt := ""
+		if siti.size() > 1: alt = _sito_con_team(s, true)
+		elif _base_di(s, siti[0], 0): alt = _sito_con_team(s, true)
+		else: alt = _sito_con_team(s, false)
+		if alt == "": return "altra"
+		Motore.diario(s, "Il sito ha già una base: l'Azione Sito si svolge su %s." % Dati.sito(s.era, alt).nome, comp(s))
+		_azione_sito(s, alt)
+		return "fatto"
 	if liberi.is_empty(): return "altra"
 	var scelto: String = liberi[0]
 	for x in liberi:
@@ -561,8 +581,18 @@ static func _vantaggio_comp(s: Dictionary, c: String) -> void:
 					s.scarti.append(s.offerte[i]); s.offerte[i] = ""
 
 ## Era Viaggiatori delle Stelle: Azione Sito su un sistema stellare.
-static func _stella(s: Dictionary, sid: String, colonia: int) -> String:
+static func _stella(s: Dictionary, sid: String, colonia: int, gia := false) -> String:
 	var k := comp(s)
+	if s.get("solo_v", false) and not gia:
+		var mia_col: bool = s.colonie.has(sid) and int(s.colonie[sid].g) == 0
+		if mia_col or (_base_di(s, sid, 0) and not s.colonie.has(sid)):
+			var alt := _sito_con_team(s, mia_col)
+			if alt == "": return "altra"
+			Motore.diario(s, "La Competizione si sposta su %s." % Dati.sito(3, alt).nome, k)
+			return _stella(s, alt, colonia, true)
+		if s.colonie.has(sid) and int(s.colonie[sid].g) == k:
+			Motore.guadagna(s, k, int(Dati.colonie[s.colonie[sid].nome].valore), "colonia " + String(s.colonie[sid].nome))
+			return "fatto"
 	if _base_di(s, sid, 0) or s.colonie.has(sid): return "fine"
 	_sicurezza_mia(s, sid)
 	var st: Dictionary = Dati.sito(3, sid)

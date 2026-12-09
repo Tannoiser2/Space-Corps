@@ -9,7 +9,7 @@ func _init() -> void:
 	var finite := 0; var vinte := 0
 	for partita in quante:
 		seed(500 + partita)
-		var s := Motore.nuova({"giocatori": [{"nome": "Io", "ia": true}], "seme": 7000 + partita, "solo": true})
+		var s := Motore.nuova({"giocatori": [{"nome": "Io", "ia": true}], "seme": 7000 + partita, "solo": true, "solo_v": modo.ends_with("v")})
 		var passi := 0
 		var carte_comp := 0
 		while not s.finita and passi < 6000:
@@ -17,7 +17,7 @@ func _init() -> void:
 			var ms := Motore.mosse(s)
 			if ms.is_empty():
 				print("ERRORE: nessuna mossa. attesa=", s.attesa, " coda=", s.coda.slice(0, 3)); break
-			var m: Dictionary = IA.scegli(s, ms) if (modo == "ia" or s.attesa.tipo != "azione") else ms[randi_range(0, ms.size() - 1)]
+			var m: Dictionary = IA.scegli(s, ms) if (modo.begins_with("ia") or s.attesa.tipo != "azione") else ms[randi_range(0, ms.size() - 1)]
 			Motore.applica(s, m)
 			for e in s.eventi:
 				if e.e == "comp_carta": carte_comp += 1
