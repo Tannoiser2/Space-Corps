@@ -17,6 +17,7 @@ var incl := 1.05
 var due_d := false
 var margini := Vector4(0, 0, 0, 0)   # sinistra, sopra, destra, sotto in pixel dello schermo logico
 var tocchi := {}
+var dita := ToccoMappa.new()   # gesti con le dita
 var trascinato := 0.0
 var premuto := false
 var tasto_gira := false
@@ -181,33 +182,16 @@ func _metti_camera() -> void:
 # ------------------------------------------------------------------ ingresso: mouse e tocco
 func ingresso(e: InputEvent) -> void:
 	if fermo_camera: return
-	if e is InputEventScreenTouch:
-		if e.pressed:
-			tocchi[e.index] = e.position
-			if tocchi.size() == 1: trascinato = 0.0
-		else:
-			if tocchi.size() == 1 and tocchi.has(e.index) and trascinato < 14.0: _tocco(e.position)
-			tocchi.erase(e.index)
-		return
-	if e is InputEventScreenDrag:
-		if not tocchi.has(e.index): return
-		if tocchi.size() == 1:
-			trascinato += e.relative.length()
-			_sposta(e.relative)
-		elif tocchi.size() >= 2:
-			var k: Array = tocchi.keys()
-			var altro: Vector2 = tocchi[k[1]] if k[0] == e.index else tocchi[k[0]]
-			var prima: Vector2 = tocchi[e.index]
-			var dopo: Vector2 = e.position
-			var d0 := (prima - altro).length()
-			var d1 := (dopo - altro).length()
-			if d0 > 10 and d1 > 10:
-				_zoom(d0 / d1)
-				_gira((dopo - altro).angle_to(prima - altro), 0.0)
-			if absf(d1 - d0) < 3.0: _gira(0.0, e.relative.y * 0.002)
-			trascinato += 100.0
-		tocchi[e.index] = e.position
-		_metti_camera()
+	# dita (iPad): un dito sposta, due dita pizzicano, ruotano come le dita e (in 3D), salendo o scendendo
+	# insieme, inclinano la vista; dopo un gesto a due dita il dito rimasto non sposta finché non si alzano tutte
+	var g := dita.evento(e)
+	if not g.is_empty():
+		if g["clic"]: _tocco(g["centro"])
+		if g["dita"] >= 2 or g["sposta"] != Vector2.ZERO:
+			_zoom(1.0 / g["zoom"])
+			# la mappa gira come le dita; due dita che salgono: vista più radente
+			_gira(g["ruota"], 0.0 if due_d else g["inclina"] * 0.004)
+			_sposta(g["sposta"])
 		return
 	if e is InputEventMouse and e.device == InputEvent.DEVICE_ID_EMULATION: return
 	if e is InputEventMouseButton:
